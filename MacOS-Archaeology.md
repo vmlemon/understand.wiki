@@ -7,3 +7,4 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 * MacOS 11 installation packages, in IPSW capsule (ZIP) format, are available from [IPSW.me](https://ipsw.me/Macmini9,1) (`UniversalMac_11.1_20C69_Restore.ipsw`, and `UniversalMac_11.0.1_20B29_Restore.ipsw` are available, as of writing, and images are identical, for all current M1-based systems)
 * The `unar`, or `unzip` utilities can be used, to extract the IPSW capsule, to retrieve the unencrypted disk image containing the OS, on a Linux/UNIX system
 * The `dmg2img` utility can be used, to convert the ZLib-compressed disk image, into a raw, uncompressed disk image
+* The `unar` utility supports unpacking many Macintosh-specific compression, and archival formats
