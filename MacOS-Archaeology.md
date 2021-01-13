@@ -8,3 +8,10 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 * The `unar`, or `unzip` utilities can be used, to extract the IPSW capsule, to retrieve the unencrypted disk image containing the OS, on a Linux/UNIX system
 * The `dmg2img` utility can be used, to convert the ZLib-compressed disk image, into a raw, uncompressed disk image
 * The `unar` utility supports unpacking many Macintosh-specific compression, and archival formats
+
+## File Formats, and File Systems
+### UEFI GUID Partition Table (GPT)
+Standard tools, such as `parted`, and `fdisk` can be used, to manipulate this partition table scheme, that was originally designed for Itanium-based systems, and was introduced to the Mac, with the transition from PowerPC, to x86.
+
+### Apple File System (APFS)
+The new, proprietary file system, that was introduced to MacOS, and iOS, to replace HFS+, as the default file system. 
