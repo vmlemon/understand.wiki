@@ -9,6 +9,12 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 * The `dmg2img` utility can be used, to convert the ZLib-compressed disk image, into a raw, uncompressed disk image
 * The `unar` utility supports unpacking many Macintosh-specific compression, and archival formats
 
+## Data Structures
+### OpenFirmware DeviceTree
+The [https://www.devicetree.org/specifications/](DeviceTree) data structure was introduced to the Mac, after the switch from Motorola 68k, to PowerPC, as part of the process of making the Macintosh firmware CHRP-compliant, during implementation of OpenFirmware, and the switch from placing the Toolbox ROM code in a fixed, read-only memory chip, to providing it as an upgradable software component, shipped on-disk with the Classic Mac OS. It was replaced, entirely by UEFI, during the x86 transition, although vestiges of its style, and syntax have pervaded modern Apple firmware, and software (e.g. the `AppleTV2,1` nomenclature), and makes a return, albeit without the OpenFirmware environment, for the iOS product family, and M1 Macs, as an iBoot payload.
+
+It was also implemented in SPARC-based systems, from Sun Microsystems (now Oracle), as part of the OpenBoot firmware (an implementation of OpenFirmware technology), and is slowly gaining adoption, as a hardware description mechanism, in modern ARM-based embedded systems. 
+
 ## File Formats, and File Systems
 ### Apple Partition Map (APM)
 This partitioning scheme was introduced to enable support for partitions on SCSI-based drives, connected to the Macintosh II/SE models, and is still used on optical discs, and with disk image files intended for use on Mac OS X. It was the default partitioning scheme, for bootable drives, used for the Mac OS, until the switch from PowerPC, to x86-64, where it was replaced with GPT.
