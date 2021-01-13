@@ -10,8 +10,16 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 * The `unar` utility supports unpacking many Macintosh-specific compression, and archival formats
 
 ## File Formats, and File Systems
+### Apple Partition Map (APM)
+This partitioning scheme was introduced to enable support for partitions on SCSI-based drives, connected to the Macintosh II/SE models, and is still used on optical discs, and with disk image files intended for use on Mac OS X. It was the default partitioning scheme, for bootable drives, used for the Mac OS, until the switch from PowerPC, to x86-64, where it was replaced with GPT.
+
+It remains supported by MacOS 11, Linux, and other operating systems, capable of reading Macintosh disks, or booting on Motorola 68k/PowerPC-based Macintosh hardware. It is unknown, if an M1 Mac is capable of booting MacOS, from an APM-based disk.
+
+### iPhone Software Update (IPSW) Capsule
+A ZIP archive, with the file name suffix `.ipsw` is used, to deliver OS updates, to iOS-based devices, containing a standardised layout. This was simplified, to contain only a ZLib-compressed disk image (`.dmg`), that can be converted into a raw image, for further inspection.  
+
 ### UEFI GUID Partition Table (GPT)
-Standard tools, such as `parted`, and `fdisk` can be used, to manipulate this partition table scheme, that was originally designed for Itanium-based systems, and recycled, with the switch from the legacy, IBM/Lenovo-compatible BIOS, and 32-bit x86, to UEFI, and x86-64. 
+Standard tools, such as `parted`, and `fdisk` can be used, to manipulate this partition table scheme, that was originally designed for Itanium-based systems, and recycled, with the switch from the legacy, IBM/Lenovo-compatible BIOS, and 32-bit x86, to UEFI, and x86-64, in mass-market Windows-compatible PCs. 
 
 GPT was introduced to the MacOS, with the transition from PowerPC, to x86, as part of the EFI specifications, and remains in use on M1-based Macs (since MacOS 11), even if UEFI was replaced with modified iBoot, for the boot process. 
 
