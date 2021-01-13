@@ -11,7 +11,19 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 
 ## File Formats, and File Systems
 ### UEFI GUID Partition Table (GPT)
-Standard tools, such as `parted`, and `fdisk` can be used, to manipulate this partition table scheme, that was originally designed for Itanium-based systems, and was introduced to the Mac, with the transition from PowerPC, to x86.
+Standard tools, such as `parted`, and `fdisk` can be used, to manipulate this partition table scheme, that was originally designed for Itanium-based systems, and recycled, with the switch from the legacy, IBM/Lenovo-compatible BIOS, and 32-bit x86, to UEFI, and x86-64. 
+
+GPT was introduced to the MacOS, with the transition from PowerPC, to x86, as part of the EFI specifications, and remains in use on M1-based Macs (since MacOS 11), even if UEFI was replaced with modified iBoot, for the boot process. 
 
 ### Apple File System (APFS)
-The new, proprietary file system, that was introduced to MacOS, and iOS, to replace HFS+, as the default file system. 
+The new, proprietary file system, that was introduced to MacOS 10.13, and iOS 10.3, to replace HFS+, as the default file system. 
+
+### Hierarchical File System (HFS) Family
+The HFS file system family introduced nested directories, to the legacy Macintosh File System, as well as a number of long-lived data structures, and technologies, that are retained, in MacOS, such as Finder Labels, and Comments, Stationary Pads, and Resource Forks. HFS+ added journalling, and case-sensitivity extensions, as well as support for BSD UNIX flags, symbolic links, and hard links, to improve UNIX compatibility, during the transition to Mac OS X. 
+
+## APIs, and Frameworks
+### Carbon
+The Carbon framework is one of the longest-lived components of MacOS, that provides a direct linkage to the Classic Mac OS, due to being derived from the original Macintosh Toolbox APIs, and codebase, that were gradually ported from Pascal, to procedural C. It was ostensibly deprecated, for new development, and was not supposed to be usable for developing new x86-64 applications, for the Mac - however, it still forms part of MacOS 11, as it is used as a substrate for several legacy technologies, that are still pervasive, throughout the system.
+
+### Open Scripting Architecture (OSA)/AppleEvents/AppleScript
+OSA was always aligned closely with Carbon, and various MacOS components (e.g. Finder) still expose AppleEvent dictionaries, for automation, and scripting. 
