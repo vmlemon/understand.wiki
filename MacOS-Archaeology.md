@@ -28,6 +28,590 @@ It remains supported by MacOS 11, Linux, and other operating systems, capable of
 ### iPhone Software Update (IPSW) Capsule
 A ZIP archive, with the file name suffix `.ipsw` is used, to deliver OS updates, to iOS-based devices, containing a standardised layout. There seems to be a simplified version, exclusively for M1 Macs, that contains, only a ZLib-compressed disk image (`.dmg`), that can be converted into a raw image, for further inspection, as well as a hybrid version, containing files for both M1, and x86 Macs.
 
+
+    tyson@LAPTOP-DLKF0EOO:~$ zipinfo UniversalMac_11.1_20C69_Restore.ipsw
+    Archive:  UniversalMac_11.1_20C69_Restore.ipsw
+    Zip file size: 13900445626 bytes, number of entries: 578
+    -rw    -r--r--  4.5 unx 908228542 bx defN 07-Jan-09 09:41 022-10310-098.dmg
+    -rw    -r--r--  4.5 unx 12366585790 bx stor 07-Jan-09 09:41 038-80163-084.dmg
+    -rw    -r--r--  4.5 unx 144019995 bx defN 07-Jan-09 09:41 038-80214-099.dmg
+    -rw    -r--r--  4.5 unx 143439387 bx defN 07-Jan-09 09:41 038-80233-099.dmg
+    -rw    -r--r--  4.5 unx 158959643 bx defN 07-Jan-09 09:41 038-80248-099.dmg
+    -rw    -r--r--  4.5 unx  2871122 bx stor 07-Jan-09 09:41 AppleDiagnostics.dmg
+    -rw    -r--r--  4.5 unx       32 bx defN 07-Jan-09 09:41 BridgeVersion.bin
+    -rw    -r--r--  4.5 unx      523 bx defN 07-Jan-09 09:41 BridgeVersion.plist
+        -r--r--r--  4.5 unx  1680163 bx defN 07-Jan-09 09:41 BuildManifest.plist
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/AMDFirmware/
+    -rw    -r--r--  4.5 unx   161648 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/GpuUtil.efi
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/
+    -rwxr-xr-x  4.5 unx   262144 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D05001A1XG.011
+    -rwxr-xr-x  4.5 unx   262144 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D05001A1XL.018
+    -rwxr-xr-x  4.5 unx   262144 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D05001A1XT.018
+    -rwxr-xr-x  4.5 unx   524288 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D182A2XG.012
+    -rwxr-xr-x  4.5 unx   524288 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D182A2XT.012
+    -rwxr-xr-x  4.5 unx   262144 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D20601A0XT.019
+    -rwxr-xr-x  4.5 unx   262144 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D20601MA0L.016
+    -rwxr-xr-x  4.5 unx   262144 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D20601MA0T.016
+    -rwxr-xr-x  4.5 unx   524288 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D3000A0U.014
+    -rwxr-xr-x  4.5 unx   524288 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D32206U1.019
+    -rwxr-xr-x  4.5 unx   524288 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D32207P1.019
+    -rwxr-xr-x  4.5 unx   524288 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D322A1XL.011
+    -rwxr-xr-x  4.5 unx   524288 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/D322A1XT.011
+    -rwxr-xr-x  4.5 unx   262144 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/EllForrahueEG2_014_183_M171.sb
+    -rwxr-xr-x  4.5 unx   524288 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/NV10AdderA2EG2_019_200_M213.sb
+    -rwxr-xr-x  4.5 unx   524288 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/NV14PythonEG2_010_200_M213.sb
+    -rwxr-xr-x  4.5 unx   524288 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/V20AraguaiaA1XTEG2_045_186_M444.sb
+    -rwxr-xr-x  4.5 unx   524288 bx defN 07-Jan-09 09:41 EFI/AMDFirmware/Payloads/V20DonguilA1XTEG2_045_186_M444.sb
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/AppleSDFirmware/
+    -rwxr-xr-x  4.5 unx   114688 bx defN 07-Jan-09 09:41 EFI/AppleSDFirmware/7A09.ROM
+    -rw    -r--r--  4.5 unx   151680 bx defN 07-Jan-09 09:41 EFI/AppleSDFirmware/SDFWUpdater.efi
+    -rw    -r--r--  4.5 unx     1264 bx defN 07-Jan-09 09:41 EFI/AppleSDFirmware/UniversalSDFWUpdater.plist
+    -rwxr-xr-x  4.5 unx     4042 bx defN 07-Jan-09 09:41 EFI/AppleSDFirmware/config.ini
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/AppleSSDFirmware/
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/AppleSSDFirmware/Mac-4B682C642B45593E_APPLE_SSD_SM0032L/
+    -rwxr-xr-x  4.5 unx  1048576 bx defN 07-Jan-09 09:41 EFI/AppleSSDFirmware/Mac-4B682C642B45593E_APPLE_SSD_SM0032L/DXZ87A0Q.BIN
+    -rw    -r--r--  4.5 unx       13 bx defN 07-Jan-09 09:41 EFI/AppleSSDFirmware/Mac-4B682C642B45593E_APPLE_SSD_SM0032L/Payloads.txt
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/AppleSSDFirmware/Mac-77F17D7DA9285301_APPLE_SSD_SM0032L/
+    -rw    -r--r--  4.5 unx  1048576 bx defN 07-Jan-09 09:41 EFI/AppleSSDFirmware/Mac-77F17D7DA9285301_APPLE_SSD_SM0032L/DXZ67A0Q.BIN
+    -rw    -r--r--  4.5 unx       13 bx defN 07-Jan-09 09:41 EFI/AppleSSDFirmware/Mac-77F17D7DA9285301_APPLE_SSD_SM0032L/Payloads.txt
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/AppleSSDFirmware/Mac-BE088AF8C5EB4FA2_APPLE_SSD_SM0032L/
+    -rw    -r--r--  4.5 unx  1048576 bx defN 07-Jan-09 09:41 EFI/AppleSSDFirmware/Mac-BE088AF8C5EB4FA2_APPLE_SSD_SM0032L/DXZ77A0Q.BIN
+    -rw    -r--r--  4.5 unx       13 bx defN 07-Jan-09 09:41 EFI/AppleSSDFirmware/Mac-BE088AF8C5EB4FA2_APPLE_SSD_SM0032L/Payloads.txt
+    -rw    -r--r--  4.5 unx   137664 bx defN 07-Jan-09 09:41 EFI/AppleSSDFirmware/NVMeFlasher.efi
+    -rw    -r--r--  4.5 unx     1291 bx defN 07-Jan-09 09:41 EFI/AppleSSDFirmware/UniversalSSDUpdater.plist
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/DP2HDMIUpdater/
+    -rw    -r--r--  4.5 unx     1114 bx defN 07-Jan-09 09:41 EFI/DP2HDMIUpdater/Config.plist
+    -rw    -r--r--  4.5 unx   134304 bx defN 07-Jan-09 09:41 EFI/DP2HDMIUpdater/DpUtil.efi
+    -rw    -r--r--  4.5 unx   524402 bx defN 07-Jan-09 09:41 EFI/DP2HDMIUpdater/MCDP29xxApp_V2.025.bin
+    -rwxr-xr-x  4.5 unx    18490 bx defN 07-Jan-09 09:41 EFI/DP2HDMIUpdater/MCDP29xxIsp_V1.10.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/EFIPayloads/
+    -rw    -r--r--  4.5 unx  8520304 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/IM144.scap
+    -rw    -r--r--  4.5 unx  8520304 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/IM151.scap
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/IM161.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/IM162.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/IM171.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/IM181.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/IM183.fd
+    -rw    -r--r--  4.5 unx 16777216 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/IM191.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MB101.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MB81.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MB91.fd
+    -rw    -r--r--  4.5 unx  8520304 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MBA61.scap
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MBA71.fd
+    -rw    -r--r--  4.5 unx  8520304 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MBP111.scap
+    -rw    -r--r--  4.5 unx  8520304 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MBP112.scap
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MBP114.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MBP121.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MBP131.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MBP132.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MBP133.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MBP141.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MBP142.fd
+    -rw    -r--r--  4.5 unx  8388608 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MBP143.fd
+    -rw    -r--r--  4.5 unx  8520304 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MM71.scap
+    -rw    -r--r--  4.5 unx  8520304 bx defN 07-Jan-09 09:41 EFI/EFIPayloads/MP61.scap
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/MultiUpdater/
+    -rw    -r--r--  4.5 unx   102968 bx defN 07-Jan-09 09:41 EFI/MultiUpdater/MultiUpdater.efi
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/PSFFirmware/
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCJSONs/
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-031B6874CF7F642A.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-189A3D4F975D5FFC.json
+    -r--r--r--  4.5 unx       61 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-27ADBB7B4CEE8E61.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-2BD1B31983FE1663.json
+    -r--r--r--  4.5 unx       63 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-35C1E88140C3E6CF.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-35C5E08120C7EEAF.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-3CBD00234E554E41.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-42FD25EABCABB274.json
+    -r--r--r--  4.5 unx       63 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-473D31EABEB93F9B.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-4B682C642B45593E.json
+    -r--r--r--  4.5 unx       61 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-551B86E5744E2388.json
+    -r--r--r--  4.5 unx       61 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-63001698E7A34814.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-65CE76090165799A.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-66E35819EE2D0D05.json
+    -r--r--r--  4.5 unx       61 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-77EB7D7DAF985301.json
+    -r--r--r--  4.5 unx       61 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-77F17D7DA9285301.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-7DF21CB3ED6977E5.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-81E3E92DD6088272.json
+    -r--r--r--  4.5 unx       61 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-937CB26E2E02BB01.json
+    -r--r--r--  4.5 unx       63 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-9AE82516C7C6B903.json
+    -r--r--r--  4.5 unx       61 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-9F18E312C5C2BF0B.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-A369DDC4E67F1C45.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-A5C67F76ED83108C.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-B4831CEBD52A0C4C.json
+    -r--r--r--  4.5 unx       61 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-B809C3757DA9BB8D.json
+    -r--r--r--  4.5 unx       61 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-BE088AF8C5EB4FA2.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-BE0E8AC46FE800CC.json
+    -r--r--r--  4.5 unx       61 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-CAD6701F7CEA0921.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-DB15BD556843C820.json
+    -r--r--r--  4.5 unx       61 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-E43C1C25D4880AD6.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-EE2EBD4B90B839A8.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-F60DEB81FF30ACF6.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-FA842E06C61E91C5.json
+    -r--r--r--  4.5 unx       62 bx defN 07-Jan-09 09:41 EFI/SMCJSONs/Mac-FFE5EF870D7BA81A.json
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-031B6874CF7F642A/
+    -r--r--r--  4.5 unx    38424 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-031B6874CF7F642A/Mac-031B6874CF7F642A.epm
+    -r--r--r--  4.5 unx   330538 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-031B6874CF7F642A/Mac-031B6874CF7F642A.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-031B6874CF7F642A/flasher_base.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-031B6874CF7F642A/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-189A3D4F975D5FFC/
+    -r--r--r--  4.5 unx    38424 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-189A3D4F975D5FFC/Mac-189A3D4F975D5FFC.epm
+    -r--r--r--  4.5 unx   373027 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-189A3D4F975D5FFC/Mac-189A3D4F975D5FFC.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-189A3D4F975D5FFC/flasher_base.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-189A3D4F975D5FFC/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-27ADBB7B4CEE8E61/
+    -r--r--r--  4.5 unx    43227 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-27ADBB7B4CEE8E61/Mac-27ADBB7B4CEE8E61.epm
+    -r--r--r--  4.5 unx   354142 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-27ADBB7B4CEE8E61/Mac-27ADBB7B4CEE8E61.smc
+    -r--r--r--  4.5 unx    37835 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-27ADBB7B4CEE8E61/flasher_base.smc
+    -r--r--r--  4.5 unx    37835 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-27ADBB7B4CEE8E61/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-2BD1B31983FE1663/
+    -r--r--r--  4.5 unx    33621 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-2BD1B31983FE1663/Mac-2BD1B31983FE1663.epm
+    -r--r--r--  4.5 unx   377748 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-2BD1B31983FE1663/Mac-2BD1B31983FE1663.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-2BD1B31983FE1663/flasher_base.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-2BD1B31983FE1663/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-35C1E88140C3E6CF/
+    -r--r--r--  4.5 unx    33621 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-35C1E88140C3E6CF/Mac-35C1E88140C3E6CF.epm
+    -r--r--r--  4.5 unx   368307 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-35C1E88140C3E6CF/Mac-35C1E88140C3E6CF.smc
+    -r--r--r--  4.5 unx    37837 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-35C1E88140C3E6CF/flasher_base.smc
+    -r--r--r--  4.5 unx    37837 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-35C1E88140C3E6CF/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-35C5E08120C7EEAF/
+    -r--r--r--  4.5 unx    38424 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-35C5E08120C7EEAF/Mac-35C5E08120C7EEAF.epm
+    -r--r--r--  4.5 unx   344701 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-35C5E08120C7EEAF/Mac-35C5E08120C7EEAF.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-35C5E08120C7EEAF/flasher_base.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-35C5E08120C7EEAF/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-3CBD00234E554E41/
+    -r--r--r--  4.5 unx    38424 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-3CBD00234E554E41/Mac-3CBD00234E554E41.epm
+    -r--r--r--  4.5 unx   363585 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-3CBD00234E554E41/Mac-3CBD00234E554E41.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-3CBD00234E554E41/flasher_base.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-3CBD00234E554E41/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-42FD25EABCABB274/
+    -r--r--r--  4.5 unx    33621 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-42FD25EABCABB274/Mac-42FD25EABCABB274.epm
+    -r--r--r--  4.5 unx   363585 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-42FD25EABCABB274/Mac-42FD25EABCABB274.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-42FD25EABCABB274/flasher_base.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-42FD25EABCABB274/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-473D31EABEB93F9B/
+    -r--r--r--  4.5 unx    47700 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-473D31EABEB93F9B/Mac-473D31EABEB93F9B.epm
+    -r--r--r--  4.5 unx   465552 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-473D31EABEB93F9B/Mac-473D31EABEB93F9B.smc
+    -r--r--r--  4.5 unx   109677 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-473D31EABEB93F9B/flasher_base.smc
+    -r--r--r--  4.5 unx    52737 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-473D31EABEB93F9B/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-4B682C642B45593E/
+    -r--r--r--  4.5 unx    31800 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-4B682C642B45593E/Mac-4B682C642B45593E.epm
+    -r--r--r--  4.5 unx   399121 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-4B682C642B45593E/Mac-4B682C642B45593E.smc
+    -r--r--r--  4.5 unx    95441 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-4B682C642B45593E/flasher_base.smc
+    -r--r--r--  4.5 unx    38501 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-4B682C642B45593E/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-551B86E5744E2388/
+    -r--r--r--  4.5 unx    47700 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-551B86E5744E2388/Mac-551B86E5744E2388.epm
+    -r--r--r--  4.5 unx   460805 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-551B86E5744E2388/Mac-551B86E5744E2388.smc
+    -r--r--r--  4.5 unx   109675 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-551B86E5744E2388/flasher_base.smc
+    -r--r--r--  4.5 unx    52735 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-551B86E5744E2388/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-63001698E7A34814/
+    -r--r--r--  4.5 unx    26500 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-63001698E7A34814/Mac-63001698E7A34814.epm
+    -r--r--r--  4.5 unx   422845 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-63001698E7A34814/Mac-63001698E7A34814.smc
+    -r--r--r--  4.5 unx    95440 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-63001698E7A34814/flasher_base.smc
+    -r--r--r--  4.5 unx    38500 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-63001698E7A34814/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-65CE76090165799A/
+    -r--r--r--  4.5 unx    37100 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-65CE76090165799A/Mac-65CE76090165799A.epm
+    -r--r--r--  4.5 unx   394376 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-65CE76090165799A/Mac-65CE76090165799A.smc
+    -r--r--r--  4.5 unx    95441 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-65CE76090165799A/flasher_base.smc
+    -r--r--r--  4.5 unx    38501 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-65CE76090165799A/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-66E35819EE2D0D05/
+    -r--r--r--  4.5 unx    42400 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-66E35819EE2D0D05/Mac-66E35819EE2D0D05.epm
+    -r--r--r--  4.5 unx   456061 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-66E35819EE2D0D05/Mac-66E35819EE2D0D05.smc
+    -r--r--r--  4.5 unx   109676 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-66E35819EE2D0D05/flasher_base.smc
+    -r--r--r--  4.5 unx    52736 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-66E35819EE2D0D05/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-77EB7D7DAF985301/
+    -r--r--r--  4.5 unx    28818 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-77EB7D7DAF985301/Mac-77EB7D7DAF985301.epm
+    -r--r--r--  4.5 unx   344700 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-77EB7D7DAF985301/Mac-77EB7D7DAF985301.smc
+    -r--r--r--  4.5 unx    37835 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-77EB7D7DAF985301/flasher_base.smc
+    -r--r--r--  4.5 unx    37835 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-77EB7D7DAF985301/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-77F17D7DA9285301/
+    -r--r--r--  4.5 unx    31800 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-77F17D7DA9285301/Mac-77F17D7DA9285301.epm
+    -r--r--r--  4.5 unx   418100 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-77F17D7DA9285301/Mac-77F17D7DA9285301.smc
+    -r--r--r--  4.5 unx    95440 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-77F17D7DA9285301/flasher_base.smc
+    -r--r--r--  4.5 unx    38500 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-77F17D7DA9285301/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-7DF21CB3ED6977E5/
+    -r--r--r--  4.5 unx    33621 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-7DF21CB3ED6977E5/Mac-7DF21CB3ED6977E5.epm
+    -r--r--r--  4.5 unx   368306 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-7DF21CB3ED6977E5/Mac-7DF21CB3ED6977E5.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-7DF21CB3ED6977E5/flasher_base.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-7DF21CB3ED6977E5/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-81E3E92DD6088272/
+    -r--r--r--  4.5 unx    28818 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-81E3E92DD6088272/Mac-81E3E92DD6088272.epm
+    -r--r--r--  4.5 unx   339980 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-81E3E92DD6088272/Mac-81E3E92DD6088272.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-81E3E92DD6088272/flasher_base.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-81E3E92DD6088272/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-937CB26E2E02BB01/
+    -r--r--r--  4.5 unx    33621 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-937CB26E2E02BB01/Mac-937CB26E2E02BB01.epm
+    -r--r--r--  4.5 unx   387189 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-937CB26E2E02BB01/Mac-937CB26E2E02BB01.smc
+    -r--r--r--  4.5 unx    37835 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-937CB26E2E02BB01/flasher_base.smc
+    -r--r--r--  4.5 unx    37835 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-937CB26E2E02BB01/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-9AE82516C7C6B903/
+    -r--r--r--  4.5 unx    42400 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-9AE82516C7C6B903/Mac-9AE82516C7C6B903.epm
+    -r--r--r--  4.5 unx   441827 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-9AE82516C7C6B903/Mac-9AE82516C7C6B903.smc
+    -r--r--r--  4.5 unx   109677 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-9AE82516C7C6B903/flasher_base.smc
+    -r--r--r--  4.5 unx    52737 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-9AE82516C7C6B903/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-9F18E312C5C2BF0B/
+    -r--r--r--  4.5 unx    33621 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-9F18E312C5C2BF0B/Mac-9F18E312C5C2BF0B.epm
+    -r--r--r--  4.5 unx   387189 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-9F18E312C5C2BF0B/Mac-9F18E312C5C2BF0B.smc
+    -r--r--r--  4.5 unx    37835 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-9F18E312C5C2BF0B/flasher_base.smc
+    -r--r--r--  4.5 unx    37835 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-9F18E312C5C2BF0B/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-A369DDC4E67F1C45/
+    -r--r--r--  4.5 unx    31800 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-A369DDC4E67F1C45/Mac-A369DDC4E67F1C45.epm
+    -r--r--r--  4.5 unx   361161 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-A369DDC4E67F1C45/Mac-A369DDC4E67F1C45.smc
+    -r--r--r--  4.5 unx    95441 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-A369DDC4E67F1C45/flasher_base.smc
+    -r--r--r--  4.5 unx    38501 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-A369DDC4E67F1C45/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-A5C67F76ED83108C/
+    -r--r--r--  4.5 unx    47700 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-A5C67F76ED83108C/Mac-A5C67F76ED83108C.epm
+    -r--r--r--  4.5 unx   460806 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-A5C67F76ED83108C/Mac-A5C67F76ED83108C.smc
+    -r--r--r--  4.5 unx   109676 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-A5C67F76ED83108C/flasher_base.smc
+    -r--r--r--  4.5 unx    52736 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-A5C67F76ED83108C/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-B4831CEBD52A0C4C/
+    -r--r--r--  4.5 unx    47700 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-B4831CEBD52A0C4C/Mac-B4831CEBD52A0C4C.epm
+    -r--r--r--  4.5 unx   465551 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-B4831CEBD52A0C4C/Mac-B4831CEBD52A0C4C.smc
+    -r--r--r--  4.5 unx   109676 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-B4831CEBD52A0C4C/flasher_base.smc
+    -r--r--r--  4.5 unx    52736 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-B4831CEBD52A0C4C/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-B809C3757DA9BB8D/
+    -r--r--r--  4.5 unx    37100 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-B809C3757DA9BB8D/Mac-B809C3757DA9BB8D.epm
+    -r--r--r--  4.5 unx   394375 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-B809C3757DA9BB8D/Mac-B809C3757DA9BB8D.smc
+    -r--r--r--  4.5 unx    95440 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-B809C3757DA9BB8D/flasher_base.smc
+    -r--r--r--  4.5 unx    38500 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-B809C3757DA9BB8D/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-BE088AF8C5EB4FA2/
+    -r--r--r--  4.5 unx    31800 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-BE088AF8C5EB4FA2/Mac-BE088AF8C5EB4FA2.epm
+    -r--r--r--  4.5 unx   418100 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-BE088AF8C5EB4FA2/Mac-BE088AF8C5EB4FA2.smc
+    -r--r--r--  4.5 unx    95440 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-BE088AF8C5EB4FA2/flasher_base.smc
+    -r--r--r--  4.5 unx    38500 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-BE088AF8C5EB4FA2/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-BE0E8AC46FE800CC/
+    -r--r--r--  4.5 unx    52833 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-BE0E8AC46FE800CC/Mac-BE0E8AC46FE800CC.epm
+    -r--r--r--  4.5 unx   387190 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-BE0E8AC46FE800CC/Mac-BE0E8AC46FE800CC.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-BE0E8AC46FE800CC/flasher_base.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-BE0E8AC46FE800CC/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-CAD6701F7CEA0921/
+    -r--r--r--  4.5 unx    42400 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-CAD6701F7CEA0921/Mac-CAD6701F7CEA0921.epm
+    -r--r--r--  4.5 unx   456060 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-CAD6701F7CEA0921/Mac-CAD6701F7CEA0921.smc
+    -r--r--r--  4.5 unx   109675 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-CAD6701F7CEA0921/flasher_base.smc
+    -r--r--r--  4.5 unx    52735 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-CAD6701F7CEA0921/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-DB15BD556843C820/
+    -r--r--r--  4.5 unx    37100 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-DB15BD556843C820/Mac-DB15BD556843C820.epm
+    -r--r--r--  4.5 unx   394376 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-DB15BD556843C820/Mac-DB15BD556843C820.smc
+    -r--r--r--  4.5 unx    95441 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-DB15BD556843C820/flasher_base.smc
+    -r--r--r--  4.5 unx    38501 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-DB15BD556843C820/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-E43C1C25D4880AD6/
+    -r--r--r--  4.5 unx    38424 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-E43C1C25D4880AD6/Mac-E43C1C25D4880AD6.epm
+    -r--r--r--  4.5 unx   410794 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-E43C1C25D4880AD6/Mac-E43C1C25D4880AD6.smc
+    -r--r--r--  4.5 unx    37835 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-E43C1C25D4880AD6/flasher_base.smc
+    -r--r--r--  4.5 unx    37835 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-E43C1C25D4880AD6/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-EE2EBD4B90B839A8/
+    -r--r--r--  4.5 unx    31800 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-EE2EBD4B90B839A8/Mac-EE2EBD4B90B839A8.epm
+    -r--r--r--  4.5 unx   441826 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-EE2EBD4B90B839A8/Mac-EE2EBD4B90B839A8.smc
+    -r--r--r--  4.5 unx   109676 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-EE2EBD4B90B839A8/flasher_base.smc
+    -r--r--r--  4.5 unx    52736 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-EE2EBD4B90B839A8/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-F60DEB81FF30ACF6/
+    -r--r--r--  4.5 unx    57636 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-F60DEB81FF30ACF6/Mac-F60DEB81FF30ACF6.epm
+    -r--r--r--  4.5 unx   396632 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-F60DEB81FF30ACF6/Mac-F60DEB81FF30ACF6.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-F60DEB81FF30ACF6/flasher_base.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-F60DEB81FF30ACF6/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-FA842E06C61E91C5/
+    -r--r--r--  4.5 unx    33621 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-FA842E06C61E91C5/Mac-FA842E06C61E91C5.epm
+    -r--r--r--  4.5 unx   363585 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-FA842E06C61E91C5/Mac-FA842E06C61E91C5.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-FA842E06C61E91C5/flasher_base.smc
+    -r--r--r--  4.5 unx    37836 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-FA842E06C61E91C5/flasher_update.smc
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/SMCPayloads/Mac-FFE5EF870D7BA81A/
+    -r--r--r--  4.5 unx    31800 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-FFE5EF870D7BA81A/Mac-FFE5EF870D7BA81A.epm
+    -r--r--r--  4.5 unx   365906 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-FFE5EF870D7BA81A/Mac-FFE5EF870D7BA81A.smc
+    -r--r--r--  4.5 unx    95441 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-FFE5EF870D7BA81A/flasher_base.smc
+    -r--r--r--  4.5 unx    38501 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/Mac-FFE5EF870D7BA81A/flasher_update.smc
+    -rw    -r--r--  4.5 unx   189120 bx defN 07-Jan-09 09:41 EFI/SMCPayloads/SmcFlasher.efi
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/
+    -rw    -r--r--  4.5 unx    89144 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/HPMUtil.efi
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-1E7E29AD0135F9BC/
+    -rw    -r--r--  4.5 unx     1977 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-1E7E29AD0135F9BC/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-1E7E29AD0135F9BC/Mac-1E7E29AD0135F9BC-C0_16.0.0-C1_47.4-R0.bin
+    -rw    -r--r--  4.5 unx   512000 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-1E7E29AD0135F9BC/Mac-1E7E29AD0135F9BC-C0_16.0.0-C1_47.4-R1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-226CB3C6A851A671/
+    -rw    -r--r--  4.5 unx     1104 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-226CB3C6A851A671/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-226CB3C6A851A671/Mac-226CB3C6A851A671-C0_16.0.0-C1_47.4-R0.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-27AD2F918AE68F61/
+    -rw    -r--r--  4.5 unx    10494 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-27AD2F918AE68F61/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-27AD2F918AE68F61/Mac-0x0010-B2_2.77.0.17-C1_63.1.bin
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-27AD2F918AE68F61/Mac-0x0011-B2_2.77.0.17-C1_63.1.bin
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-27AD2F918AE68F61/Mac-0x0012-B2_2.77.0.17-C1_63.1.bin
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-27AD2F918AE68F61/Mac-0x0015-B2_2.77.0.17-C1_63.1.bin
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-27AD2F918AE68F61/Mac-0x0016-B2_2.77.0.17-C1_63.1.bin
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-27AD2F918AE68F61/Mac-0x0017-B2_2.77.0.17-C1_63.1.bin
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-27AD2F918AE68F61/Mac-0x0018-B2_2.77.0.17-C1_63.1.bin
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-27AD2F918AE68F61/Mac-0x0019-B2_2.77.0.18-C1_63.1.bin
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-27AD2F918AE68F61/Mac-0x001A-B2_2.77.0.18-C1_63.1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-473D31EABEB93F9B/
+    -rw    -r--r--  4.5 unx     1204 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-473D31EABEB93F9B/Config.plist
+    -rw    -r--r--  4.5 unx   507904 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-473D31EABEB93F9B/Mac-473D31EABEB93F9B-B0_13.38.0-C0_41.2-R0.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-4B682C642B45593E/
+    -rw    -r--r--  4.5 unx     1104 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-4B682C642B45593E/Config.plist
+    -rw    -r--r--  4.5 unx   512000 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-4B682C642B45593E/Mac-4B682C642B45593E-C0_5.90.0-C0_41.4-R0.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-53FDB3D8DB8CA971/
+    -rw    -r--r--  4.5 unx     1103 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-53FDB3D8DB8CA971/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-53FDB3D8DB8CA971/Mac-53FDB3D8DB8CA971-B2_2.77.0.12-C1_63.1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-551B86E5744E2388/
+    -rw    -r--r--  4.5 unx     1977 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-551B86E5744E2388/Config.plist
+    -rw    -r--r--  4.5 unx   512000 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-551B86E5744E2388/Mac-551B86E5744E2388-C0_5.90.0-C0_41.4-R0.bin
+    -rw    -r--r--  4.5 unx   512000 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-551B86E5744E2388/Mac-551B86E5744E2388-C0_5.90.0-C0_41.4-R1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-63001698E7A34814/
+    -rw    -r--r--  4.5 unx     1104 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-63001698E7A34814/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-63001698E7A34814/Mac-63001698E7A34814-C0_16.0.0-C1_47.4-R0.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-66E35819EE2D0D05/
+    -rw    -r--r--  4.5 unx     2177 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-66E35819EE2D0D05/Config.plist
+    -rw    -r--r--  4.5 unx   507904 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-66E35819EE2D0D05/Mac-66E35819EE2D0D05-B0_13.38.0-C0_41.2-R0.bin
+    -rw    -r--r--  4.5 unx   507904 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-66E35819EE2D0D05/Mac-66E35819EE2D0D05-B0_13.38.0-C0_41.2-R1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-77F17D7DA9285301/
+    -rw    -r--r--  4.5 unx     1104 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-77F17D7DA9285301/Config.plist
+    -rw    -r--r--  4.5 unx   512000 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-77F17D7DA9285301/Mac-77F17D7DA9285301-C0_5.90.0-C0_41.4-R0.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-7BA5B2D9E42DDD94/
+    -rw    -r--r--  4.5 unx     1977 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-7BA5B2D9E42DDD94/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-7BA5B2D9E42DDD94/Mac-7BA5B2D9E42DDD94-C0_16.0.0-C0_41.4-R0.bin
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-7BA5B2D9E42DDD94/Mac-7BA5B2D9E42DDD94-C0_16.0.0-C0_41.4-R1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-7BA5B2DFE22DDD8C/
+    -rw    -r--r--  4.5 unx     1977 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-7BA5B2DFE22DDD8C/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-7BA5B2DFE22DDD8C/Mac-7BA5B2DFE22DDD8C-C0_16.0.0-C1_47.4-R0.bin
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-7BA5B2DFE22DDD8C/Mac-7BA5B2DFE22DDD8C-C0_16.0.0-C1_47.4-R1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-827FAC58A8FDFA22/
+    -rw    -r--r--  4.5 unx     1104 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-827FAC58A8FDFA22/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-827FAC58A8FDFA22/Mac-827FAC58A8FDFA22-C0_16.0.0-C1_47.4-R0.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-827FB448E656EC26/
+    -rw    -r--r--  4.5 unx     1977 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-827FB448E656EC26/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-827FB448E656EC26/Mac-827FB448E656EC26-C0_16.0.0-C1_47.4-R0.bin
+    -rw    -r--r--  4.5 unx   512000 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-827FB448E656EC26/Mac-827FB448E656EC26-C0_16.0.0-C1_47.4-R1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-937A206F2EE63C01/
+    -rw    -r--r--  4.5 unx     1977 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-937A206F2EE63C01/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-937A206F2EE63C01/Mac-937A206F2EE63C01-C0_16.0.0-C1_47.4-R0.bin
+    -rw    -r--r--  4.5 unx   512000 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-937A206F2EE63C01/Mac-937A206F2EE63C01-C0_16.0.0-C1_47.4-R1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-9AE82516C7C6B903/
+    -rw    -r--r--  4.5 unx      598 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-9AE82516C7C6B903/Config.plist
+    -rw    -r--r--  4.5 unx   509436 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-9AE82516C7C6B903/Mac-9AE82516C7C6B903-13.38.0.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-A5C67F76ED83108C/
+    -rw    -r--r--  4.5 unx     2177 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-A5C67F76ED83108C/Config.plist
+    -rw    -r--r--  4.5 unx   507904 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-A5C67F76ED83108C/Mac-A5C67F76ED83108C-B0_13.38.0-C0_41.2-R0.bin
+    -rw    -r--r--  4.5 unx   507904 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-A5C67F76ED83108C/Mac-A5C67F76ED83108C-B0_13.38.0-C0_41.2-R1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-A61BADE1FDAD7B05/
+    -rw    -r--r--  4.5 unx     1981 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-A61BADE1FDAD7B05/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-A61BADE1FDAD7B05/Mac-A61BADE1FDAD7B05-B2_2.77.0.15-C1_63.1-R0.bin
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-A61BADE1FDAD7B05/Mac-A61BADE1FDAD7B05-B2_2.77.0.15-C1_63.1-R1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-AA95B1DDAB278B95/
+    -rw    -r--r--  4.5 unx     1104 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-AA95B1DDAB278B95/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-AA95B1DDAB278B95/Mac-AA95B1DDAB278B95-C0_16.0.0-C1_47.4-R0.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-AF89B6D9451A490B/
+    -rw    -r--r--  4.5 unx     1102 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-AF89B6D9451A490B/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-AF89B6D9451A490B/Mac-AF89B6D9451A490B-B2_2.77.0.3-C1_63.1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-B4831CEBD52A0C4C/
+    -rw    -r--r--  4.5 unx     1104 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-B4831CEBD52A0C4C/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-B4831CEBD52A0C4C/Mac-B4831CEBD52A0C4C-C0_5.90.0-C0_41.4-R0.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-BE088AF8C5EB4FA2/
+    -rw    -r--r--  4.5 unx     1104 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-BE088AF8C5EB4FA2/Config.plist
+    -rw    -r--r--  4.5 unx   512000 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-BE088AF8C5EB4FA2/Mac-BE088AF8C5EB4FA2-C0_5.90.0-C0_41.4-R0.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-BE0E8AC46FE800CC/
+    -rw    -r--r--  4.5 unx      693 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-BE0E8AC46FE800CC/Config.plist
+    -rw    -r--r--  4.5 unx   131584 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-BE0E8AC46FE800CC/Mac-BE0E8AC46FE800CC-33400.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-CAD6701F7CEA0921/
+    -rw    -r--r--  4.5 unx     1977 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-CAD6701F7CEA0921/Config.plist
+    -rw    -r--r--  4.5 unx   512000 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-CAD6701F7CEA0921/Mac-CAD6701F7CEA0921-C0_5.90.0-C0_41.4-R0.bin
+    -rw    -r--r--  4.5 unx   512000 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-CAD6701F7CEA0921/Mac-CAD6701F7CEA0921-C0_5.90.0-C0_41.4-R1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-CFF7D910A743CAAF/
+    -rw    -r--r--  4.5 unx     1102 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-CFF7D910A743CAAF/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-CFF7D910A743CAAF/Mac-CFF7D910A743CAAF-B2_2.77.0.3-C1_63.1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-E1008331FDC96864/
+    -rw    -r--r--  4.5 unx     2081 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-E1008331FDC96864/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-E1008331FDC96864/Mac-E1008331FDC96864-B2_2.77.0.14-C1_63.1-R0.bin
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-E1008331FDC96864/Mac-E1008331FDC96864-B2_2.77.0.14-C1_63.1-R1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-E7203C0F68AA0004/
+    -rw    -r--r--  4.5 unx     1103 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-E7203C0F68AA0004/Config.plist
+    -rw    -r--r--  4.5 unx   516096 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-E7203C0F68AA0004/Mac-E7203C0F68AA0004-B2_2.77.0.13-C1_63.1.bin
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 EFI/USBCUpdater/Mac-EE2EBD4B90B839A8/
+    -rw    -r--r--  4.5 unx      702 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-EE2EBD4B90B839A8/Config.plist
+    -rw    -r--r--  4.5 unx   515364 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/Mac-EE2EBD4B90B839A8/Mac-EE2EBD4B90B839A8-5.90.0.bin
+    -rw    -r--r--  4.5 unx   223128 bx defN 07-Jan-09 09:41 EFI/USBCUpdater/ThorUtil.efi
+    -rw    -r--r--  4.5 unx 60295874 bx defN 07-Jan-09 09:41 EmbeddedOSFirmware.pkg
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/
+    -rw    -r--r--  4.5 unx      229 bx defN 07-Jan-09 09:41 Firmware/022-10310-098.dmg.root_hash
+    -rw    -r--r--  4.5 unx    22091 bx defN 07-Jan-09 09:41 Firmware/022-10310-098.dmg.trustcache
+    -rw    -r--r--  4.5 unx    22091 bx defN 07-Jan-09 09:41 Firmware/022-10310-098.dmg.x86.trustcache
+    -rw    -r--r--  4.5 unx 107879158 bx defN 07-Jan-09 09:41 Firmware/038-80163-084.dmg.mtree
+    -rw    -r--r--  4.5 unx      229 bx defN 07-Jan-09 09:41 Firmware/038-80163-084.dmg.root_hash
+    -rw    -r--r--  4.5 unx   354579 bx defN 07-Jan-09 09:41 Firmware/038-80163-084.dmg.trustcache
+    -rw    -r--r--  4.5 unx 107879158 bx defN 07-Jan-09 09:41 Firmware/038-80163-084.dmg.x86.mtree
+    -rw    -r--r--  4.5 unx      229 bx defN 07-Jan-09 09:41 Firmware/038-80163-084.dmg.x86.root_hash
+    -rw    -r--r--  4.5 unx   354579 bx defN 07-Jan-09 09:41 Firmware/038-80163-084.dmg.x86.trustcache
+    -rw    -r--r--  4.5 unx     9111 bx defN 07-Jan-09 09:41 Firmware/038-80214-099.dmg.trustcache
+    -rw    -r--r--  4.5 unx     9111 bx defN 07-Jan-09 09:41 Firmware/038-80214-099.dmg.x86.trustcache
+    -rw    -r--r--  4.5 unx     9089 bx defN 07-Jan-09 09:41 Firmware/038-80233-099.dmg.trustcache
+    -rw    -r--r--  4.5 unx     9089 bx defN 07-Jan-09 09:41 Firmware/038-80233-099.dmg.x86.trustcache
+    -rw    -r--r--  4.5 unx     9265 bx defN 07-Jan-09 09:41 Firmware/038-80248-099.dmg.trustcache
+    -rw    -r--r--  4.5 unx     9265 bx defN 07-Jan-09 09:41 Firmware/038-80248-099.dmg.x86.trustcache
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/AOP/
+    -rwxr-xr-x  4.5 unx  1122329 bx defN 07-Jan-09 09:41 Firmware/AOP/aopfw-mac13gaop.im4p
+    -rwxr-xr-x  4.5 unx  1056793 bx defN 07-Jan-09 09:41 Firmware/AOP/aopfw-t485aop.im4p
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/DP855/
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/DP855/X1768/
+    -rw    -r--r--  4.5 unx  1417226 bx defN 07-Jan-09 09:41 Firmware/DP855/X1768/X1768.bin
+    -rw    -r--r--  4.5 unx      315 bx defN 07-Jan-09 09:41 Firmware/DP855/X1768/X1768.bin.plist
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/DP855/X1769/
+    -rw    -r--r--  4.5 unx  2081460 bx defN 07-Jan-09 09:41 Firmware/DP855/X1769/X1769.bin
+    -rw    -r--r--  4.5 unx      315 bx defN 07-Jan-09 09:41 Firmware/DP855/X1769/X1769.bin.plist
+    -rw    -r--r--  4.5 unx   676381 bx defN 07-Jan-09 09:41 Firmware/J293_InputDevice.im4p
+    -rw    -r--r--  4.5 unx    90893 bx defN 07-Jan-09 09:41 Firmware/J293_Multitouch.im4p
+    -rw    -r--r--  4.5 unx   222982 bx defN 07-Jan-09 09:41 Firmware/J313_InputDevice.im4p
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/Manifests/
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/Manifests/restore/
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/Manifests/restore/macOS Customer/
+    -rw    -r--r--  4.5 unx     5171 bx defN 07-Jan-09 09:41 Firmware/Manifests/restore/macOS Customer/apticket.j273aap.im4m
+    -rw    -r--r--  4.5 unx     5171 bx defN 07-Jan-09 09:41 Firmware/Manifests/restore/macOS Customer/apticket.j273ap.im4m
+    -rw    -r--r--  4.5 unx     5445 bx defN 07-Jan-09 09:41 Firmware/Manifests/restore/macOS Customer/apticket.j274ap.im4m
+    -rw    -r--r--  4.5 unx     5856 bx defN 07-Jan-09 09:41 Firmware/Manifests/restore/macOS Customer/apticket.j293ap.im4m
+    -rw    -r--r--  4.5 unx     5719 bx defN 07-Jan-09 09:41 Firmware/Manifests/restore/macOS Customer/apticket.j313ap.im4m
+    -rw    -r--r--  4.5 unx     5308 bx defN 07-Jan-09 09:41 Firmware/Manifests/restore/macOS Customer/apticket.t485ap.im4m
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/SE/
+    -rw    -r--r--  4.5 unx 12853324 bx defN 07-Jan-09 09:41 Firmware/SE/Stockholm5.RELEASE.sefw
+    -rw    -r--r--  4.5 unx      205 bx defN 07-Jan-09 09:41 Firmware/SE/Stockholm5.RELEASE.sefw.plist
+    -rw    -r--r--  4.5 unx  2198606 bx defN 07-Jan-09 09:41 Firmware/SE/Stockholm7.RELEASE.sefw
+    -rw    -r--r--  4.5 unx      205 bx defN 07-Jan-09 09:41 Firmware/SE/Stockholm7.RELEASE.sefw.plist
+    -rw    -r--r--  4.5 unx  1152853 bx defN 07-Jan-09 09:41 Firmware/SmartIOFirmware_ASCv2.im4p
+    -rw    -r--r--  4.5 unx  1152909 bx defN 07-Jan-09 09:41 Firmware/SmartIOFirmware_ASCv4.im4p
+    -rw    -r--r--  4.5 unx   244121 bx defN 07-Jan-09 09:41 Firmware/T485_InputDevice.im4p
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/agx/
+    -rw    -r--r--  4.5 unx   840809 bx defN 07-Jan-09 09:41 Firmware/agx/armfw_g11g.im4p
+    -rw    -r--r--  4.5 unx  2378329 bx defN 07-Jan-09 09:41 Firmware/agx/armfw_g13g.im4p
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/all_flash/
+    -rw    -r--r--  4.5 unx    29045 bx defN 07-Jan-09 09:41 Firmware/all_flash/DeviceTree.j273aap.im4p
+    -rw    -r--r--  4.5 unx    29026 bx defN 07-Jan-09 09:41 Firmware/all_flash/DeviceTree.j273ap.im4p
+    -rw    -r--r--  4.5 unx    35586 bx defN 07-Jan-09 09:41 Firmware/all_flash/DeviceTree.j274ap.im4p
+    -rw    -r--r--  4.5 unx    42263 bx defN 07-Jan-09 09:41 Firmware/all_flash/DeviceTree.j293ap.im4p
+    -rw    -r--r--  4.5 unx    40617 bx defN 07-Jan-09 09:41 Firmware/all_flash/DeviceTree.j313ap.im4p
+    -rw    -r--r--  4.5 unx    33569 bx defN 07-Jan-09 09:41 Firmware/all_flash/DeviceTree.t485ap.im4p
+    -rw    -r--r--  4.5 unx  1211047 bx defN 07-Jan-09 09:41 Firmware/all_flash/LLB.j273.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/LLB.j273.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  1211031 bx defN 07-Jan-09 09:41 Firmware/all_flash/LLB.j273a.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/LLB.j273a.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx   584231 bx defN 07-Jan-09 09:41 Firmware/all_flash/LLB.j274.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/LLB.j274.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx   634263 bx defN 07-Jan-09 09:41 Firmware/all_flash/LLB.j293.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/LLB.j293.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx   677575 bx defN 07-Jan-09 09:41 Firmware/all_flash/LLB.j313.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/LLB.j313.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  1240119 bx defN 07-Jan-09 09:41 Firmware/all_flash/LLB.t485.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/LLB.t485.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx     2644 bx defN 07-Jan-09 09:41 Firmware/all_flash/applelogo@1x~mac-USBc.im4p
+    -rw    -r--r--  4.5 unx     8473 bx defN 07-Jan-09 09:41 Firmware/all_flash/applelogo@2x~mac-USBc.im4p
+    -rw    -r--r--  4.5 unx      638 bx defN 07-Jan-09 09:41 Firmware/all_flash/batterycharging0@2x~mac-USBc.im4p
+    -rw    -r--r--  4.5 unx     2789 bx defN 07-Jan-09 09:41 Firmware/all_flash/batterycharging1@2x~mac-USBc.im4p
+    -rw    -r--r--  4.5 unx    23655 bx defN 07-Jan-09 09:41 Firmware/all_flash/batteryfull@2x~mac.im4p
+    -rw    -r--r--  4.5 unx    23159 bx defN 07-Jan-09 09:41 Firmware/all_flash/batterylow0@2x~mac.im4p
+    -rw    -r--r--  4.5 unx     1660 bx defN 07-Jan-09 09:41 Firmware/all_flash/batterylow1@2x~mac.im4p
+    -rw    -r--r--  4.5 unx     2596 bx defN 07-Jan-09 09:41 Firmware/all_flash/glyphplugin@2x~mac-USBc.im4p
+    -rw    -r--r--  4.5 unx  1156823 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBoot.j273.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBoot.j273.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  1156823 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBoot.j273a.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBoot.j273a.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx   446583 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBoot.j274.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBoot.j274.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx   462919 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBoot.j293.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBoot.j293.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx   450023 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBoot.j313.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBoot.j313.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  1165511 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBoot.t485.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBoot.t485.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx     9781 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBootData.j274.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBootData.j274.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx     9781 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBootData.j293.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBootData.j293.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx     9781 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBootData.j313.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/iBootData.j313.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx    41691 bx defN 07-Jan-09 09:41 Firmware/all_flash/recoverymode@1x~mac-USBc.im4p
+    -rw    -r--r--  4.5 unx   155800 bx defN 07-Jan-09 09:41 Firmware/all_flash/recoverymode@2x~mac-USBc.im4p
+    -rw    -r--r--  4.5 unx    50859 bx defN 07-Jan-09 09:41 Firmware/all_flash/recoveryoslogo1@1x~mac-USBc.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/recoveryoslogo1@1x~mac-USBc.im4p.plist
+    -rw    -r--r--  4.5 unx    50859 bx defN 07-Jan-09 09:41 Firmware/all_flash/recoveryoslogo1@2x~mac-USBc.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/recoveryoslogo1@2x~mac-USBc.im4p.plist
+    -rw    -r--r--  4.5 unx    32843 bx defN 07-Jan-09 09:41 Firmware/all_flash/recoveryoslogo2@1x~mac-USBc.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/recoveryoslogo2@1x~mac-USBc.im4p.plist
+    -rw    -r--r--  4.5 unx    32843 bx defN 07-Jan-09 09:41 Firmware/all_flash/recoveryoslogo2@2x~mac-USBc.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/all_flash/recoveryoslogo2@2x~mac-USBc.im4p.plist
+    -rw    -r--r--  4.5 unx  6947076 bx defN 07-Jan-09 09:41 Firmware/all_flash/sep-firmware.j273.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      474 bx defN 07-Jan-09 09:41 Firmware/all_flash/sep-firmware.j273.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  6947076 bx defN 07-Jan-09 09:41 Firmware/all_flash/sep-firmware.j273a.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      474 bx defN 07-Jan-09 09:41 Firmware/all_flash/sep-firmware.j273a.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  6097134 bx defN 07-Jan-09 09:41 Firmware/all_flash/sep-firmware.j274.RELEASE.im4p
+    -rw    -r--r--  4.5 unx     1236 bx defN 07-Jan-09 09:41 Firmware/all_flash/sep-firmware.j274.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  7211246 bx defN 07-Jan-09 09:41 Firmware/all_flash/sep-firmware.j293.RELEASE.im4p
+    -rw    -r--r--  4.5 unx     1236 bx defN 07-Jan-09 09:41 Firmware/all_flash/sep-firmware.j293.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  7211246 bx defN 07-Jan-09 09:41 Firmware/all_flash/sep-firmware.j313.RELEASE.im4p
+    -rw    -r--r--  4.5 unx     1236 bx defN 07-Jan-09 09:41 Firmware/all_flash/sep-firmware.j313.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  7012612 bx defN 07-Jan-09 09:41 Firmware/all_flash/sep-firmware.t485.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      474 bx defN 07-Jan-09 09:41 Firmware/all_flash/sep-firmware.t485.RELEASE.im4p.plist
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/ane/
+    -rw    -r--r--  4.5 unx  2843729 bx defN 07-Jan-09 09:41 Firmware/ane/h11_ane_fw_pontus.im4p
+    -rw    -r--r--  4.5 unx  3041353 bx defN 07-Jan-09 09:41 Firmware/ane/h13_ane_fw_styx_j5x.im4p
+    -rw    -r--r--  4.5 unx   848250 bx defN 07-Jan-09 09:41 Firmware/ansf.t8103.release.im4p
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/ave/
+    -rw    -r--r--  4.5 unx  1123593 bx defN 07-Jan-09 09:41 Firmware/ave/AppleAVE2FW_H11.im4p
+    -rw    -r--r--  4.5 unx  1123577 bx defN 07-Jan-09 09:41 Firmware/ave/AppleAVE2FW_H13.im4p
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/dcp/
+    -rwxr-xr-x  4.5 unx  7696409 bx defN 07-Jan-09 09:41 Firmware/dcp/ipad13dcp.im4p
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/dfu/
+    -rw    -r--r--  4.5 unx  1156823 bx defN 07-Jan-09 09:41 Firmware/dfu/iBEC.j273.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/dfu/iBEC.j273.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  1156823 bx defN 07-Jan-09 09:41 Firmware/dfu/iBEC.j273a.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/dfu/iBEC.j273a.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx   446583 bx defN 07-Jan-09 09:41 Firmware/dfu/iBEC.j274.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/dfu/iBEC.j274.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx   462919 bx defN 07-Jan-09 09:41 Firmware/dfu/iBEC.j293.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/dfu/iBEC.j293.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx   450023 bx defN 07-Jan-09 09:41 Firmware/dfu/iBEC.j313.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/dfu/iBEC.j313.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  1165511 bx defN 07-Jan-09 09:41 Firmware/dfu/iBEC.t485.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/dfu/iBEC.t485.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  1211047 bx defN 07-Jan-09 09:41 Firmware/dfu/iBSS.j273.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/dfu/iBSS.j273.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  1211031 bx defN 07-Jan-09 09:41 Firmware/dfu/iBSS.j273a.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/dfu/iBSS.j273a.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx   584231 bx defN 07-Jan-09 09:41 Firmware/dfu/iBSS.j274.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/dfu/iBSS.j274.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx   634263 bx defN 07-Jan-09 09:41 Firmware/dfu/iBSS.j293.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/dfu/iBSS.j293.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx   677575 bx defN 07-Jan-09 09:41 Firmware/dfu/iBSS.j313.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/dfu/iBSS.j313.RELEASE.im4p.plist
+    -rw    -r--r--  4.5 unx  1240119 bx defN 07-Jan-09 09:41 Firmware/dfu/iBSS.t485.RELEASE.im4p
+    -rw    -r--r--  4.5 unx      331 bx defN 07-Jan-09 09:41 Firmware/dfu/iBSS.t485.RELEASE.im4p.plist
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/embeddedaudioresources/
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/embeddedaudioresources/image4/
+    -rw    -r--r--  4.5 unx   278561 bx defN 07-Jan-09 09:41 Firmware/embeddedaudioresources/image4/j273-boot-chime.im4p
+    -rw    -r--r--  4.5 unx   278561 bx defN 07-Jan-09 09:41 Firmware/embeddedaudioresources/image4/j274-boot-chime.im4p
+    -rw    -r--r--  4.5 unx   360481 bx defN 07-Jan-09 09:41 Firmware/embeddedaudioresources/image4/j293-attach-chime.im4p
+    -rw    -r--r--  4.5 unx  1114145 bx defN 07-Jan-09 09:41 Firmware/embeddedaudioresources/image4/j293-boot-chime.im4p
+    -rw    -r--r--  4.5 unx   180257 bx defN 07-Jan-09 09:41 Firmware/embeddedaudioresources/image4/j313-attach-chime.im4p
+    -rw    -r--r--  4.5 unx   557089 bx defN 07-Jan-09 09:41 Firmware/embeddedaudioresources/image4/j313-boot-chime.im4p
+    -rw    -r--r--  4.5 unx   180257 bx defN 07-Jan-09 09:41 Firmware/embeddedaudioresources/image4/t485-attach-chime.im4p
+    -rw    -r--r--  4.5 unx   557089 bx defN 07-Jan-09 09:41 Firmware/embeddedaudioresources/image4/t485-boot-chime.im4p
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/isp_bni/
+    -rw    -r--r--  4.5 unx 12564313 bx defN 07-Jan-09 09:41 Firmware/isp_bni/adc-pallas-j129.im4p
+    -rw    -r--r--  4.5 unx 10178137 bx defN 07-Jan-09 09:41 Firmware/isp_bni/adc-petra-t485.im4p
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/pmp/
+    -rw    -r--r--  4.5 unx   380953 bx defN 07-Jan-09 09:41 Firmware/pmp/t8103pmp.im4p
+    -rw    -r--r--  4.5 unx   848259 bx defN 07-Jan-09 09:41 Firmware/rans.t8103.release.im4p
+    -rw    -r--r--  4.5 unx   152017 bx defN 07-Jan-09 09:41 Firmware/t8103ciofw.im4p
+    -rw    -r--r--  4.5 unx    10567 bx defN 07-Jan-09 09:41 Firmware/t8103tmufw.im4p
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/usr/
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/usr/standalone/
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 Firmware/usr/standalone/i386/
+    -rw    -r--r--  4.5 unx   646168 bx defN 07-Jan-09 09:41 Firmware/usr/standalone/i386/apfs.efi
+    -rw    -r--r--  4.5 unx     4114 bx defN 07-Jan-09 09:41 PlatformSupport.plist
+    -r--r--r--  4.5 unx     3045 bx defN 07-Jan-09 09:41 Restore.plist
+    -r--r--r--  4.5 unx      358 bx defN 07-Jan-09 09:41 RestoreVersion.plist
+    -r--r--r--  4.5 unx      524 bx defN 07-Jan-09 09:41 SystemVersion.plist
+    -rw    -r--r--  4.5 unx 20766550 bx defN 07-Jan-09 09:41 kernelcache.release.j273
+    -rw    -r--r--  4.5 unx 23325299 bx defN 07-Jan-09 09:41 kernelcache.release.mac13g
+    -rw    -r--r--  4.5 unx 20569079 bx defN 07-Jan-09 09:41 kernelcache.release.t485
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 usr/
+    drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 usr/standalone/
+    -rw    -r--r--  4.5 unx    11254 bx defN 07-Jan-09 09:41 usr/standalone/bootcaches.plist
+    578 files, 14476737865 bytes uncompressed, 13900324498 bytes compressed:  4.0%
+
     Archive:  UniversalMac_11.0.1_20B29_Restore.ipsw
     Zip file size: 13610186458 bytes, number of entries: 585
     -rw-r--r--  4.5 unx 901597241 bx defN 07-Jan-09 09:41 022-10604-034.dmg
