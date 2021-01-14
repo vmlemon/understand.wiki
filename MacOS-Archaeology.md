@@ -28,7 +28,7 @@ It remains supported by MacOS 11, Linux, and other operating systems, capable of
 ### iPhone Software Update (IPSW) Capsule
 A ZIP archive, with the file name suffix `.ipsw` is used, to deliver OS updates, to iOS-based devices, containing a standardised layout. There seems to be a simplified version, exclusively for M1 Macs, that contains, only a ZLib-compressed disk image (`.dmg`), that can be converted into a raw image, for further inspection, as well as a hybrid version, containing files for both M1, and x86 Macs.
 
-<script src="https://gist.github.com/vmlemon/10a9e946a4f85bfc3987b0e095a67589.js"></script>  
+{% gist 10a9e946a4f85bfc3987b0e095a67589 %}
 
 ### UEFI GUID Partition Table (GPT)
 Standard tools, such as `parted`, and `fdisk` can be used, to manipulate this partition table scheme, that was originally designed for Itanium-based systems, and recycled, with the switch from the legacy, IBM/Lenovo-compatible BIOS, and 32-bit x86, to UEFI, and x86-64, in mass-market Windows-compatible PCs. 
