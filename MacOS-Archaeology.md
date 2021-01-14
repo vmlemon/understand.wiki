@@ -17,6 +17,8 @@ It was replaced, entirely by UEFI, during the x86 transition, although vestiges 
 
 It was also implemented in SPARC-based systems, from Sun Microsystems (now Oracle), as part of the OpenBoot firmware (an implementation of OpenFirmware technology), and is slowly gaining adoption, as a hardware description mechanism, in modern ARM-based embedded systems. 
 
+![Technology inheritance flow, for the DeviceTree data structure](https://raw.githubusercontent.com/wiki/vmlemon/understand/DeviceTreeInheritance.png)
+
 ## File Formats, and File Systems
 ### Apple Partition Map (APM)
 This partitioning scheme was introduced to enable support for partitions on SCSI-based drives, connected to the Macintosh II/SE models, and is still used on optical discs, and with disk image files intended for use on Mac OS X. It was the default partitioning scheme, for bootable drives, used for the Mac OS, until the switch from PowerPC, to x86-64, where it was replaced with GPT.
