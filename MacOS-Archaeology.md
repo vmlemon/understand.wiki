@@ -28,6 +28,27 @@ It remains supported by MacOS 11, Linux, and other operating systems, capable of
 ### iPhone Software Update (IPSW) Capsule
 A ZIP archive, with the file name suffix `.ipsw` is used, to deliver OS updates, to iOS-based devices, containing a standardised layout. There seems to be a simplified version, exclusively for M1 Macs, that contains, only a ZLib-compressed disk image (`.dmg`), that can be converted into a raw image, for further inspection, as well as a hybrid version, containing files for both M1, and x86 Macs.
 
+### UEFI GUID Partition Table (GPT)
+Standard tools, such as `parted`, and `fdisk` can be used, to manipulate this partition table scheme, that was originally designed for Itanium-based systems, and recycled, with the switch from the legacy, IBM/Lenovo-compatible BIOS, and 32-bit x86, to UEFI, and x86-64, in mass-market Windows-compatible PCs. 
+
+GPT was introduced to the MacOS, with the transition from PowerPC, to x86, as part of the EFI specifications, and remains in use on M1-based Macs (since MacOS 11), even if UEFI was replaced with modified iBoot, for the boot process. 
+
+### Apple File System (APFS)
+The new, proprietary file system, that was introduced to MacOS 10.13, and iOS 10.3, to replace HFS+, as the default file system. 
+
+### Hierarchical File System (HFS) Family
+The HFS file system family introduced nested directories, to the legacy Macintosh File System, as well as a number of long-lived data structures, and technologies, that are retained, in MacOS, such as Finder Labels, and Comments, Stationary Pads, and Resource Forks. HFS+ added journalling, and case-sensitivity extensions, as well as support for BSD UNIX flags, symbolic links, and hard links, to improve UNIX compatibility, during the transition to Mac OS X. 
+
+## APIs, and Frameworks
+### Carbon
+The Carbon framework is one of the longest-lived components of MacOS, that provides a direct linkage to the Classic Mac OS, due to being derived from the original Macintosh Toolbox APIs, and codebase, that were gradually ported from Pascal, to procedural C. It was ostensibly deprecated, for new development, and was not supposed to be usable for developing new x86-64 applications, for the Mac - however, it still forms part of MacOS 11, as it is used as a substrate for several legacy technologies, that are still pervasive, throughout the system.
+
+### Open Scripting Architecture (OSA)/AppleEvents/AppleScript
+OSA was always aligned closely with Carbon, and various MacOS components (e.g. Finder) still expose AppleEvent dictionaries, for automation, and scripting. 
+
+## Update Capsule Contents
+
+### `UniversalMac_11.1_20C69_Restore.ipsw`
 
     tyson@LAPTOP-DLKF0EOO:~$ zipinfo UniversalMac_11.1_20C69_Restore.ipsw
     Archive:  UniversalMac_11.1_20C69_Restore.ipsw
@@ -612,6 +633,7 @@ A ZIP archive, with the file name suffix `.ipsw` is used, to deliver OS updates,
     -rw    -r--r--  4.5 unx    11254 bx defN 07-Jan-09 09:41 usr/standalone/bootcaches.plist
     578 files, 14476737865 bytes uncompressed, 13900324498 bytes compressed:  4.0%
 
+### `UniversalMac_11.0.1_20B29_Restore.ipsw`
     Archive:  UniversalMac_11.0.1_20B29_Restore.ipsw
     Zip file size: 13610186458 bytes, number of entries: 585
     -rw-r--r--  4.5 unx 901597241 bx defN 07-Jan-09 09:41 022-10604-034.dmg
@@ -1202,20 +1224,3 @@ A ZIP archive, with the file name suffix `.ipsw` is used, to deliver OS updates,
     585 files, 14182379215 bytes uncompressed, 13610064352 bytes compressed:  4.0%
 
 
-### UEFI GUID Partition Table (GPT)
-Standard tools, such as `parted`, and `fdisk` can be used, to manipulate this partition table scheme, that was originally designed for Itanium-based systems, and recycled, with the switch from the legacy, IBM/Lenovo-compatible BIOS, and 32-bit x86, to UEFI, and x86-64, in mass-market Windows-compatible PCs. 
-
-GPT was introduced to the MacOS, with the transition from PowerPC, to x86, as part of the EFI specifications, and remains in use on M1-based Macs (since MacOS 11), even if UEFI was replaced with modified iBoot, for the boot process. 
-
-### Apple File System (APFS)
-The new, proprietary file system, that was introduced to MacOS 10.13, and iOS 10.3, to replace HFS+, as the default file system. 
-
-### Hierarchical File System (HFS) Family
-The HFS file system family introduced nested directories, to the legacy Macintosh File System, as well as a number of long-lived data structures, and technologies, that are retained, in MacOS, such as Finder Labels, and Comments, Stationary Pads, and Resource Forks. HFS+ added journalling, and case-sensitivity extensions, as well as support for BSD UNIX flags, symbolic links, and hard links, to improve UNIX compatibility, during the transition to Mac OS X. 
-
-## APIs, and Frameworks
-### Carbon
-The Carbon framework is one of the longest-lived components of MacOS, that provides a direct linkage to the Classic Mac OS, due to being derived from the original Macintosh Toolbox APIs, and codebase, that were gradually ported from Pascal, to procedural C. It was ostensibly deprecated, for new development, and was not supposed to be usable for developing new x86-64 applications, for the Mac - however, it still forms part of MacOS 11, as it is used as a substrate for several legacy technologies, that are still pervasive, throughout the system.
-
-### Open Scripting Architecture (OSA)/AppleEvents/AppleScript
-OSA was always aligned closely with Carbon, and various MacOS components (e.g. Finder) still expose AppleEvent dictionaries, for automation, and scripting. 
