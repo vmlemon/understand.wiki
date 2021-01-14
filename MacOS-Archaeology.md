@@ -5,7 +5,7 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 
 ### Materials
 * MacOS 11 installation packages, in IPSW capsule (ZIP) format, are available from [IPSW.me](https://ipsw.me/Macmini9,1) (`UniversalMac_11.1_20C69_Restore.ipsw`, and `UniversalMac_11.0.1_20B29_Restore.ipsw` are available, as of writing, and images are identical, for all current M1-based systems)
-* The `unar`, or `unzip` utilities can be used, to extract the IPSW capsule, to retrieve the unencrypted disk image containing the OS, on a Linux/UNIX system
+* The `unzip` utility can be used, to extract the IPSW capsule, to retrieve the unencrypted disk image containing the OS, on a Linux/UNIX system - presently, `unar` will not extract all of the contents, due to a bug
 * The `dmg2img` utility can be used, to convert the ZLib-compressed disk image, into a raw, uncompressed disk image
 * The `unar` utility supports unpacking many Macintosh-specific compression, and archival formats
 
@@ -26,7 +26,7 @@ This partitioning scheme was introduced to enable support for partitions on SCSI
 It remains supported by MacOS 11, Linux, and other operating systems, capable of reading Macintosh disks, or booting on Motorola 68k/PowerPC-based Macintosh hardware. It is unknown, if an M1 Mac is capable of booting MacOS, from an APM-based disk.
 
 ### iPhone Software Update (IPSW) Capsule
-A ZIP archive, with the file name suffix `.ipsw` is used, to deliver OS updates, to iOS-based devices, containing a standardised layout. There seems to be a simplified version, exclusively for M1 Macs, that contains, only a ZLib-compressed disk image (`.dmg`), that can be converted into a raw image, for further inspection, as well as a hybrid version, containing files for both M1, and x86 Macs.
+A ZIP archive, with the file name suffix `.ipsw` is used, to deliver OS updates, to iOS-based devices, containing a standardised layout. As of MacOS 11.x, these contain firmware, and OS files for both M1, and x86 Macs. 
 
 ### UEFI GUID Partition Table (GPT)
 Standard tools, such as `parted`, and `fdisk` can be used, to manipulate this partition table scheme, that was originally designed for Itanium-based systems, and recycled, with the switch from the legacy, IBM/Lenovo-compatible BIOS, and 32-bit x86, to UEFI, and x86-64, in mass-market Windows-compatible PCs. 
