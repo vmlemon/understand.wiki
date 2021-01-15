@@ -1412,4 +1412,4 @@ MacOS build 20B29 ships with [DTrace 370.40.1](https://opensource.apple.com/sour
 
 Importing this into Microsoft Excel, and generating a PivotTable, we can establish that the majority of the files were sourced from the IllumOS repository, with the remaining majority being sourced from FreeBSD - however, some were clearly bifurcated from either project's repository, for technical reasons (FreeBSD [revision 322773](https://svnweb.freebsd.org/base?view=revision&revision=322773) is called out, in at least one file, as a bug fix). Minor alterations, for formatting/style have been made, for this document. 
 
-DTrace, itself was first imported in Mac OS X 10.5. 
+DTrace, itself was first imported in Mac OS X 10.5, and the `dtrace.plist` file calls out `on-src-20060828`, from the defunct OpenSolaris Website, as a source of DTrace source code. 
