@@ -1396,3 +1396,18 @@ $NetBSD:
 # $NetBSD: zforce,v 1.2 2003/12/28 12:43:43 wiz Exp $
 NetBSD
 ```
+### Solaris/IllumOS
+MacOS build 20B29 ships with [https://opensource.apple.com/source/dtrace/dtrace-370.40.1/](DTrace 370.40.1) (although the version cannot be ascertained, from merely examining the strings of the installation images, due to compression), and Apple conveniently provide a `FileOrigins` Tab-Separated Values (TSV) file, which nicely separates the mix of files, from FreeBSD, and Solaris (by way of IllumOS), in this release. 
+
+| Project of Origin                                                   | Number of Files |
+|---------------------------------------------------------------------|-------------------|
+| IllumOS                                                             | 149               |
+| FreeBSD                                                             | 122               |
+| FreeBSD   (sys/cddl/contrib/opensolaris/uts/common/sys/ctf_api.h)     | 1                 |
+| FreeBSD   (cddl/contrib/opensolaris/common/ctf/ctf_lib.c)             | 1                 |
+| IllumOS   (usr/src/tools/ctf/dwarf/common/cmplrs/dwarf_addr_finder.h) | 1                 |
+| FreeBSD   (cddl/contrib/opensolaris/lib/libctf/common/libctf.h)       | 1                 |
+| FreeBSD   (sys/cddl/contrib/opensolaris/uts/common/sys/ctf.h)         | 1                 |
+| Total Files                                                         | 276               |
+
+Importing this into Microsoft Excel, and generating a PivotTable, we can establish that the majority of the files were sourced from the IllumOS repository, with the remaining majority being sourced from FreeBSD - however, some were clearly bifurcated from either project's repository, for technical reasons. Minor alterations, for formatting/style have been made, for this document.
