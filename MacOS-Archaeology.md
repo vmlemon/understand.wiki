@@ -124,6 +124,7 @@ Version [342.40.5](https://opensource.apple.com/source/DiskArbitration/DiskArbit
 Version [1310.40.42](https://opensource.apple.com/source/mDNSResponder/mDNSResponder-1310.40.42/) of the `mDNSResponder` daemon is supplied with Mac OS 11.0.1. Despite the claims of the ReadMe file, ports for VxWorks, Mac OS 9, and Windows have been removed, in this release.
 
 ## XNU Kernel
+Version [7195.50.7.100.1](https://opensource.apple.com/source/xnu/xnu-7195.50.7.100.1/) of XNU is included with MacOS 11.0.1. It lacks support for PowerPC, but includes most of the source code, for the ports to 32-bit/64-bit ARM, and x86 CPUs. It includes Mach Operating System components, developed through 1987-1991, at Carnegie Mellon University, and OSF, likely corresponding to Mach 2.5-3.
 
 ## Update Capsule Contents
 
