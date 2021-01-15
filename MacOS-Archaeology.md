@@ -33,18 +33,42 @@ Standard tools, such as `parted`, and `fdisk` can be used, to manipulate this pa
 
 GPT was introduced to the MacOS, with the transition from PowerPC, to x86, as part of the EFI specifications, and remains in use on M1-based Macs (since MacOS 11), even if UEFI was replaced with modified iBoot, for the boot process. 
 
+### XML Property Lists
+The [Document Type Definition 1.0](http://www.apple.com/DTDs/PropertyList-1.0.dtd) XML serialisation, of property lists has been in long-standing use, in Mac OS X. 
+
 ### Apple File System (APFS)
 The new, proprietary file system, that was introduced to MacOS 10.13, and iOS 10.3, to replace HFS+, as the default file system. 
 
 ### Hierarchical File System (HFS) Family
 The HFS file system family introduced nested directories, to the legacy Macintosh File System, as well as a number of long-lived data structures, and technologies, that are retained, in MacOS, such as Finder Labels, and Comments, Stationary Pads, and Resource Forks. HFS+ added journalling, and case-sensitivity extensions, as well as support for BSD UNIX flags, symbolic links, and hard links, to improve UNIX compatibility, during the transition to Mac OS X. 
 
+### Application Bundles (`.app`)
+These were introduced into MacOS, via NeXTSTEP, although an implementation was previewed, in Mac OS 9, where it saw limited use, by certain applications.
+
+### DECMPFS File System Compression
+Many of the files supplied in the installation, and recovery image are compressed, using this technique, that stores data in an extended attribute (`com.apple.decmpfs`).
+
+### Mach-O 
+The Mach-O executable format was introduced into MacOS, via NeXTSTEP, and Rhapsody, and has been extended, several times to add support for new features, and architectures.
+
+### Adobe Extensible Metadata Platform (XMP)
+This is an XML-based system, for embedding arbitary metadata into graphics files, similar in concept to EXIF. Many of the JPEG, and PNG image files, shipped with MacOS include XMP metadata, that was retained during their creation. 
+
 ## APIs, and Frameworks
 ### Carbon
 The Carbon framework is one of the longest-lived components of MacOS, that provides a direct linkage to the Classic Mac OS, due to being derived from the original Macintosh Toolbox APIs, and codebase, that were gradually ported from Pascal, to procedural C. It was ostensibly deprecated, for new development, and was not supposed to be usable for developing new x86-64 applications, for the Mac - however, it still forms part of MacOS 11, as it is used as a substrate for several legacy technologies, that are still pervasive, throughout the system.
 
+The [Human Interface Toolbox](http://mirror.informatimago.com/next/developer.apple.com/carbon/HIToolbox_feature.html) (`HIToolbox.framework`) component of Carbon, was introduced in Mac OS 10.0, as a descendent of the legacy Macintosh Toolbox, via CarbonLib, in Mac OS 9. 
+
+The `HIView`, and `HIObject` classes have been present, since Mac OS 10.2, and remain, in MacOS 11.x. 
+
 ### Open Scripting Architecture (OSA)/AppleEvents/AppleScript
-OSA was always aligned closely with Carbon, and various MacOS components (e.g. Finder) still expose AppleEvent dictionaries, for automation, and scripting. 
+OSA was always aligned closely with Carbon, and various MacOS components (e.g. Finder) still expose AppleEvent dictionaries, for automation, and scripting. Parts of this are implemented, in `OpenScripting.framework`.
+
+### Ink.framework
+The Ink Framework (AKA, InkWell) 
+
+### OpenDirectory
 
 ## Update Capsule Contents
 
