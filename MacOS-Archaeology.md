@@ -15,7 +15,7 @@ The [DeviceTree](www.devicetree.org) data structure was introduced to the Mac, a
 
 It was replaced, entirely by UEFI, during the x86 transition, although vestiges of its style, and syntax have pervaded modern Apple firmware, and software (e.g. the `AppleTV2,1` nomenclature), and makes a return, albeit without the OpenFirmware environment, for the iOS product family, and M1 Macs, as an iBoot payload.
 
-It was also implemented in SPARC-based systems, from Sun Microsystems (now Oracle), as part of the OpenBoot firmware (an implementation of OpenFirmware technology), and is slowly gaining adoption, as a hardware description mechanism, in modern ARM-based embedded systems. 
+It was also implemented in SPARC-based systems, from Sun Microsystems (now Oracle), as part of the OpenBoot firmware (an implementation of OpenFirmware technology), an x86-based sytem (OLPC), and was carried forward, from OpenFirmware, to [LoPAPR](https://github.com/OpenPOWERFoundation/Linux-Architecture-Reference) (on POWER systems), and is slowly gaining adoption, as a hardware description mechanism, in modern ARM-based embedded systems. 
 
 ![Technology inheritance flow, for the DeviceTree data structure](https://raw.githubusercontent.com/wiki/vmlemon/understand/DeviceTreeInheritance.png)
 
