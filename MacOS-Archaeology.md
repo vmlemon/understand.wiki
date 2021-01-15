@@ -10,9 +10,9 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 * The `unar` utility supports unpacking many Macintosh-specific compression, and archival formats, including XAR (used for `EmbeddedOSFirmware.pkg`)
 
 ### Darwin Releases
-Whilst the main focus is on high-level "excavation", of published binary release packages, Apple occasionally release parts of the MacOS codebase, under the Darwin initiative, as Open Source packages.
+Whilst the main focus is on high-level "excavation", of published binary release packages, Apple occasionally release parts of the MacOS codebase, under the Darwin initiative, as Open Source packages. 
 
-* [MacOS 10.01](https://opensource.apple.com/release/macos-1101.html) Open Source Packages
+* [MacOS 11.01](https://opensource.apple.com/release/macos-1101.html) Open Source Packages
 
 ## Data Structures
 ### OpenFirmware DeviceTree
