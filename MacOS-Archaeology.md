@@ -1410,4 +1410,6 @@ MacOS build 20B29 ships with [https://opensource.apple.com/source/dtrace/dtrace-
 | FreeBSD   (sys/cddl/contrib/opensolaris/uts/common/sys/ctf.h)         | 1                 |
 | Total Files                                                         | 276               |
 
-Importing this into Microsoft Excel, and generating a PivotTable, we can establish that the majority of the files were sourced from the IllumOS repository, with the remaining majority being sourced from FreeBSD - however, some were clearly bifurcated from either project's repository, for technical reasons. Minor alterations, for formatting/style have been made, for this document.
+Importing this into Microsoft Excel, and generating a PivotTable, we can establish that the majority of the files were sourced from the IllumOS repository, with the remaining majority being sourced from FreeBSD - however, some were clearly bifurcated from either project's repository, for technical reasons (FreeBSD [revision 322773](https://svnweb.freebsd.org/base?view=revision&revision=322773) is called out, in at least one file, as a bug fix). Minor alterations, for formatting/style have been made, for this document. 
+
+DTrace, itself was first imported in Mac OS X 10.5. 
