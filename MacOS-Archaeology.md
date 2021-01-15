@@ -96,6 +96,9 @@ _/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.fra
 ### Open Scripting Architecture (OSA)/AppleEvents/AppleScript
 OSA was always aligned closely with Carbon, and various MacOS components (e.g. Finder) still expose AppleEvent dictionaries, for automation, and scripting. Parts of this are implemented, in `OpenScripting.framework`.
 
+### Objective-C
+The [`objc4-818.2`](https://opensource.apple.com/source/objc4/objc4-818.2/) package is supplied with MacOS 11.0.1, and can be built for Windows, and MacOS, and some vestigial iOS support exists. Portions of the implementation bear NeXT Software, Inc. copyright headers, or are modified from files provided by `llvmCore-3425.0.31`/`clang-1100.247.11.10.9`. 32-bit/64-bit ARM, and x86 platforms are also supported, in this version.
+
 ### Cocoa
 Foundation, CoreFoundation, CFNet, CoreServices, CoreGraphics
 ### ColorSync
