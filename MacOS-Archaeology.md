@@ -46,6 +46,12 @@ The [Document Type Definition 1.0](http://www.apple.com/DTDs/PropertyList-1.0.dt
 ### Apple File System (APFS)
 The new, proprietary file system, that was introduced to MacOS 10.13, and iOS 10.3, to replace HFS+, as the default file system. 
 
+### Microsoft File Allocation Table (FAT) Family
+The [msdosfs-435.40.5](https://opensource.apple.com/source/msdosfs/msdosfs-435.40.5/) package is included with MacOS 11.0.1, as an implementation of the FAT file system family (excluding ExFAT). Portions of the test suite are written in Swift, and Python, instead of C++, or Objective-C, as is customary, for some Apple projects. The `fsck_msdos` utility is derived from NetBSD 1.4-1.4.1.
+
+### Microsoft New Technology File System (NTFS)
+The `[ntfs-105.40.1](https://opensource.apple.com/source/ntfs/ntfs-105.40.1/)` package is included with MacOS 11.0.1, as a bespoke implementation of NTFS, developed by an engineer at Tuxera, for Apple. It does not contain source code from Microsoft, but is dual-licensed, under the BSD License, and the GPLv2.
+
 ### Hierarchical File System (HFS) Family
 The HFS file system family introduced nested directories, to the legacy Macintosh File System, as well as a number of long-lived data structures, and technologies, that are retained, in MacOS, such as Finder Labels, and Comments, Stationary Pads, and Resource Forks. HFS+ added journalling, and case-sensitivity extensions, as well as support for BSD UNIX flags, symbolic links, and hard links, to improve UNIX compatibility, during the transition to Mac OS X. 
 
@@ -108,6 +114,9 @@ S/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Ink.framework
 ### Quartz
 ### QuickTime
 
+## DiskArbitration
+Version [342.40.5](https://opensource.apple.com/source/DiskArbitration/DiskArbitration-342.40.5/) of the `DiskArbitation is included with MacOS 11.0.1. It uses the XPC IPC framework, and includes a portion of code, released by The University of California, Berkeley.
+ 
 ## `mDNSResponder`
 Version [1310.40.42](https://opensource.apple.com/source/mDNSResponder/mDNSResponder-1310.40.42/) of the `mDNSResponder` daemon is supplied with Mac OS 11.0.1. Despite the claims of the ReadMe file, ports for VxWorks, Mac OS 9, and Windows have been removed, in this release.
 
