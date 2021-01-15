@@ -38,6 +38,8 @@ Standard tools, such as `parted`, and `fdisk` can be used, to manipulate this pa
 
 GPT was introduced to the MacOS, with the transition from PowerPC, to x86, as part of the EFI specifications, and remains in use on M1-based Macs (since MacOS 11), even if UEFI was replaced with modified iBoot, for the boot process. 
 
+The [`gpt-19`](https://opensource.apple.com/source/gpt/gpt-19/) package provides part of the implementation, in Mac OS 11.0.1, and is likely derived from FreeBSD 7.3, given the 10/02/2010 reference, in the header of the MakeFile. 
+
 ### XML Property Lists
 The [Document Type Definition 1.0](http://www.apple.com/DTDs/PropertyList-1.0.dtd) XML serialisation, of property lists has been in long-standing use, in Mac OS X. 
 
