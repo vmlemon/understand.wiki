@@ -108,6 +108,8 @@ S/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Ink.framework
 ### Quartz
 ### QuickTime
 
+## `mDNSResponder`
+Version [1310.40.42](https://opensource.apple.com/source/mDNSResponder/mDNSResponder-1310.40.42/) of the `mDNSResponder` daemon is supplied with Mac OS 11.0.1. Despite the claims of the ReadMe file, ports for VxWorks, Mac OS 9, and Windows have been removed, in this release.
 
 ## Update Capsule Contents
 
