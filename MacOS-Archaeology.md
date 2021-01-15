@@ -1314,3 +1314,28 @@ FreeBSD UFS2
 FreeBSD Vinum
 ```
 Judging from the [release timeline](https://en.wikipedia.org/wiki/FreeBSD_version_history), on Wikipedia, GPT support was introduced into FreeBSD, gradually, between 6.4, and 8.1, where `src/sbin/gpt/add.c` was forked from, and the oldest file (`src/bin/dd/position.c`), was likely updated, between FreeBSD 4.5-4.6. Some other files, were likely updated, between 5.4-6.0.
+
+### NetBSD
+
+As with FreeBSD, portions of NetBSD can be found, by examining the strings, in the top-level files:
+```
+$NetBSD: 
+NetBSD
+$NetBSD$
+M@$NetBSD: getm
+ Copyright (c) 1998 The NetBSD Foun
+$NetBSD: 
+ Copyright (c) 1999 The NetBSD Foun
+$NetBSD: 
+$NetBSD: 
+$NetBSD: 
+	$NetBSD: 
+ *	$NetBSD: getopt,v 1.5 1997/11/01 06:23:38 lukem Exp $
+0.\"	$NetBSD: man.template,v 1.2 1997/03/25 07:20:00 mikel Exp $
+.\"	$NetBSD: man.template,v 1.2 1997/03/25 07:20:00 mikel Exp $
+1.\"	$NetBSD: mdoc.template,v 1.2 1997/03/25 07:20:01 mikel Exp $
+# $NetBSD: zforce,v 1.2 2003/12/28 12:43:43 wiz Exp $
+# $NetBSD: zforce,v 1.2 2003/12/28 12:43:43 wiz Exp $
+# $NetBSD: zforce,v 1.2 2003/12/28 12:43:43 wiz Exp $
+NetBSD
+```
