@@ -49,7 +49,10 @@ OSA was always aligned closely with Carbon, and various MacOS components (e.g. F
 ## Update Capsule Contents
 
 ### `UniversalMac_11.1_20C69_Restore.ipsw`
+
 <details>
+  <summary>This Capsule contains the following files, for both ARM, and x86-based machines...</summary>
+
 ```
     tyson@LAPTOP-DLKF0EOO:~$ zipinfo UniversalMac_11.1_20C69_Restore.ipsw
     Archive:  UniversalMac_11.1_20C69_Restore.ipsw
@@ -637,8 +640,12 @@ OSA was always aligned closely with Carbon, and various MacOS components (e.g. F
 </details>
 
 ### `UniversalMac_11.0.1_20B29_Restore.ipsw`
+
 <details>
+  <summary>This Capsule contains the following files, for both ARM, and x86-based machines...</summary>
+
 ```
+
     Archive:  UniversalMac_11.0.1_20B29_Restore.ipsw
     Zip file size: 13610186458 bytes, number of entries: 585
     -rw-r--r--  4.5 unx 901597241 bx defN 07-Jan-09 09:41 022-10604-034.dmg
