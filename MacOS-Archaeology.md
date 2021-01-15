@@ -1237,3 +1237,80 @@ OSA was always aligned closely with Carbon, and various MacOS components (e.g. F
 ```
 </details>
 
+## Contributions from Other OSes
+### FreeBSD
+
+Running `strings | grep FreeBSD` against the files in the top level directory, of the unpacked MacOS 11.0.1 IPSW, and using `uniq`, as a filter, we receive the following:
+
+```
+FreeBSD81
+$FreeBSD: src/lib
+$FreeBSD$
+# $FreeBSD$
+$FreeBSD: src/etc/2#
+$FreeBSD: src/lib
+FreeBSD
+FreeBSD_k
+k@$FreeBSD$
+Z@$FreeBSD: src/bin/
+$FreeBSD: src/bin/
+$FreeBSD: src/bin/cp/utils.c,v 
+k@$FreeBSD
+t@$FreeBSD: src/bin/dd/position.c,v 1.20 2002/
+$FreeBSD: src/bin/df
+k@$FreeBSD: src/bin/
+$FreeBSD: src/bin/ed/buf.c,v 1.22 2002/06/30 05:13:53 obrien Exp $
+k@$FreeBSD: src/bin/(F0	
+k@$FreeBSD$
+t@$FreeBSD: src/bin/l
+t@$FreeBSD: src/bin/ls/cmp.c,v 1.12 2002/06/30 05:13:54 obrien Exp $
+$FreeBSD: src/bin/
+$FreeBSD: src/bin/mv
+1f@$FreeBSD: src/bin/ps/fmt.c,v 1.34 2004/06/22 02:18:29 gad Exp $
+k@$FreeBSD: src/bin/
+$FreeBSD: src/bin/rm
+$FreeBSD: src/bin/
+k@$FreeBSD: src/bin/
+f@$FreeBSD: src/bin/
+k@$FreeBSD$
+$FreeBSD: src/bin/rm
+$tI(knN$FreeBSD: src/sbin/
+Z@$FreeBSD: src
+t@$FreeBSD: src/bin/ F(
+t@$FreeBSD: src
+Z@$FreeBSD: src
+$FreeBSD: src
+Z@$FreeBSD: src
+# $FreeBSD: src/usr.bin/alias/generic.sh,v 1.2 2005/10/24 22:32:19 cperciva Exp $
+k@$FreeBSD: src
+f@$FreeBSD: src
+Z@$FreeBSD: src
+k@$FreeBSD: src
+Z@$FreeBSD: src
+$FreeBSD: src
+Z@$FreeBSD: src
+$FreeBSD
+Z@$FreeBSD: src
+t@$FreeBSD: src
+$FreeBSD$8
+t@$FreeBSD: src
+$FreeBSD: src
+Z@$FreeBSD: src
+$FreeBSD: src
+A$FreeBSD: src/sbin/gpt/add.c,v 1.15.2.1.6.1 2010/02/10 00:26:20 kensmith Exp $
+# $FreeBSD: src/usr.bin/locate/locate/locate.rc,v 1.9 2005/08/22 08:22:48 cperciva Exp $
+# $FreeBSD: src/usr.bin/alias/generic.sh,v 1.2 2005/10/24 22:32:19 cperciva Exp $
+# $FreeBSD: src/usr.bin/gzip/zforce,v 1.1 2007/01/26 10:19:07 delphij Exp $
+# $FreeBSD: src/usr.bin/locate/locate/locate.rc,v 1.9 2005/08/22 08:22:48 cperciva Exp $
+# $FreeBSD: src/usr.bin/alias/generic.sh,v 1.2 2005/10/24 22:32:19 cperciva Exp $
+# $FreeBSD: src/usr.bin/gzip/zforce,v 1.1 2007/01/26 10:19:07 delphij Exp $
+# $FreeBSD: src/usr.bin/locate/locate/locate.rc,v 1.9 2005/08/22 08:22:48 cperciva Exp $
+# $FreeBSD: src/usr.bin/alias/generic.sh,v 1.2 2005/10/24 22:32:19 cperciva Exp $
+# $FreeBSD: src/usr.bin/gzip/zforce,v 1.1 2007/01/26 10:19:07 delphij Exp $
+FreeBSD Data
+FreeBSD Swap
+FreeBSD UFS
+FreeBSD UFS2
+FreeBSD Vinum
+```
+Judging from the [release timeline](https://en.wikipedia.org/wiki/FreeBSD_version_history), on Wikipedia, GPT support was introduced into FreeBSD, gradually, between 6.4, and 8.1, where `src/sbin/gpt/add.c` was forked from, and the oldest file (`src/bin/dd/position.c`), was likely updated, between FreeBSD 4.5-4.6. 
