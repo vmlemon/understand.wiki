@@ -123,6 +123,8 @@ Version [342.40.5](https://opensource.apple.com/source/DiskArbitration/DiskArbit
 ## `mDNSResponder`
 Version [1310.40.42](https://opensource.apple.com/source/mDNSResponder/mDNSResponder-1310.40.42/) of the `mDNSResponder` daemon is supplied with Mac OS 11.0.1. Despite the claims of the ReadMe file, ports for VxWorks, Mac OS 9, and Windows have been removed, in this release.
 
+## XNU Kernel
+
 ## Update Capsule Contents
 
 ### `UniversalMac_11.1_20C69_Restore.ipsw`
