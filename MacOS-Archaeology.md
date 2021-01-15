@@ -12,7 +12,7 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 ### Darwin Releases
 Whilst the main focus is on high-level "excavation", of published binary release packages, Apple occasionally release parts of the MacOS codebase, under the Darwin initiative, as Open Source packages. 
 
-* [MacOS 11.01](https://opensource.apple.com/release/macos-1101.html) Open Source archives, corresponding to [build B20B20](https://github.com/vmlemon/understand/wiki/Darwin-Releases#macos-1101---b20b29).
+* [MacOS 11.01](https://opensource.apple.com/release/macos-1101.html) Open Source archives, corresponding to [build 20B29](https://github.com/vmlemon/understand/wiki/Darwin-Releases#macos-1101---b20b29).
 
 ## Data Structures
 ### OpenFirmware DeviceTree
