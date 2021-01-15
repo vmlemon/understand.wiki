@@ -9,6 +9,11 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 * The `dmg2img` utility can be used, to convert the ZLib-compressed `AppleDiagnostics.dmg` disk image, into a raw, uncompressed disk image - a [modified version](https://github.com/Lekensteyn/dmg2img) is necessary, to convert the LZFSE/LZVN-compressed `038-90474-033.dmg` images
 * The `unar` utility supports unpacking many Macintosh-specific compression, and archival formats, including XAR (used for `EmbeddedOSFirmware.pkg`)
 
+### Darwin Releases
+Whilst the main focus is on high-level "excavation", of published binary release packages, Apple occasionally release parts of the MacOS codebase, under the Darwin initiative, as Open Source packages.
+
+* [MacOS 10.01](https://opensource.apple.com/release/macos-1101.html) Open Source Packages
+
 ## Data Structures
 ### OpenFirmware DeviceTree
 The [DeviceTree](www.devicetree.org) data structure was introduced to the Mac, after the switch from Motorola 68k, to PowerPC, as part of the process of making the Macintosh firmware CHRP-compliant, during implementation of OpenFirmware, and the switch from placing the Toolbox ROM code in a fixed, read-only memory chip, to providing it as an upgradable software component, shipped on-disk with the Classic Mac OS. 
