@@ -49,7 +49,7 @@ OSA was always aligned closely with Carbon, and various MacOS components (e.g. F
 ## Update Capsule Contents
 
 ### `UniversalMac_11.1_20C69_Restore.ipsw`
-
+<details>
     tyson@LAPTOP-DLKF0EOO:~$ zipinfo UniversalMac_11.1_20C69_Restore.ipsw
     Archive:  UniversalMac_11.1_20C69_Restore.ipsw
     Zip file size: 13900445626 bytes, number of entries: 578
@@ -632,8 +632,10 @@ OSA was always aligned closely with Carbon, and various MacOS components (e.g. F
     drwxr-xr-x  4.5 unx        0 bx stor 07-Jan-09 09:41 usr/standalone/
     -rw    -r--r--  4.5 unx    11254 bx defN 07-Jan-09 09:41 usr/standalone/bootcaches.plist
     578 files, 14476737865 bytes uncompressed, 13900324498 bytes compressed:  4.0%
+</details>
 
 ### `UniversalMac_11.0.1_20B29_Restore.ipsw`
+<details>
     Archive:  UniversalMac_11.0.1_20B29_Restore.ipsw
     Zip file size: 13610186458 bytes, number of entries: 585
     -rw-r--r--  4.5 unx 901597241 bx defN 07-Jan-09 09:41 022-10604-034.dmg
@@ -1222,5 +1224,5 @@ OSA was always aligned closely with Carbon, and various MacOS components (e.g. F
     drwxr-xr-x  4.5 unx    0 bx stor 07-Jan-09 09:41 usr/standalone/
     -rw-r--r--  4.5 unx    11254 bx defN 07-Jan-09 09:41 usr/standalone/bootcaches.plist
     585 files, 14182379215 bytes uncompressed, 13610064352 bytes compressed:  4.0%
-
+</details>
 
