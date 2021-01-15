@@ -49,7 +49,7 @@ The HFS file system family introduced nested directories, to the legacy Macintos
 
 Version [556.41.1](https://opensource.apple.com/source/hfs/hfs-556.41.1/) of the HFS component is supplied, with MacOS Build 20B29. Icons from the Rhapsody Developer Release 2 (creation date 02/05/1999) are still present, in the `hfs_util` subdirectory of the unpacked release archive, and `hfsutil_main.c` was ported from Objective-C (`hfs.util.m`), to ANSI C, as a derivative of the NeXTSTEP/OPENSTEP `macfs.util`, `cdrom.util` and WorkSpace components. Journalling functionality was added, in 2002, coincidental with the release of Mac OS X 10.2.
 
-The core B-Tree implementation is part of `HFS Plus 1.0`, which was originally developed, around 1992-1999, for Mac OS 8.1, and the file history of `BTree.c` explicitly mentions harmonisation of the implementation with Mac OS 8.6. The implementation inside `hfs_chash.c` is marked as `derived from @(#)ufs_ihash.c	8.7 (Berkeley) 5/17/95` (most likely to correspond to [https://archive.org/details/cdrom-4.4-bsdlite-2.0](4.4BSD-Lite Release 2)).
+The core B-Tree implementation is part of `HFS Plus 1.0`, which was originally developed, around 1992-1999, for Mac OS 8.1, and the file history of `BTree.c` explicitly mentions harmonisation of the implementation with Mac OS 8.6. The implementation inside `hfs_chash.c` is marked as `derived from @(#)ufs_ihash.c	8.7 (Berkeley) 5/17/95` (most likely to correspond to [https://archive.org/details/cdrom-4.4-bsdlite-2.0](4.4BSD-Lite Release 2)). Some code from FreeBSD 3.1 is also used.
 
 ### Application Bundles (`.app`)
 These were introduced into MacOS, via NeXTSTEP, although an implementation was previewed, in Mac OS 9, where it saw limited use, by certain applications.
