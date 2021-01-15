@@ -1397,7 +1397,7 @@ $NetBSD:
 NetBSD
 ```
 ### Solaris/IllumOS
-MacOS build 20B29 ships with [https://opensource.apple.com/source/dtrace/dtrace-370.40.1/](DTrace 370.40.1) (although the version cannot be ascertained, from merely examining the strings of the installation images, due to compression), and Apple conveniently provide a `FileOrigins` Tab-Separated Values (TSV) file, which nicely separates the mix of files, from FreeBSD, and Solaris (by way of IllumOS), in this release. 
+MacOS build 20B29 ships with [DTrace 370.40.1](https://opensource.apple.com/source/dtrace/dtrace-370.40.1/) (although the version cannot be ascertained, from merely examining the strings of the installation images, due to compression), and Apple conveniently provide a `FileOrigins` Tab-Separated Values (TSV) file, which nicely separates the mix of files, from FreeBSD, and Solaris (by way of IllumOS), in this release. 
 
 | Project of Origin                                                   | Number of Files |
 |---------------------------------------------------------------------|-------------------|
