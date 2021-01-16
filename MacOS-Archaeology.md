@@ -106,11 +106,14 @@ OSA was always aligned closely with Carbon, and various MacOS components (e.g. F
 The [`objc4-818.2`](https://opensource.apple.com/source/objc4/objc4-818.2/) package is supplied with MacOS 11.0.1, and can be built for Windows, and MacOS, and some vestigial iOS support exists. Portions of the implementation bear NeXT Software, Inc. copyright headers, or are modified from files provided by `llvmCore-3425.0.31`/`clang-1100.247.11.10.9`. 32-bit/64-bit ARM, and x86 platforms are also supported, in this version.
 
 ### Cocoa
-Foundation, CoreFoundation, CFNet, CoreServices, CoreGraphics
+Cocoa includes several components, such as Foundation, CoreFoundation, CFNet, CoreServices, and CoreGraphics.
+
 ### ColorSync
-/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ColorSyncLegacy.framework/Versions/A/ColorSyncLegacy_
-C/System/Library/Frameworks/ColorSync.framework/Versions/A/ColorSync_
-/System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent
+ColourSync is a technology for ensuring accurate colour reproduction, that has been present, since the Classic Mac OS. The MacOS 11 images include at least:
+`/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ColorSyncLegacy.framework/Versions/A/ColorSyncLegacy`
+`/System/Library/Frameworks/ColorSync.framework/Versions/A/ColorSync`
+`/System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent`
+
 ### DiskArbitration
 
 ### Ink.framework
