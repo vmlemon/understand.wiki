@@ -142,6 +142,7 @@ $NetBSD: bcopy.S,v 1.6 1996/11/12 00:50:06 jtc Exp $
 
 ```
 
+Presented as a [Unified Diff](https://raw.githubusercontent.com/wiki/vmlemon/understand/Resources/NBSD141-Darwin-435.40.5_fsck_msdos-main.patch), the MacOS implementation is a clear derivative, of the NetBSD one.
 
 ### Microsoft New Technology File System (NTFS)
 The [`ntfs-105.40.1`](https://opensource.apple.com/source/ntfs/ntfs-105.40.1/) package is included with MacOS 11.0.1, as a bespoke implementation of NTFS, developed by an engineer at Tuxera, for Apple. It does not contain source code from Microsoft, but is dual-licensed, under the BSD License, and the GPLv2.
