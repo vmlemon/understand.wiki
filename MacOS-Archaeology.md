@@ -10,6 +10,7 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 * The `unzip` utility can be used, to extract the IPSW capsule, to retrieve the unencrypted disk image containing the OS, on a Linux/UNIX system - presently, `unar` will not extract all of the contents, due to a bug
 * The `dmg2img` utility can be used, to convert the ZLib-compressed `AppleDiagnostics.dmg` disk image, into a raw, uncompressed disk image - a [modified version](https://github.com/Lekensteyn/dmg2img) is necessary, to convert the LZFSE/LZVN-compressed `038-90474-033.dmg` images
 * The `unar` utility supports unpacking many Macintosh-specific compression, and archival formats, including XAR (used for `EmbeddedOSFirmware.pkg`)
+* [NetBSD 1.4.1](http://archive.netbsd.org/pub/NetBSD-archive/NetBSD-1.4.1/) release archives are available, for analysis, as components of MacOS were imported, from NetBSD releases, of around this time 
 
 ### Darwin Releases
 Whilst the main focus is on high-level "excavation", of published binary release packages, Apple occasionally release parts of the MacOS codebase, under the Darwin initiative, as Open Source packages. 
