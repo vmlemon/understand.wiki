@@ -83,21 +83,21 @@ The Carbon framework is one of the longest-lived components of MacOS, that provi
 
 The [Human Interface Toolbox](http://mirror.informatimago.com/next/developer.apple.com/carbon/HIToolbox_feature.html) (`HIToolbox.framework`) component of Carbon, was introduced in Mac OS 10.0, as a descendent of the legacy Macintosh Toolbox, via CarbonLib, in Mac OS 9. 
 
-The `HIView`, and `HIObject` classes have been present, since Mac OS 10.2, and remain, in MacOS 11.x. 
+The `HIView`, and `HIObject` classes have been present, since Mac OS 10.2, and remain, in MacOS 11.x, and at least the following files have been discovered, in the strings of a recovery image: 
 
-`/System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Support/coreservicesd`
-`/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/ImageCapture.framework/Versions/A/ImageCapture`
-`/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Print.framework/Versions/A/Print`
-`/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/CommonPanels.framework/Versions/A/CommonPanels`
-`/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Help.framework/Versions/A/Help`
-`/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/HIToolbox`
-`/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SpeechRecognition.framework/Versions/A/SpeechRecognition`
-`/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SecurityHI.framework/Versions/A/SecurityHI`
-`/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/CarbonCore`
-`/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/OpenScripting.framework/Versions/A/OpenScripting`
-`/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Ink.framework/Versions/A/Ink`
-`/System/Library/Frameworks/Carbon.framework/Versions/A/Carbon`
-`/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/HIToolbox`
+* `/System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Support/coreservicesd`
+* `/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/ImageCapture.framework/Versions/A/ImageCapture`
+* `/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Print.framework/Versions/A/Print`
+* `/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/CommonPanels.framework/Versions/A/CommonPanels`
+* `/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Help.framework/Versions/A/Help`
+* `/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/HIToolbox`
+* `/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SpeechRecognition.framework/Versions/A/SpeechRecognition`
+* `/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SecurityHI.framework/Versions/A/SecurityHI`
+* `/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/CarbonCore`
+* `/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/OpenScripting.framework/Versions/A/OpenScripting`
+* `/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Ink.framework/Versions/A/Ink`
+* `/System/Library/Frameworks/Carbon.framework/Versions/A/Carbon`
+* `/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/HIToolbox`
 
 ### Open Scripting Architecture (OSA)/AppleEvents/AppleScript
 OSA was always aligned closely with Carbon, and various MacOS components (e.g. Finder) still expose AppleEvent dictionaries, for automation, and scripting. Parts of this are implemented, in `OpenScripting.framework`.
@@ -110,9 +110,9 @@ Cocoa includes several components, such as Foundation, CoreFoundation, CFNet, Co
 
 ### ColorSync
 ColourSync is a technology for ensuring accurate colour reproduction, that has been present, since the Classic Mac OS. The MacOS 11 images include at least:
-`/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ColorSyncLegacy.framework/Versions/A/ColorSyncLegacy`
-`/System/Library/Frameworks/ColorSync.framework/Versions/A/ColorSync`
-`/System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent`
+* `/System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ColorSyncLegacy.framework/Versions/A/ColorSyncLegacy`
+* `/System/Library/Frameworks/ColorSync.framework/Versions/A/ColorSync`
+* `/System/Library/Frameworks/ColorSync.framework/Versions/A/XPCServices/com.apple.ColorSyncXPCAgent.xpc/Contents/MacOS/com.apple.ColorSyncXPCAgent`
 
 ### DiskArbitration
 
