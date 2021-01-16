@@ -136,10 +136,12 @@ Version [344](https://opensource.apple.com/source/xnu/xnu-344/) of XNU is includ
 
 Rhapsody DR2 was also derived from OSF/1 Revision 1.3, according to [Gunkies](http://gunkies.org/wiki/Darwin), and both [`boolean.h`](https://unix.superglobalmegacorp.com/cgi-bin/cvsweb.cgi/kernel/mach/boolean.h?rev=1.1.1.1;cvsroot=Darwin0), from Darwin 0.1, and running `strings` on the Rhapsody DR2 PowerPC installation ISO, reveals a claim that OSF/1 R1.3 is based on the "`OSF Research Institute MK6.1 (unencumbered) 1/31/1995`" kernel revision.
 
-## `bootstrap_cmds`
-Version [35](https://opensource.apple.com/source/bootstrap_cmds/bootstrap_cmds-35/] is included with Mac OS X 10.2. It seems to be derived from CMU Mach 2.5, and contains an OSF copyright string. This version contains support for 32-bit x86, and PowerPC systems.
+NeXTSTEP 0.9 is based on an early, proprietary version of CMU Mach (version string is "`NeXT Mach/4.3 0.9: Mon May  1 22:51:48 PDT 1989; /sources/projects/mk-0.9.49i0.83/RELEASE (kodak)`"), and 4.3BSD. It is not directly-based on XNU, although XNU is a descendent. 
 
-Version [121](https://opensource.apple.com/source/bootstrap_cmds/bootstrap_cmds-121/] is included with MacOS 11.01. It seems to be derived from CMU Mach 2.5, and contains an OSF copyright string.
+## `bootstrap_cmds`
+Version [opensource.apple.com](35) is included with Mac OS X 10.2. It seems to be derived from CMU Mach 2.5, and contains an OSF copyright string. This version contains support for 32-bit x86, and PowerPC systems.
+
+Version [opensource.apple.com](121) is included with MacOS 11.01. It seems to be derived from CMU Mach 2.5, and contains an OSF copyright string.
 
 ## AppleTalk Stack 
 Version [79](https://opensource.apple.com/source/AppleTalk/AppleTalk-79/] is included with Mac OS X 10.2. The MakeFiles preambles bear NeXT Software, Inc. copyright headers, and part of the AppleTalk Transaction Protocol (ATP) implementation is derived from A/UX 3.0. This feature does not exist, in MacOS 11.0.1. 
