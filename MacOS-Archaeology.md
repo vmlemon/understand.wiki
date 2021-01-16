@@ -127,6 +127,8 @@ Version [1310.40.42](https://opensource.apple.com/source/mDNSResponder/mDNSRespo
 ## XNU Kernel
 Version [7195.50.7.100.1](https://opensource.apple.com/source/xnu/xnu-7195.50.7.100.1/) of XNU is included with MacOS 11.0.1. It lacks support for PowerPC, but includes most of the source code, for the ports to 32-bit/64-bit ARM, and x86 CPUs. It includes Mach Operating System components, developed through 1987-1991, at Carnegie Mellon University, and OSF, likely corresponding to Mach 2.5-3, and OSF/1 Revision 1.3. Support for the IMG4 capsule format is implemented, for ARM-based systems, in this version.
 
+Rhapsody DR2 was also derived from OSF/1 Revision 1.3, according to [Gunkies](http://gunkies.org/wiki/Darwin), and both [`boolean.h`](https://unix.superglobalmegacorp.com/cgi-bin/cvsweb.cgi/kernel/mach/boolean.h?rev=1.1.1.1;cvsroot=Darwin0), from Darwin 0.1, and running `strings` on the Rhapsody DR2 PowerPC installation ISO, reveals a claim that OSF/1 R1.3 is based on the "`OSF Research Institute MK6.1 (unencumbered) 1/31/1995`" kernel revision.
+
 ## `bootstrap_cmds`
 Version [121](https://opensource.apple.com/source/bootstrap_cmds/bootstrap_cmds-121/] is included with MacOS 11.01. It seems to be derived from CMU Mach 2.5, and contains an OSF copyright string.
 
