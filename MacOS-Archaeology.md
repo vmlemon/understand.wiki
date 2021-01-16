@@ -23,7 +23,7 @@ The [DeviceTree](www.devicetree.org) data structure was introduced to the Mac, a
 
 It was replaced, entirely by UEFI, during the x86 transition, although vestiges of its style, and syntax have pervaded modern Apple firmware, and software (e.g. the `AppleTV2,1` nomenclature), and makes a return, albeit without the OpenFirmware environment, for the iOS product family, and M1 Macs, as an iBoot payload.
 
-It was also implemented in SPARC-based systems, from Sun Microsystems (now Oracle), as part of the OpenBoot firmware (an implementation of OpenFirmware technology), an x86-based sytem (OLPC), and was carried forward, from OpenFirmware, to [LoPAPR](https://github.com/OpenPOWERFoundation/Linux-Architecture-Reference) (on POWER systems), and is slowly gaining adoption, as a hardware description mechanism, in modern ARM-based embedded systems. 
+It was also implemented in SPARC-based systems, from Sun Microsystems (now Oracle), as part of the OpenBoot firmware (an implementation of OpenFirmware technology), an x86-based system (OLPC), and was carried forward, from OpenFirmware, to [LoPAPR](https://github.com/OpenPOWERFoundation/Linux-Architecture-Reference) (on POWER systems), and is slowly gaining adoption, as a hardware description mechanism, in modern ARM-based embedded systems. 
 
 ![Technology inheritance flow, for the DeviceTree data structure](https://raw.githubusercontent.com/wiki/vmlemon/understand/DeviceTreeInheritance.png)
 
@@ -132,7 +132,9 @@ Version [7195.50.7.100.1](https://opensource.apple.com/source/xnu/xnu-7195.50.7.
 Rhapsody DR2 was also derived from OSF/1 Revision 1.3, according to [Gunkies](http://gunkies.org/wiki/Darwin), and both [`boolean.h`](https://unix.superglobalmegacorp.com/cgi-bin/cvsweb.cgi/kernel/mach/boolean.h?rev=1.1.1.1;cvsroot=Darwin0), from Darwin 0.1, and running `strings` on the Rhapsody DR2 PowerPC installation ISO, reveals a claim that OSF/1 R1.3 is based on the "`OSF Research Institute MK6.1 (unencumbered) 1/31/1995`" kernel revision.
 
 ## `bootstrap_cmds`
-Version [121](https://opensource.apple.com/source/bootstrap_cmds/bootstrap_cmds-121/] is included with MacOS 11.01. It seems to be derived from CMU Mach 2.5, and contains an OSF copyright string.
+Version [35](https://opensource.apple.com/source/bootstrap_cmds/bootstrap_cmds-35/] is included with Mac OS X 10.2. It seems to be derived from CMU Mach 2.5, and contains an OSF copyright string. This version contains support for 32-bit x86, and PowerPC systems.
+
+Version [35]
 
 ## Update Capsule Contents
 
