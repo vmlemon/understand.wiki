@@ -140,6 +140,10 @@ Version [35](https://opensource.apple.com/source/bootstrap_cmds/bootstrap_cmds-3
 
 Version [121](https://opensource.apple.com/source/bootstrap_cmds/bootstrap_cmds-121/] is included with MacOS 11.01. It seems to be derived from CMU Mach 2.5, and contains an OSF copyright string.
 
+## AppleTalk Stack 
+Version [79](https://opensource.apple.com/source/AppleTalk/AppleTalk-79/] is included with Mac OS X 10.2. The MakeFiles preambles bear NeXT Software, Inc. copyright headers, and part of the AppleTalk Transaction Protocol (ATP) implementation is derived from A/UX 3.0. This feature does not exist, in MacOS 11.0.1. 
+
+
 ## Update Capsule Contents
 
 ### `UniversalMac_11.1_20C69_Restore.ipsw`
