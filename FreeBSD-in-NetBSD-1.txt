@@ -1,0 +1,1657 @@
+compat_freebsd (8) - setup procedure for running FreeBSD binaries
+# "David E. O'Brien" <obrien@FreeBSD.ORG>
+# freebsd:  file(1) magic for FreeBSD objects
+# All new-style FreeBSD magic numbers are in host byte order (i.e.,
+# XXX - this comes from the file "freebsd" in a recent FreeBSD version of
+# FreeBSD says:
+# I leave it to those more familiar with FreeBSD and NetBSD to figure out
+# what the right answer is (although using ">4095", FreeBSD-style, is
+# NetBSD-style).  (The old "netbsd" file analyzed FreeBSD demand paged
+0	lelong&0377777777	041400407	FreeBSD/i386
+0	lelong&0377777777	041400410	FreeBSD/i386 pure
+0	lelong&0377777777	041400413	FreeBSD/i386 demand paged
+0	lelong&0377777777	041400314	FreeBSD/i386 compact demand paged
+7	string	\357\020\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0	FreeBSD/i386 a.out core file
+>7	byte		3		FreeBSD
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#### FreeBSD console entries
+# Andrey Chernov maintains the FreeBSD termcap distributions.
+# Note: Users of FreeBSD 2.1.0 and older versions must either upgrade
+# I have seen FreeBSD-2.1.5R... The old el1 bug changed, but it is still there.
+# ISO 8859-1 FreeBSD console
+#	* FreeBSD console entries from Andrew Chernov.
+#	* Add descriptions to FreeBSD console entries.  Also shorten
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__bsdi__) || (defined(__FreeBSD__) && BSD < 199506)
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && BSD >= 199506)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if !defined(TULIP_IOMAPPED) && defined(__FreeBSD__)
+#ifdef __FreeBSD__
+#ifdef __FreeBSD__
+#ifndef __FreeBSD__
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * While I think FreeBSD's 2.2 change to the bpf is a nice simplification,
+ * However, this change to FreeBSD I am much less enamored with.
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+# FreeBSD binary compatibility (COMPAT_FREEBSD)
+options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+	pcb->pcb_savefpu.sv_env.en_cw = __FreeBSD_NPXCW__;
+	/* FreeBSD's context.sc_isp is useless. (`popal' ignores it.) */
+ * [2] the FreeBSD i386 pmap.   this pmap seems to be the 
+ *     Hibler/Jolitz pmap, as modified for FreeBSD by John S. Dyson
+		    || freebsd		/* FreeBSD has the same function */
+/* FreeBSD leaves some exceptions unmasked as well. */
+#define	__FreeBSD_NPXCW__	0x1272
+ * Note: there isn't any #ifdef for FreeBSD in this file, since the
+ * FreeBSD EISA driver handles all cases of the 284X.
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+	The NetBSD and FreeBSD teams
+- TS_ASLEEP not available in FreeBSD 2.1 (FreeBSD 2.1.0 SNAP 950928)
+- the support for NetBSD <= 0.9 and FreeBSD <= 1.1.5.1 has been dropped since
+- patch to make pcvt work on NetBSD-current and a patch to fix a FreeBSD
+- new Util/Makefile.inc for FreeBSD 2.0.5-RELEASE
+- merging in changes from FreeBSD 2.0.5-RELEASE
+	  while booting with -c in FreeBSD
+- applied a patch from Joerg providing missing FreeBSD 2.1 functionality and
+- patch from Joerg for FreeBSD pre-2.1 support
+- removed bcopyb declaration from pcvt_hdr.h for FreeBSD 2.1
+	 FreeBSD's to panic because of the timer queue not being
+- size of PCVT_BURST was still reported as 1 for FreeBSD 2.0, fixed
+- made some adjustments for FreeBSD 2.0 in Util/vgaio
+- Another patch from Joerg for FreeBSD 2.0
+- addend patch from Joerg for pcvt-320b7 to fix FreeBSD 2.0's ttymalloc's
+- debugged winsize patch on FreeBSD 1.1, line discipline open init's the 
+- applied patch from Thomas Gellekum: install instructions for FreeBSD 2.0,
+	patch to fontedit to compile under FreeBSD 2.0, an addition to
+	instructions for FreeBSD 1.0 and added instructions for FreeBSD 2.0
+- patch from Joerg Wunsch: support for FreeBSD 2.0 and better support
+	does FreeBSD do this ? should work for NetBSD (from Onno v.d. Linden)
+- added patch from Joerg for FreeBSD 1.1.5.1R
+- patch from Joerg correcting my assumed timeout/untimeout FreeBSD casts
+- rolled in Joerg's changes for a pre-1.1.5 (?) FreeBSD-current
+- casting timeout()/untimeout() for FreeBSD 1.1R :-(
+- in Util, removed Makefile.inc. Make Makefile.inc.FreeBSD and
+- patch from Joerg for pcvt.4 Makefile and Debugger in FreeBSD
+- INSTALLATION.FreeBSD and a small cleanup patch from Joerg
+- large patch from Joerg to get pcvt FreeBSD-current compliant
+/INSTALL.FreeBSD-2.0/1.1.1.1/Sat Oct  7 21:10:28 1995//Tnetbsd-1-4-PATCH001
+] | Subject: Re: Anyone got FreeBSD 1.1.5.1 running on a ThinkPad?
+This does not apply to NetBSD-current, 386BSD and FreeBSD.
+Note: As of FreeBSD 2.0.5 pcvt is integrated into the FreeBSD source tree and
+How to install the pcvt driver on a FreeBSD 2.0 machine        (pcvt rel. 3.20)
+    which is the official version number for FreeBSD 2.0 (Release).
+     Copy Makefile.inc.FreeBSD to Makefile.inc and edit Makefile.inc
+     NB: unless you've got this distribution along with a FreeBSD distrib-
+(16) For FreeBSD 2.0 there is a patch to cons.c necessary, if you don't
+INSTALL.FreeBSD-2.0	Install instructions for FreeBSD Release 2.0
+ttys.pcvt.freebsd	sample /etc/ttys.pcvt for FreeBSD
+Makefile.inc.FreeBSD1		Makefile.inc for FreeBSD 1.x
+Makefile.inc.FreeBSD2		Makefile.inc for FreeBSD 2.0.5 and higher
+- remove support for FreeBSD < 1.1.5.1 and NetBSD <= 0.9
+# FreeBSD 2.0.5 and later
+# FreeBSD 2.0 and earlier and all NetBSD releases
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	FreeBSD 2.0.5-Release with entries for pcvt
+# define PCVT_PCBURST 256	/* NETBSD and FreeBSD >= 2.0 only: this */
+ *	-hm	FreeBSD 1.1 porting
+ *		 NOT detected by neither the NetBSD-current nor FreeBSD 1.x!
+ *	-hm	Joergs patch for FreeBSD tty-malloc code
+ *	-hm	FreeBSD bugfix from Joerg re timeout/untimeout casts
+ *	-jw	including Thomas Gellekum's FreeBSD 1.1.5 patch
+ *	-hm	applying Joerg's patch for FreeBSD 2.0
+ *	-hm	patch from joerg - pcdevtotty for FreeBSD pre-2.1
+ *	-jw	add some code to provide more FreeBSD pre-2.1 support
+ *	-hm	merged in changes from FreeBSD 2.0.5-RELEASE
+ *	-hm	no TS_ASLEEP anymore in FreeBSD 2.1.0 SNAP 950928
+ *	-hm	applying Joerg's patch for FreeBSD 2.0
+ *	-hm	Joerg's patches for FreeBSD's ttymalloc
+ *	-hm	applying Joerg's patches for FreeBSD 2.0
+ *	-hm	patch from Joerg fixing FreeBSD 2.0 support
+ *	-hm	patch from Joerg for FreeBSD pre-2.1
+ *	-jw	adding more support for FreeBSD pre-2.1
+ * FreeBSD > 1.0.2 cleaned up the kernel definitions (with the aim of
+ * In FreeBSD >= 2.0 and NetBSD >= 1.1, dev_t has type
+ * `unsigned long' (FreeBSD) or `int32_t' or `u_int32_t' (NetBSD)
+ *	-hm	applying Joerg's patches for FreeBSD 2.0
+ * abled because it crashes FreeBSD 1.1.5.1 at boot time.
+ *	-hm	Joerg's patches for FreeBSD ttymalloc
+ *	-hm	applying Joerg's patches for FreeBSD 2.0
+ *	-hm	getting PCVT_BURST reported correctly for FreeBSD 2.0
+|                          and      FreeBSD     2.x                            |
+                            system and support for FreeBSD (and much more ...).
+                support for FreeBSD >= 1.0 and much more ....
+                Support for NetBSD 1.0 and FreeBSD 2.0.
+		Support for NetBSD-current as of 06/30/95 and FreeBSD 2.0.5.
+		NetBSD < 1.0 and FreeBSD < 2.0 no longer supported.
+        FreeBSD 2.0.5R                  pcvt release 3.32 tested
+        FreeBSD-stable (pre 2.1)        pcvt release 3.32 tested (SNAP-950928)
+  to Util/Makefile.inc . This is because FreeBSD handles manual pages
+  FreeBSD (2.0 and up) and NetBSD (1.0 and up) Releases: 
+FreeBSD upgrade to 2.0.5R
+#if defined (__NetBSD__) || defined (__FreeBSD__)
+#endif /* __NetBSD__ || __FreeBSD__ */
+#if defined (__NetBSD__) || defined (__FreeBSD__)
+#endif /* __NetBSD__ || __FreeBSD__ */
+#if defined (__NetBSD__) || defined (__FreeBSD__)
+#endif /* __NetBSD__ || __FreeBSD__ */
+#if defined (__NetBSD__) || defined (__FreeBSD__)
+#endif /* __NetBSD__ || __FreeBSD__ */
+#if defined (__NetBSD__) || defined (__FreeBSD__)
+#endif /* __NetBSD__ || __FreeBSD__ */
+#if defined (__NetBSD__) || defined (__FreeBSD__)
+#endif /* __NetBSD__ || __FreeBSD__ */
+	int val;			/* FreeBSD gcc ONLY accepts an int */
+  modelled after code in FreeBSD:sys/i386/boot/netboot/start2.S
+  originally from: FreeBSD:sys/i386/boot/netboot/start2.S
+Source taken from FreeBSD (as noted in the file) has the following copyright:
+ * [2] the FreeBSD i386 pmap.   this pmap seems to be the 
+ *     Hibler/Jolitz pmap, as modified for FreeBSD by John S. Dyson
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * First version that works on FreeBSD 2.2.5
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * First version that works on FreeBSD 2.2.5
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * First version that works on FreeBSD 2.2.5
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * First version that works on FreeBSD 2.2.5
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+# Config file description for machine-independent FreeBSD compat code.
+        /* Insist that the executable have a brand, and that it be "FreeBSD" */
+	/* assume FreeBSD's MID_MACHINE and [ZQNO]MAGIC is same as NetBSD's */
+#define FREEBSD_ELF_BRAND_STRING "FreeBSD"
+#if 0 /* These filesystems don't exist in FreeBSD */
+/* The FreeBSD and OSS(Linux) encodings of ioctl R/W differ. */
+ * FreeBSD compatibility module. Try to deal with various FreeBSD system calls.
+	 * FreeBSD-2.0-RELEASE's msync(2) is compatible with NetBSD's.
+	 * FreeBSD-2.0.5-RELEASE's msync(2) has addtional argument `flags',
+#ifdef __FreeBSD__
+#endif /* __FreeBSD__ */
+; syscall numbers for FreeBSD
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* defined(__FreeBSD__) */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * convert FreeBSD's SCSI symbols to NetBSD's
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+	 * (SCSI_ERR_OK in FreeBSD), we don't have to care this case.
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * convert FreeBSD's <sys/queue.h> symbols to NetBSD's
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#ifdef	__FreeBSD__
+# ifdef	__FreeBSD__
+#ifdef	__FreeBSD__
+	 * (by Takahide Matsutsuka) in FreeBSD/pccard-test.
+#ifdef __FreeBSD__
+#if NEN > 0 || !defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if !defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#endif	/* __FreeBSD__ */
+#endif /* NEN > 0 || !defined(__FreeBSD__) */
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * What a botch having to specific includes for FreeBSD!
+#elif defined(__FreeBSD__) || defined(__bsdi__) || defined(__NetBSD__)
+#if defined(__FreeBSD__) && BSD >= 199506
+#ifdef __FreeBSD__
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if BSD >= 199506	/* __FreeBSD__ */
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__) && BSD < 199401
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * Yet another specific ifdef for FreeBSD as it diverges...
+#if (defined(__FreeBSD__) && BSD >= 199506) || defined(__NetBSD__)
+An nca driver first appeared in FreeBSD.
+FreeBSD nca driver for inspiration and 53C400 support.
+ *   from FreeBSD Id: if_sn.c,v 1.4 1996/03/18 15:47:16 gardner Exp
+ *   from FreeBSD Id: if_snreg.h,v 1.4 1996/03/18 15:47:30 gardner Exp
+ * This FreeBSD driver is derived in part from the smc9194 Linux driver
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ *    "NetBSD", "FreeBSD", "Mach" (by CMU).
+ *    "NetBSD", "FreeBSD", "Mach" (by CMU).
+ * FreeBSD generic NCR-5380/NCR-53C400 SCSI driver
+	 * This is largely stolen from FreeBSD.
+ *Adaptec 274x/284x/294x device driver for Linux and FreeBSD.
+ *FreeBSD, Twin, Wide, 2 command per target support, tagged queuing,
+#elif defined(__FreeBSD__)
+ * In FreeBSD, the scatter list entry is only 8 bytes.
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__bsdi__) || (defined(__FreeBSD__) && BSD < 199506)
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && BSD >= 199506)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if !defined(TULIP_IOMAPPED) && defined(__FreeBSD__)
+#ifdef __FreeBSD__
+#ifdef __FreeBSD__
+#ifndef __FreeBSD__
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * While I think FreeBSD's 2.2 change to the bpf is a nice simplification,
+ * However, this change to FreeBSD I am much less enamored with.
+#if defined(__FreeBSD__) && BSD < 199401
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) && BSD >= 199506
+#ifdef __FreeBSD__
+#endif /* __FreeBSD && BSD */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) || defined(__NetBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+ * Sigh.  Every OS puts these in different places.  NetBSD and FreeBSD use
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+ * While I think FreeBSD's 2.2 change to the bpf is a nice simplification,
+ * However, this change to FreeBSD I am much less enamored with.
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) || defined(__NetBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+ * Sigh.  Every OS puts these in different places.  NetBSD and FreeBSD use
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) || defined(__NetBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+ * Sigh.  Every OS puts these in different places.  NetBSD and FreeBSD use
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) || defined(__NetBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+ * Sigh.  Every OS puts these in different places.  NetBSD and FreeBSD use
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+ * NetBSD uses _KERNEL, FreeBSD uses KERNEL.
+#if defined(KERNEL) && defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+	 * From the FreeBSD driver:
+ *	$FreeBSD: if_vr.c,v 1.7 1999/01/10 18:51:49 wpaul Exp $
+ *	$FreeBSD: if_vrreg.h,v 1.2 1999/01/10 18:51:49 wpaul Exp $
+**  FreeBSD / NetBSD
+**  Written for 386bsd and FreeBSD by
+#if defined (__FreeBSD__) && defined(KERNEL)
+#endif /* defined (__FreeBSD__) && defined(KERNEL) */
+**	<FreeBSD-bugs@freefall.cdrom.com>.
+#if ! (__FreeBSD__ >= 2)
+#if (__FreeBSD__ >= 2)
+#ifdef __FreeBSD__
+#ifdef __FreeBSD__
+#endif /* __FreeBSD__ */
+#ifdef __FreeBSD__
+#endif /* __FreeBSD__ */
+#if (__FreeBSD__ >= 2)
+#endif /* !__FreeBSD__ >= 2 */
+**  386bsd / FreeBSD / NetBSD
+**  Written for 386bsd and FreeBSD by
+**  386bsd / FreeBSD / NetBSD
+**  Written for 386bsd and FreeBSD by
+#if defined(__NetBSD__) || (__FreeBSD__ >= 2)
+#if defined(__NetBSD__) || (__FreeBSD__ >= 2)
+#if defined(__NetBSD__) || (__FreeBSD__ >= 2)
+	else if (os == "FreeBSD")
+		printf("/*\tFreeBSD \$Id\$\t*/\n\n") > dfile
+	else if (os == "FreeBSD")
+		printf("/*\tFreeBSD \$Id\$\t*/\n\n") > hfile
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* defined(__FreeBSD__) */
+#elif defined(__FreeBSD__)
+#endif /* defined(__FreeBSD__) */
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(USBVERBOSE) && defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* defined(__FreeBSD__) */
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+/* FreeBSD needs values less than zero */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+ * to specific driver instances. This should be somehow emulated in FreeBSD
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+ * FreeBSD does not have special functions for dma memory, so let's keep it
+#elif defined(__FreeBSD__)
+ * FreeBSD
+/* XXX Change this when FreeBSD has memset
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+The FreeBSD module DOES load, but it will not work without other kernel
+ *	$FreeBSD: procfs_map.c,v 1.18 1998/12/04 22:54:51 archie Exp $
+#if (defined(__FreeBSD__) || defined(__bsdi__)) && defined(KERNEL)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__) || defined(__bsdi__)
+#elif defined(__FreeBSD__) || defined(__bsdi__)
+#elif defined(__FreeBSD__) && ((__FreeBSD__ > 2) || defined(_NET_IF_VAR_H_))
+ * for FreeBSD-3.0.  3.0-SNAP-970124 still sets -D__FreeBSD__=2!
+#elif defined(__FreeBSD__) || defined(__bsdi__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if (defined(__FreeBSD_version) && __FreeBSD_version < 300000)  ||	\
+    (defined(__FreeBSD__) && __FreeBSD__ < 3)			||	\
+#if defined(__FreeBSD_version) && __FreeBSD_version >= 300003
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && __FreeBSD__ >= 3)
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined (__FreeBSD__) || defined (__OpenBSD__)
+#if defined(__FreeBSD__) || defined(__NetBSD__)
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#ifdef __FreeBSD__
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD_version) && __FreeBSD_version >= 300003
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && __FreeBSD__ >= 3)
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && __FreeBSD__ >= 3)
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && __FreeBSD__ >= 3)
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if !defined(__BIT_TYPES_DEFINED__) && !defined(_BITYPES) && !defined(__FreeBSD__)
+#if defined(__FreeBSD__) && (defined(KERNEL) || defined(_KERNEL))
+#define inflate	inflate_ppp	/* FreeBSD already has an inflate :-( */
+#if !defined( __FreeBSD__ )
+#endif	/* __FreeBSD__ */
+ * and exists only for FreeBSD compatibility purposes.
+#define	IP_PORTRANGE_HIGH	1	/* same as DEFAULT (FreeBSD compat) */
+#define	INP_HIGHPORT		0x10	/* (unused; FreeBSD compat) */
+#if defined(KERNEL) && (__FreeBSD_version >= 220000)
+# ifdef __FreeBSD__
+#if defined(__NetBSD__) || defined(__OpenBSD__) || defined(__FreeBSD__) || \
+#endif /* __NetBSD__ || __OpenBSD__ || __FreeBSD__ || __sgi */
+#if defined(__FreeBSD__) && defined(KERNEL)
+# if __FreeBSD__ < 3
+#endif /* __FreeBSD__ && KERNEL */
+# if (BSD >= 199306) || defined(__FreeBSD__)
+#  if !defined(__FreeBSD__) || (defined (__FreeBSD__) && __FreeBSD__>=3)
+#  else /* !__FreeBSD__ || (__FreeBSD__ && __FreeBSD__>=3) */
+#  endif /* !__FreeBSD__ || (__FreeBSD__ && __FreeBSD__>=3) */
+#ifdef	__FreeBSD__
+#if __FreeBSD_version >= 220000 && defined(_KERNEL)
+#if __FreeBSD_version >= 300000
+     (__FreeBSD_version >= 220000)) && defined(_KERNEL)
+     (__FreeBSD_version >= 220000)) && defined(_KERNEL)
+     (__FreeBSD_version >= 220000)) && defined(_KERNEL)
+# if defined(__FreeBSD_version) && (__FreeBSD_version >= 220000)
+# if defined(__FreeBSD_version) && (__FreeBSD_version >= 220000)
+# if !defined(IPFILTER_LKM) && (__FreeBSD_version < 300000) && !defined(__sgi)
+# endif /* !IPFILTER_LKM && __FreeBSD_version < 300000 */
+#if !defined(CDEV_MAJOR) && defined (__FreeBSD_version) && \
+    (__FreeBSD_version >= 220000)
+#   if (_BSDI_VERSION >= 199510) || (__FreeBSD_version >= 220000) || \
+#if defined(KERNEL) && (__FreeBSD_version >= 220000)
+# ifdef  __FreeBSD__
+# if __FreeBSD_version >= 220000 && defined(_KERNEL)
+# if __FreeBSD_version >= 300000
+# if BSD >= 199306 || defined(__FreeBSD__) || defined(__sgi)
+#  if BSD >= 199306 || defined(__FreeBSD__) || defined(__sgi)
+# if BSD >= 199306 || defined(__FreeBSD__)
+#if defined(__FreeBSD__) && defined(KERNEL) && !defined(_KERNEL)
+#if defined(KERNEL) && (__FreeBSD_version >= 220000)
+#if __FreeBSD_version >= 300000
+#if __FreeBSD_version >= 300000
+#  if	(__FreeBSD_version >= 300000)
+#  endif /* __FreeBSD_version >= 300000 */
+#   if	(__FreeBSD_version >= 300000)
+#   endif /* __FreeBSD_version >= 300000 */
+#if defined(__FreeBSD__) && defined(KERNEL) && !defined(_KERNEL)
+#if __FreeBSD__ > 2
+#if defined(KERNEL) && (__FreeBSD_version >= 220000)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) && defined(KERNEL)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) || defined(__NetBSD__)
+#endif /* __FreeBSD__ || __NetBSD__ */
+	 * [borrowed PG_CLEANCHK idea from FreeBSD VM]
+compat_freebsd (8) - setup procedure for running FreeBSD binaries
+# "David E. O'Brien" <obrien@FreeBSD.ORG>
+# freebsd:  file(1) magic for FreeBSD objects
+# All new-style FreeBSD magic numbers are in host byte order (i.e.,
+# XXX - this comes from the file "freebsd" in a recent FreeBSD version of
+# FreeBSD says:
+# I leave it to those more familiar with FreeBSD and NetBSD to figure out
+# what the right answer is (although using ">4095", FreeBSD-style, is
+# NetBSD-style).  (The old "netbsd" file analyzed FreeBSD demand paged
+0	lelong&0377777777	041400407	FreeBSD/i386
+0	lelong&0377777777	041400410	FreeBSD/i386 pure
+0	lelong&0377777777	041400413	FreeBSD/i386 demand paged
+0	lelong&0377777777	041400314	FreeBSD/i386 compact demand paged
+7	string	\357\020\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0	FreeBSD/i386 a.out core file
+>7	byte		3		FreeBSD
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#### FreeBSD console entries
+# Andrey Chernov maintains the FreeBSD termcap distributions.
+# Note: Users of FreeBSD 2.1.0 and older versions must either upgrade
+# I have seen FreeBSD-2.1.5R... The old el1 bug changed, but it is still there.
+# ISO 8859-1 FreeBSD console
+#	* FreeBSD console entries from Andrew Chernov.
+#	* Add descriptions to FreeBSD console entries.  Also shorten
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__bsdi__) || (defined(__FreeBSD__) && BSD < 199506)
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && BSD >= 199506)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if !defined(TULIP_IOMAPPED) && defined(__FreeBSD__)
+#ifdef __FreeBSD__
+#ifdef __FreeBSD__
+#ifndef __FreeBSD__
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * While I think FreeBSD's 2.2 change to the bpf is a nice simplification,
+ * However, this change to FreeBSD I am much less enamored with.
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+# FreeBSD binary compatibility (COMPAT_FREEBSD)
+options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+	pcb->pcb_savefpu.sv_env.en_cw = __FreeBSD_NPXCW__;
+	/* FreeBSD's context.sc_isp is useless. (`popal' ignores it.) */
+ * [2] the FreeBSD i386 pmap.   this pmap seems to be the 
+ *     Hibler/Jolitz pmap, as modified for FreeBSD by John S. Dyson
+		    || freebsd		/* FreeBSD has the same function */
+/* FreeBSD leaves some exceptions unmasked as well. */
+#define	__FreeBSD_NPXCW__	0x1272
+ * Note: there isn't any #ifdef for FreeBSD in this file, since the
+ * FreeBSD EISA driver handles all cases of the 284X.
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+	The NetBSD and FreeBSD teams
+- TS_ASLEEP not available in FreeBSD 2.1 (FreeBSD 2.1.0 SNAP 950928)
+- the support for NetBSD <= 0.9 and FreeBSD <= 1.1.5.1 has been dropped since
+- patch to make pcvt work on NetBSD-current and a patch to fix a FreeBSD
+- new Util/Makefile.inc for FreeBSD 2.0.5-RELEASE
+- merging in changes from FreeBSD 2.0.5-RELEASE
+	  while booting with -c in FreeBSD
+- applied a patch from Joerg providing missing FreeBSD 2.1 functionality and
+- patch from Joerg for FreeBSD pre-2.1 support
+- removed bcopyb declaration from pcvt_hdr.h for FreeBSD 2.1
+	 FreeBSD's to panic because of the timer queue not being
+- size of PCVT_BURST was still reported as 1 for FreeBSD 2.0, fixed
+- made some adjustments for FreeBSD 2.0 in Util/vgaio
+- Another patch from Joerg for FreeBSD 2.0
+- addend patch from Joerg for pcvt-320b7 to fix FreeBSD 2.0's ttymalloc's
+- debugged winsize patch on FreeBSD 1.1, line discipline open init's the 
+- applied patch from Thomas Gellekum: install instructions for FreeBSD 2.0,
+	patch to fontedit to compile under FreeBSD 2.0, an addition to
+	instructions for FreeBSD 1.0 and added instructions for FreeBSD 2.0
+- patch from Joerg Wunsch: support for FreeBSD 2.0 and better support
+	does FreeBSD do this ? should work for NetBSD (from Onno v.d. Linden)
+- added patch from Joerg for FreeBSD 1.1.5.1R
+- patch from Joerg correcting my assumed timeout/untimeout FreeBSD casts
+- rolled in Joerg's changes for a pre-1.1.5 (?) FreeBSD-current
+- casting timeout()/untimeout() for FreeBSD 1.1R :-(
+- in Util, removed Makefile.inc. Make Makefile.inc.FreeBSD and
+- patch from Joerg for pcvt.4 Makefile and Debugger in FreeBSD
+- INSTALLATION.FreeBSD and a small cleanup patch from Joerg
+- large patch from Joerg to get pcvt FreeBSD-current compliant
+/INSTALL.FreeBSD-2.0/1.1.1.1/Sat Oct  7 21:10:28 1995//Tnetbsd-1-4-PATCH001
+] | Subject: Re: Anyone got FreeBSD 1.1.5.1 running on a ThinkPad?
+This does not apply to NetBSD-current, 386BSD and FreeBSD.
+Note: As of FreeBSD 2.0.5 pcvt is integrated into the FreeBSD source tree and
+How to install the pcvt driver on a FreeBSD 2.0 machine        (pcvt rel. 3.20)
+    which is the official version number for FreeBSD 2.0 (Release).
+     Copy Makefile.inc.FreeBSD to Makefile.inc and edit Makefile.inc
+     NB: unless you've got this distribution along with a FreeBSD distrib-
+(16) For FreeBSD 2.0 there is a patch to cons.c necessary, if you don't
+INSTALL.FreeBSD-2.0	Install instructions for FreeBSD Release 2.0
+ttys.pcvt.freebsd	sample /etc/ttys.pcvt for FreeBSD
+Makefile.inc.FreeBSD1		Makefile.inc for FreeBSD 1.x
+Makefile.inc.FreeBSD2		Makefile.inc for FreeBSD 2.0.5 and higher
+- remove support for FreeBSD < 1.1.5.1 and NetBSD <= 0.9
+# FreeBSD 2.0.5 and later
+# FreeBSD 2.0 and earlier and all NetBSD releases
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	FreeBSD 2.0.5-Release with entries for pcvt
+# define PCVT_PCBURST 256	/* NETBSD and FreeBSD >= 2.0 only: this */
+ *	-hm	FreeBSD 1.1 porting
+ *		 NOT detected by neither the NetBSD-current nor FreeBSD 1.x!
+ *	-hm	Joergs patch for FreeBSD tty-malloc code
+ *	-hm	FreeBSD bugfix from Joerg re timeout/untimeout casts
+ *	-jw	including Thomas Gellekum's FreeBSD 1.1.5 patch
+ *	-hm	applying Joerg's patch for FreeBSD 2.0
+ *	-hm	patch from joerg - pcdevtotty for FreeBSD pre-2.1
+ *	-jw	add some code to provide more FreeBSD pre-2.1 support
+ *	-hm	merged in changes from FreeBSD 2.0.5-RELEASE
+ *	-hm	no TS_ASLEEP anymore in FreeBSD 2.1.0 SNAP 950928
+ *	-hm	applying Joerg's patch for FreeBSD 2.0
+ *	-hm	Joerg's patches for FreeBSD's ttymalloc
+ *	-hm	applying Joerg's patches for FreeBSD 2.0
+ *	-hm	patch from Joerg fixing FreeBSD 2.0 support
+ *	-hm	patch from Joerg for FreeBSD pre-2.1
+ *	-jw	adding more support for FreeBSD pre-2.1
+ * FreeBSD > 1.0.2 cleaned up the kernel definitions (with the aim of
+ * In FreeBSD >= 2.0 and NetBSD >= 1.1, dev_t has type
+ * `unsigned long' (FreeBSD) or `int32_t' or `u_int32_t' (NetBSD)
+ *	-hm	applying Joerg's patches for FreeBSD 2.0
+ * abled because it crashes FreeBSD 1.1.5.1 at boot time.
+ *	-hm	Joerg's patches for FreeBSD ttymalloc
+ *	-hm	applying Joerg's patches for FreeBSD 2.0
+ *	-hm	getting PCVT_BURST reported correctly for FreeBSD 2.0
+|                          and      FreeBSD     2.x                            |
+                            system and support for FreeBSD (and much more ...).
+                support for FreeBSD >= 1.0 and much more ....
+                Support for NetBSD 1.0 and FreeBSD 2.0.
+		Support for NetBSD-current as of 06/30/95 and FreeBSD 2.0.5.
+		NetBSD < 1.0 and FreeBSD < 2.0 no longer supported.
+        FreeBSD 2.0.5R                  pcvt release 3.32 tested
+        FreeBSD-stable (pre 2.1)        pcvt release 3.32 tested (SNAP-950928)
+  to Util/Makefile.inc . This is because FreeBSD handles manual pages
+  FreeBSD (2.0 and up) and NetBSD (1.0 and up) Releases: 
+FreeBSD upgrade to 2.0.5R
+#if defined (__NetBSD__) || defined (__FreeBSD__)
+#endif /* __NetBSD__ || __FreeBSD__ */
+#if defined (__NetBSD__) || defined (__FreeBSD__)
+#endif /* __NetBSD__ || __FreeBSD__ */
+#if defined (__NetBSD__) || defined (__FreeBSD__)
+#endif /* __NetBSD__ || __FreeBSD__ */
+#if defined (__NetBSD__) || defined (__FreeBSD__)
+#endif /* __NetBSD__ || __FreeBSD__ */
+#if defined (__NetBSD__) || defined (__FreeBSD__)
+#endif /* __NetBSD__ || __FreeBSD__ */
+#if defined (__NetBSD__) || defined (__FreeBSD__)
+#endif /* __NetBSD__ || __FreeBSD__ */
+	int val;			/* FreeBSD gcc ONLY accepts an int */
+  modelled after code in FreeBSD:sys/i386/boot/netboot/start2.S
+  originally from: FreeBSD:sys/i386/boot/netboot/start2.S
+Source taken from FreeBSD (as noted in the file) has the following copyright:
+ * [2] the FreeBSD i386 pmap.   this pmap seems to be the 
+ *     Hibler/Jolitz pmap, as modified for FreeBSD by John S. Dyson
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * First version that works on FreeBSD 2.2.5
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * First version that works on FreeBSD 2.2.5
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * First version that works on FreeBSD 2.2.5
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+ * First version that works on FreeBSD 2.2.5
+ * Now it also works on FreeBSD -current.  This code will be
+ * committed to the FreeBSD -current and NetBSD -current
+# Config file description for machine-independent FreeBSD compat code.
+        /* Insist that the executable have a brand, and that it be "FreeBSD" */
+	/* assume FreeBSD's MID_MACHINE and [ZQNO]MAGIC is same as NetBSD's */
+#define FREEBSD_ELF_BRAND_STRING "FreeBSD"
+#if 0 /* These filesystems don't exist in FreeBSD */
+/* The FreeBSD and OSS(Linux) encodings of ioctl R/W differ. */
+ * FreeBSD compatibility module. Try to deal with various FreeBSD system calls.
+	 * FreeBSD-2.0-RELEASE's msync(2) is compatible with NetBSD's.
+	 * FreeBSD-2.0.5-RELEASE's msync(2) has addtional argument `flags',
+#ifdef __FreeBSD__
+#endif /* __FreeBSD__ */
+; syscall numbers for FreeBSD
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* defined(__FreeBSD__) */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * convert FreeBSD's SCSI symbols to NetBSD's
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+	 * (SCSI_ERR_OK in FreeBSD), we don't have to care this case.
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * convert FreeBSD's <sys/queue.h> symbols to NetBSD's
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#ifdef	__FreeBSD__
+# ifdef	__FreeBSD__
+#ifdef	__FreeBSD__
+	 * (by Takahide Matsutsuka) in FreeBSD/pccard-test.
+#ifdef __FreeBSD__
+#if NEN > 0 || !defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if !defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#endif	/* __FreeBSD__ */
+#endif /* NEN > 0 || !defined(__FreeBSD__) */
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * What a botch having to specific includes for FreeBSD!
+#elif defined(__FreeBSD__) || defined(__bsdi__) || defined(__NetBSD__)
+#if defined(__FreeBSD__) && BSD >= 199506
+#ifdef __FreeBSD__
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if BSD >= 199506	/* __FreeBSD__ */
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__) && BSD < 199401
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * Yet another specific ifdef for FreeBSD as it diverges...
+#if (defined(__FreeBSD__) && BSD >= 199506) || defined(__NetBSD__)
+An nca driver first appeared in FreeBSD.
+FreeBSD nca driver for inspiration and 53C400 support.
+ *   from FreeBSD Id: if_sn.c,v 1.4 1996/03/18 15:47:16 gardner Exp
+ *   from FreeBSD Id: if_snreg.h,v 1.4 1996/03/18 15:47:30 gardner Exp
+ * This FreeBSD driver is derived in part from the smc9194 Linux driver
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ *    "NetBSD", "FreeBSD", "Mach" (by CMU).
+ *    "NetBSD", "FreeBSD", "Mach" (by CMU).
+ * FreeBSD generic NCR-5380/NCR-53C400 SCSI driver
+	 * This is largely stolen from FreeBSD.
+ *Adaptec 274x/284x/294x device driver for Linux and FreeBSD.
+ *FreeBSD, Twin, Wide, 2 command per target support, tagged queuing,
+#elif defined(__FreeBSD__)
+ * In FreeBSD, the scatter list entry is only 8 bytes.
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__bsdi__) || (defined(__FreeBSD__) && BSD < 199506)
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && BSD >= 199506)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if !defined(TULIP_IOMAPPED) && defined(__FreeBSD__)
+#ifdef __FreeBSD__
+#ifdef __FreeBSD__
+#ifndef __FreeBSD__
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * While I think FreeBSD's 2.2 change to the bpf is a nice simplification,
+ * However, this change to FreeBSD I am much less enamored with.
+#if defined(__FreeBSD__) && BSD < 199401
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) && BSD >= 199506
+#ifdef __FreeBSD__
+#endif /* __FreeBSD && BSD */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) || defined(__NetBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+ * Sigh.  Every OS puts these in different places.  NetBSD and FreeBSD use
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+ * While I think FreeBSD's 2.2 change to the bpf is a nice simplification,
+ * However, this change to FreeBSD I am much less enamored with.
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) || defined(__NetBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+ * Sigh.  Every OS puts these in different places.  NetBSD and FreeBSD use
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) || defined(__NetBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+ * Sigh.  Every OS puts these in different places.  NetBSD and FreeBSD use
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) || defined(__NetBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+ * Sigh.  Every OS puts these in different places.  NetBSD and FreeBSD use
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+ * NetBSD uses _KERNEL, FreeBSD uses KERNEL.
+#if defined(KERNEL) && defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+	 * From the FreeBSD driver:
+ *	$FreeBSD: if_vr.c,v 1.7 1999/01/10 18:51:49 wpaul Exp $
+ *	$FreeBSD: if_vrreg.h,v 1.2 1999/01/10 18:51:49 wpaul Exp $
+**  FreeBSD / NetBSD
+**  Written for 386bsd and FreeBSD by
+#if defined (__FreeBSD__) && defined(KERNEL)
+#endif /* defined (__FreeBSD__) && defined(KERNEL) */
+**	<FreeBSD-bugs@freefall.cdrom.com>.
+#if ! (__FreeBSD__ >= 2)
+#if (__FreeBSD__ >= 2)
+#ifdef __FreeBSD__
+#ifdef __FreeBSD__
+#endif /* __FreeBSD__ */
+#ifdef __FreeBSD__
+#endif /* __FreeBSD__ */
+#if (__FreeBSD__ >= 2)
+#endif /* !__FreeBSD__ >= 2 */
+**  386bsd / FreeBSD / NetBSD
+**  Written for 386bsd and FreeBSD by
+**  386bsd / FreeBSD / NetBSD
+**  Written for 386bsd and FreeBSD by
+#if defined(__NetBSD__) || (__FreeBSD__ >= 2)
+#if defined(__NetBSD__) || (__FreeBSD__ >= 2)
+#if defined(__NetBSD__) || (__FreeBSD__ >= 2)
+	else if (os == "FreeBSD")
+		printf("/*\tFreeBSD \$Id\$\t*/\n\n") > dfile
+	else if (os == "FreeBSD")
+		printf("/*\tFreeBSD \$Id\$\t*/\n\n") > hfile
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* defined(__FreeBSD__) */
+#elif defined(__FreeBSD__)
+#endif /* defined(__FreeBSD__) */
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(USBVERBOSE) && defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* defined(__FreeBSD__) */
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+/* FreeBSD needs values less than zero */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+ * to specific driver instances. This should be somehow emulated in FreeBSD
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+ * FreeBSD does not have special functions for dma memory, so let's keep it
+#elif defined(__FreeBSD__)
+ * FreeBSD
+/* XXX Change this when FreeBSD has memset
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+The FreeBSD module DOES load, but it will not work without other kernel
+ *	$FreeBSD: procfs_map.c,v 1.18 1998/12/04 22:54:51 archie Exp $
+#if (defined(__FreeBSD__) || defined(__bsdi__)) && defined(KERNEL)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__) || defined(__bsdi__)
+#elif defined(__FreeBSD__) || defined(__bsdi__)
+#elif defined(__FreeBSD__) && ((__FreeBSD__ > 2) || defined(_NET_IF_VAR_H_))
+ * for FreeBSD-3.0.  3.0-SNAP-970124 still sets -D__FreeBSD__=2!
+#elif defined(__FreeBSD__) || defined(__bsdi__)
+#if defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if (defined(__FreeBSD_version) && __FreeBSD_version < 300000)  ||	\
+    (defined(__FreeBSD__) && __FreeBSD__ < 3)			||	\
+#if defined(__FreeBSD_version) && __FreeBSD_version >= 300003
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && __FreeBSD__ >= 3)
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined (__FreeBSD__) || defined (__OpenBSD__)
+#if defined(__FreeBSD__) || defined(__NetBSD__)
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#ifdef __FreeBSD__
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD_version) && __FreeBSD_version >= 300003
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && __FreeBSD__ >= 3)
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && __FreeBSD__ >= 3)
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && __FreeBSD__ >= 3)
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#if defined(__FreeBSD__) && __FreeBSD__ >= 3
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if !defined(__BIT_TYPES_DEFINED__) && !defined(_BITYPES) && !defined(__FreeBSD__)
+#if defined(__FreeBSD__) && (defined(KERNEL) || defined(_KERNEL))
+#define inflate	inflate_ppp	/* FreeBSD already has an inflate :-( */
+#if !defined( __FreeBSD__ )
+#endif	/* __FreeBSD__ */
+ * and exists only for FreeBSD compatibility purposes.
+#define	IP_PORTRANGE_HIGH	1	/* same as DEFAULT (FreeBSD compat) */
+#define	INP_HIGHPORT		0x10	/* (unused; FreeBSD compat) */
+#if defined(KERNEL) && (__FreeBSD_version >= 220000)
+# ifdef __FreeBSD__
+#if defined(__NetBSD__) || defined(__OpenBSD__) || defined(__FreeBSD__) || \
+#endif /* __NetBSD__ || __OpenBSD__ || __FreeBSD__ || __sgi */
+#if defined(__FreeBSD__) && defined(KERNEL)
+# if __FreeBSD__ < 3
+#endif /* __FreeBSD__ && KERNEL */
+# if (BSD >= 199306) || defined(__FreeBSD__)
+#  if !defined(__FreeBSD__) || (defined (__FreeBSD__) && __FreeBSD__>=3)
+#  else /* !__FreeBSD__ || (__FreeBSD__ && __FreeBSD__>=3) */
+#  endif /* !__FreeBSD__ || (__FreeBSD__ && __FreeBSD__>=3) */
+#ifdef	__FreeBSD__
+#if __FreeBSD_version >= 220000 && defined(_KERNEL)
+#if __FreeBSD_version >= 300000
+     (__FreeBSD_version >= 220000)) && defined(_KERNEL)
+     (__FreeBSD_version >= 220000)) && defined(_KERNEL)
+     (__FreeBSD_version >= 220000)) && defined(_KERNEL)
+# if defined(__FreeBSD_version) && (__FreeBSD_version >= 220000)
+# if defined(__FreeBSD_version) && (__FreeBSD_version >= 220000)
+# if !defined(IPFILTER_LKM) && (__FreeBSD_version < 300000) && !defined(__sgi)
+# endif /* !IPFILTER_LKM && __FreeBSD_version < 300000 */
+#if !defined(CDEV_MAJOR) && defined (__FreeBSD_version) && \
+    (__FreeBSD_version >= 220000)
+#   if (_BSDI_VERSION >= 199510) || (__FreeBSD_version >= 220000) || \
+#if defined(KERNEL) && (__FreeBSD_version >= 220000)
+# ifdef  __FreeBSD__
+# if __FreeBSD_version >= 220000 && defined(_KERNEL)
+# if __FreeBSD_version >= 300000
+# if BSD >= 199306 || defined(__FreeBSD__) || defined(__sgi)
+#  if BSD >= 199306 || defined(__FreeBSD__) || defined(__sgi)
+# if BSD >= 199306 || defined(__FreeBSD__)
+#if defined(__FreeBSD__) && defined(KERNEL) && !defined(_KERNEL)
+#if defined(KERNEL) && (__FreeBSD_version >= 220000)
+#if __FreeBSD_version >= 300000
+#if __FreeBSD_version >= 300000
+#  if	(__FreeBSD_version >= 300000)
+#  endif /* __FreeBSD_version >= 300000 */
+#   if	(__FreeBSD_version >= 300000)
+#   endif /* __FreeBSD_version >= 300000 */
+#if defined(__FreeBSD__) && defined(KERNEL) && !defined(_KERNEL)
+#if __FreeBSD__ > 2
+#if defined(KERNEL) && (__FreeBSD_version >= 220000)
+#elif defined(__FreeBSD__)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) && defined(KERNEL)
+#elif defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__) || defined(__NetBSD__)
+#endif /* __FreeBSD__ || __NetBSD__ */
+	 * [borrowed PG_CLEANCHK idea from FreeBSD VM]
+compat_freebsd (8) - setup procedure for running FreeBSD binaries
+# "David E. O'Brien" <obrien@FreeBSD.ORG>
+# freebsd:  file(1) magic for FreeBSD objects
+# All new-style FreeBSD magic numbers are in host byte order (i.e.,
+# XXX - this comes from the file "freebsd" in a recent FreeBSD version of
+# FreeBSD says:
+# I leave it to those more familiar with FreeBSD and NetBSD to figure out
+# what the right answer is (although using ">4095", FreeBSD-style, is
+# NetBSD-style).  (The old "netbsd" file analyzed FreeBSD demand paged
+0	lelong&0377777777	041400407	FreeBSD/i386
+0	lelong&0377777777	041400410	FreeBSD/i386 pure
+0	lelong&0377777777	041400413	FreeBSD/i386 demand paged
+0	lelong&0377777777	041400314	FreeBSD/i386 compact demand paged
+7	string	\357\020\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0	FreeBSD/i386 a.out core file
+>7	byte		3		FreeBSD
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#### FreeBSD console entries
+# Andrey Chernov maintains the FreeBSD termcap distributions.
+# Note: Users of FreeBSD 2.1.0 and older versions must either upgrade
+# I have seen FreeBSD-2.1.5R... The old el1 bug changed, but it is still there.
+# ISO 8859-1 FreeBSD console
+#	* FreeBSD console entries from Andrew Chernov.
+#	* Add descriptions to FreeBSD console entries.  Also shorten
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__bsdi__) || (defined(__FreeBSD__) && BSD < 199506)
+#if defined(__NetBSD__) || (defined(__FreeBSD__) && BSD >= 199506)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if !defined(TULIP_IOMAPPED) && defined(__FreeBSD__)
+#ifdef __FreeBSD__
+#ifdef __FreeBSD__
+#ifndef __FreeBSD__
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#endif /* __FreeBSD__ */
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+ * While I think FreeBSD's 2.2 change to the bpf is a nice simplification,
+ * However, this change to FreeBSD I am much less enamored with.
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+# FreeBSD binary compatibility (COMPAT_FREEBSD)
+options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+#options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+options 	COMPAT_FREEBSD	# binary compatibility with FreeBSD
+	pcb->pcb_savefpu.sv_env.en_cw = __FreeBSD_NPXCW__;
+	/* FreeBSD's context.sc_isp is useless. (`popal' ignores it.) */
+ * [2] the FreeBSD i386 pmap.   this pmap seems to be the 
+ *     Hibler/Jolitz pmap, as modified for FreeBSD by John S. Dyson
+		    || freebsd		/* FreeBSD has the same function */
+/* FreeBSD leaves some exceptions unmasked as well. */
+#define	__FreeBSD_NPXCW__	0x1272
+ * Note: there isn't any #ifdef for FreeBSD in this file, since the
+ * FreeBSD EISA driver handles all cases of the 284X.
+ * Floppy formatting facilities merged from FreeBSD fd.c driver:
+ * From: FreeBSD: Id: ioctl_fd.h,v 1.7 1994/10/30 19:17:39 joerg Exp 
+	The NetBSD and FreeBSD teams
+- TS_ASLEEP not available in FreeBSD 2.1 (FreeBSD 2.1.0 SNAP 950928)
+- the support for NetBSD <= 0.9 and FreeBSD <= 1.1.5.1 has been dropped since
+- patch to make pcvt work on NetBSD-current and a patch to fix a FreeBSD
+- new Util/Makefile.inc for FreeBSD 2.0.5-RELEASE
+- merging in changes from FreeBSD 2.0.5-RELEASE
+	  while booting with -c in FreeBSD
+- applied a patch from Joerg providing missing FreeBSD 2.1 functionality and
+- patch from Joerg for FreeBSD pre-2.1 support
+- removed bcopyb declaration from pcvt_hdr.h for FreeBSD 2.1
+	 FreeBSD's to panic because of the timer queue not being
+- size of PCVT_BURST was still reported as 1 for FreeBSD 2.0, fixed
+- made some adjustments for FreeBSD 2.0 in Util/vgaio
+- Another patch from Joerg for FreeBSD 2.0
+- addend patch from Joerg for pcvt-320b7 to fix FreeBSD 2.0's ttymalloc's
+- debugged winsize patch on FreeBSD 1.1, line discipline open init's the 
+- applied patch from Thomas Gellekum: install instructions for FreeBSD 2.0,
+	patch to fontedit to compile under FreeBSD 2.0, an addition to
+	instructions for FreeBSD 1.0 and added instructions for FreeBSD 2.0
+- patch from Joerg Wunsch: support for FreeBSD 2.0 and better support
+	does FreeBSD do this ? should work for NetBSD (from Onno v.d. Linden)
+- added patch from Joerg for FreeBSD 1.1.5.1R
+- patch from Joerg correcting my assumed timeout/untimeout FreeBSD casts
+- rolled in Joerg's changes for a pre-1.1.5 (?) FreeBSD-current
+- casting timeout()/untimeout() for FreeBSD 1.1R :-(
+- in Util, removed Makefile.inc. Make Makefile.inc.FreeBSD and
+- patch from Joerg for pcvt.4 Makefile and Debugger in FreeBSD
+- INSTALLATION.FreeBSD and a small cleanup patch from Joerg
+- large patch from Joerg to get pcvt FreeBSD-current compliant
+/INSTALL.FreeBSD-2.0/1.1.1.1/Sat Oct  7 21:10:28 1995//Tnetbsd-1-4-PATCH001
+] | Subject: Re: Anyone got FreeBSD 1.1.5.1 running on a ThinkPad?
+This does not apply to NetBSD-current, 386BSD and FreeBSD.
+Note: As of FreeBSD 2.0.5 pcvt is integrated into the FreeBSD source tree and
+How to install the pcvt driver on a FreeBSD 2.0 machine        (pcvt rel. 3.20)
+    which is the official version number for FreeBSD 2.0 (Release).
+     Copy Makefile.inc.FreeBSD to Makefile.inc and edit Makefile.inc
+     NB: unless you've got this distribution along with a FreeBSD distrib-
+(16) For FreeBSD 2.0 there is a patch to cons.c necessary, if you don't
+INSTALL.FreeBSD-2.0	Install instructions for FreeBSD Release 2.0
+ttys.pcvt.freebsd	sample /etc/ttys.pcvt for FreeBSD
+Makefile.inc.FreeBSD1		Makefile.inc for FreeBSD 1.x
+Makefile.inc.FreeBSD2		Makefile.inc for FreeBSD 2.0.5 and higher
+- remove support for FreeBSD < 1.1.5.1 and NetBSD <= 0.9
+# FreeBSD 2.0.5 and later
+# FreeBSD 2.0 and earlier and all NetBSD releases
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	NetBSD/FreeBSD vt220 terminal emulator console (pc keyboard & monitor)
+#	FreeBSD 2.0.5-Release with entries for pcvt
+# define PCVT_PCBURST 256	/* NETBSD and FreeBSD >= 2.0 only: this */
+ *	-hm	FreeBSD 1.1 porting
+ *		 NOT detected by neither the NetBSD-current nor FreeBSD 1.x!
+ *	-hm	Joergs patch for FreeBSD tty-malloc code
+ *	-hm	FreeBSD bugfix from Joerg re timeout/untimeout casts
+ *	-jw	including Thomas Gellekum's FreeBSD 1.1.5 patch
+ *	-hm	applying Joerg's patch for FreeBSD 2.0
+ *	-hm	patch from joerg - pcdevtotty for FreeBSD pre-2.1
+ *	-jw	add some code to provide more FreeBSD pre-2.1 support
+ *	-hm	merged in changes from FreeBSD 2.0.5-RELEASE
+ *	-hm	no TS_ASLEEP anymore in FreeBSD 2.1.0 SNAP 950928
+ *	-hm	applying Joerg's patch for FreeBSD 2.0
+ *	-hm	Joerg's patches for FreeBSD's ttymalloc
+ *	-hm	applying Joerg's patches for FreeBSD 2.0
+ *	-hm	patch from Joerg fixing FreeBSD 2.0 support
+ *	-hm	patch from Joerg for FreeBSD pre-2.1
+ *	-jw	adding more support for FreeBSD pre-2.1
+ * FreeBSD > 1.0.2 cleaned up the kernel definitions (with the aim of
+ * In FreeBSD >= 2.0 and NetBSD >= 1.1, dev_t has type
+ * `unsigned long' (FreeBSD) or `int32_t' or `u_int32_t' (NetBSD)
+ *	-hm	applying Joerg's patches for FreeBSD 2.0
+ * abled because it crashes FreeBSD 1.1.5.1 at boot time.
+ *	-hm	Joerg's patches for FreeBSD ttymalloc
+ *	-hm	applying Joerg's patches for FreeBSD 2.0
+ *	-hm	getting PCVT_BURST reported correctly for FreeBSD 2.0
+|                          and      FreeBSD     2.x            
+/* Some machines (eg, FreeBSD 1.1.5) define CLK_TCK in limits.h
+This product includes software developed for the FreeBSD project.
+386BSD/NetBSD/FreeBSD FAQ for quite some time, and deserves to be
+"NetBSD", "FreeBSD", "Mach" (by CMU).
+./usr/X11R6/lib/X11/config/FreeBSD.cf
+	{MBR_PTYPE_386BSD, "old NetBSD/FreeBSD/386BSD"},
+				/* Count 386bsd/FreeBSD/NetBSD(old) partitions */
+the old NetBSD/386BSD/FreeBSD partition type. Do you want to change the type
+NetBSD/386BSD/FreeBSD. Voulez-vous le changer pour le nouveau type
+.\" from FreeBSD Id: md4.copyright,v 1.2 1996/10/09 21:00:43 wollman Exp
+.\" from FreeBSD Id: md5.copyright,v 1.2 1996/10/09 21:00:46 wollman Exp
+.\"	from FreeBSD Id: mdX.3,v 1.7 1996/10/22 16:28:56 phk Exp
+ * from FreeBSD Id: mdXhl.c,v 1.8 1996/10/25 06:48:12 bde Exp
+	 * FreeBSD, for example, has:
+- Fix endian problem with DLT_NULL devices. From FreeBSD via Bill
+  FreeBSD. Resulted from report by jher@eden.com.
+BPF is standard in 4.4BSD, BSD/386, NetBSD, and FreeBSD.  DEC OSF/1
+FreeBSD, NetBSD) can have more than one internet address on one physical
+  * Horror! Some FreeBSD 2.0 libc routines call strtok(). Since tcpd depends
+  * strtok() function. FreeBSD 2.0 has a similar problem (fixed in 2.0.5).
+.\" $FreeBSD: atrun.man,v 1.3 1997/02/22 14:20:55 peter Exp $
+	(Added support for FreeBSD 2)
+#if defined(IRIX) || defined(SVR4) || defined(NeXT) || (defined(sco) && sco >= 42) || defined(_AIX4) || defined(__NetBSD__) || defined(__FreeBSD__) || defined(ultrix)
+#if defined(SOLARIS) || defined(__NetBSD__) || defined(__FreeBSD__) || defined(__linux__) || defined(_AIX)
+-#if defined(IRIX) || defined(SVR4) || defined(NeXT) || (defined(sco) && sco >= 42) || defined(_AIX4) || defined(__FreeBSD__) || defined(ultrix)
++#if defined(IRIX) || defined(SVR4) || defined(NeXT) || (defined(sco) && sco >= 42) || defined(_AIX4) || defined(__NetBSD__) || defined(__FreeBSD__) || defined(ultrix)
+-#if defined(SOLARIS) || defined(__FreeBSD__) || defined(__linux__) || defined(_AIX)
++#if defined(SOLARIS) || defined(__NetBSD__) || defined(__FreeBSD__) || defined(__linux__) || defined(_AIX)
+#ifdef __FreeBSD__
+#ifdef __FreeBSD__
+ * FreeBSD does it differently
+#ifdef FreeBSD
+#ifdef __FreeBSD__
+#ifdef __FreeBSD__
+ * FreeBSD does it differently
+#ifdef FreeBSD
+	{0xA5, "FreeBSD or 386BSD or old NetBSD"},
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+.\" $FreeBSD: at.man,v 1.6 1997/02/22 19:54:05 peter Exp $
+#ifdef __FreeBSD__
+* Added patch for FreeBSD from Jordan Hubbard, plus the .conf files used
+  for the FreeBSD install floppies as examples.
+Thanks to the FreeBSD guys; Rod Grimes, Nate Williams and Jordan
+ * <joerg@FreeBSD.ORG> wrote this file.  As long as you retain this notice you
+# "David E. O'Brien" <obrien@FreeBSD.ORG>
+# freebsd:  file(1) magic for FreeBSD objects
+# All new-style FreeBSD magic numbers are in host byte order (i.e.,
+# XXX - this comes from the file "freebsd" in a recent FreeBSD version of
+# FreeBSD says:
+# I leave it to those more familiar with FreeBSD and NetBSD to figure out
+# what the right answer is (although using ">4095", FreeBSD-style, is
+# NetBSD-style).  (The old "netbsd" file analyzed FreeBSD demand paged
+0	lelong&0377777777	041400407	FreeBSD/i386
+0	lelong&0377777777	041400410	FreeBSD/i386 pure
+0	lelong&0377777777	041400413	FreeBSD/i386 demand paged
+0	lelong&0377777777	041400314	FreeBSD/i386 compact demand paged
+7	string	\357\020\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0	FreeBSD/i386 a.out core file
+>7	byte		3		FreeBSD
+ * Based on the FreeBSD 2.0 version by Steven Wallace and Wolfram Schneider.
+#if defined(__NetBSD__) || defined(__FreeBSD__)
+    releases: FreeBSD, NetBSD or 4.4BSD-Lite release 2.  These
+/* O_GTAGSMODE      FreeBSD, NetBSD */
+	{"gt",		O_GTAGSMODE},		/* FreeBSD, NetBSD */
+   FreeBSD	lt_LN.ISO_8859-1
+     * particularly true of OpenBSD, NetBSD, and FreeBSD.  So, rather than
+#ifdef BROKEN_FREEBSD_BPF /* Fixed in FreeBSD 2.2 */
+   System dependencies for FreeBSD... */
+#ifdef __FreeBSD__
+   NetBSD, FreeBSD and BSDI's BSD/OS.   It's also available on
+NetBSD, Linux after kernel version 2.0.30, FreeBSD, BSD/OS, Ultrix,
+NetBSD, FreeBSD, BSD/os, Linux, Solaris and NextStep.  The client
+Windows 95 clients.  If you are running a version of FreeBSD prior to
+2.2, please read the note on FreeBSD.  If you are running HP-UX or
+system kernel.   On NetBSD, FreeBSD and BSD/os, type ``man bpf'' for
+			       FreeBSD
+Versions of FreeBSD prior to 2.2 have a bug in BPF support in that the
+running a version of FreeBSD prior to 2.2, and you find that dhcpd
+- Don't define INADDR_LOOPBACK on FreeBSD if it's already defined in a
+#ifdef	__FreeBSD__
+#if __FreeBSD_version >= 300000
+#ifdef	__FreeBSD__
+#if __FreeBSD_version >= 300000
+# if __FreeBSD_version >= 300000
+#if __FreeBSD_version >= 300000
+# if __FreeBSD_version >= 300000
+# ifdef	__FreeBSD__
+#if defined(__FreeBSD__)
+#if defined(__bsdi__) || defined(__FreeBSD__) || defined(__NetBSD__)
+#if !defined(__FreeBSD__)
+#if !defined(__FreeBSD__)
+#if defined(__FreeBSD__)
+/* from FreeBSD Id: add.h,v 1.8 1997/02/22 16:09:15 peter Exp  */
+ * FreeBSD install - a package for the installation and maintainance
+static const char *rcsid = "FreeBSD - Id: extract.c,v 1.17 1997/10/08 07:45:35 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+static const char *rcsid = "from FreeBSD Id: futil.c,v 1.7 1997/10/08 07:45:39 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+static char *rcsid = "from FreeBSD Id: main.c,v 1.16 1997/10/08 07:45:43 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+# Original from FreeBSD, no rcs id.
+static const char *rcsid = "from FreeBSD Id: perform.c,v 1.44 1997/10/13 15:03:46 jkh Exp";
+ * FreeBSD install - a package for the installation and maintainance
+.\" FreeBSD install - a package for the installation and maintainance
+/* from FreeBSD Id: create.h,v 1.13 1997/10/08 07:46:19 charnier Exp */
+ * FreeBSD install - a package for the installation and maintainance
+static const char *rcsid = "from FreeBSD Id: main.c,v 1.17 1997/10/08 07:46:23 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+# Original from FreeBSD, no rcs id.
+static const char *rcsid = "from FreeBSD Id: perform.c,v 1.38 1997/10/13 15:03:51 jkh Exp";
+ * FreeBSD install - a package for the installation and maintainance
+     * We're just here for to dump out a revised plist for the FreeBSD ports
+.\" FreeBSD install - a package for the installation and maintainance
+.\"	from FreeBSD Id: pkg_create.1,v 1.19 1997/05/02 22:00:05 max Exp
+.\" better integration with FreeBSD's new ports collection.
+static const char *rcsid = "from FreeBSD Id: pl.c,v 1.11 1997/10/08 07:46:35 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+/* from FreeBSD Id: delete.h,v 1.4 1997/02/22 16:09:35 peter Exp */
+ * FreeBSD install - a package for the installation and maintainance
+static char *rcsid = "from FreeBSD Id: main.c,v 1.11 1997/10/08 07:46:48 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+# Original from FreeBSD, no rcs id.
+static const char *rcsid = "from FreeBSD Id: perform.c,v 1.15 1997/10/13 15:03:52 jkh Exp";
+ * FreeBSD install - a package for the installation and maintainance
+.\" FreeBSD install - a package for the installation and maintainance
+.\"     from FreeBSD: @(#)pkg_delete.1
+/* from FreeBSD Id: info.h,v 1.10 1997/02/22 16:09:40 peter Exp */
+ * FreeBSD install - a package for the installation and maintainance
+static char *rcsid = "from FreeBSD Id: main.c,v 1.14 1997/10/08 07:47:26 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+# Original from FreeBSD, no rcs id
+static const char *rcsid = "from FreeBSD Id: perform.c,v 1.23 1997/10/13 15:03:53 jkh Exp";
+ * FreeBSD install - a package for the installation and maintainance
+.\" FreeBSD install - a package for the installation and maintainance
+static const char *rcsid = "from FreeBSD Id: show.c,v 1.11 1997/10/08 07:47:38 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+static const char *rcsid = "from FreeBSD Id: exec.c,v 1.6 1997/10/08 07:47:50 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+static const char *rcsid = "from FreeBSD Id: file.c,v 1.29 1997/10/08 07:47:54 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+/* This is as ftpGetURL from FreeBSD's ftpio.c, except that it uses
+static const char *rcsid = "from FreeBSD Id: global.c,v 1.6 1997/10/08 07:47:58 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+/* from FreeBSD Id: lib.h,v 1.25 1997/10/08 07:48:03 charnier Exp */
+ * FreeBSD install - a package for the installation and maintainance
+# Original from FreeBSD, no rcs id.
+static const char *rcsid = "from FreeBSD Id: pen.c,v 1.25 1997/10/08 07:48:12 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+static const char *rcsid = "from FreeBSD Id: plist.c,v 1.24 1997/10/08 07:48:15 charnier Exp";
+ * FreeBSD install - a package for the installation and maintainance
+ * FreeBSD install - a package for the installation and maintainance
+# Original from FreeBSD, no rcs id.
+# Original from FreeBSD, no rcs id.
+This code was written by Jordan Hubbard for FreeBSD, snatched and
+FreeBSD again by Jordan, who then proceeded to add another couple
+# from FreeBSD Id: tkpkg,v 1.4 1997/02/22 16:09:13 peter Exp
+Q: I'm running Linux (or NetBSD or FreeBSD), and my system comes with
+line discipline under Ultrix, NextStep, NetBSD, FreeBSD, and Linux.
+	NetBSD, FreeBSD			README.bsd
+FreeBSD			Peter Wemm <peter@haywire.DIALix.COM>
+Installation instructions for installing ppp-2.3 on FreeBSD and
+FreeBSD-2.1, and FreeBSD-2.0.  Modloading is not supported.  I have
+FreeBSD.
+For FreeBSD, the commands are similar except for different
+NetBSD, `kernel' under FreeBSD).  Save a copy of the kernel image
+  # -D_BITYPES is for FreeBSD, which doesn't define anything to
+  # -D_BITYPES is for FreeBSD, which doesn't define anything to
+#ifdef __FreeBSD__
+#ifdef __FreeBSD__
+#ifdef __FreeBSD__
+#ifdef __FreeBSD__
+ *	This product includes software developed for the FreeBSD project
+ * XXX - Actual locking is not implemented.  Some notes from the FreeBSD
+ *	This product includes software developed for the FreeBSD project
+ *	This product includes software developed for the FreeBSD project
+ *	This product includes software developed for the FreeBSD project
+ *	This product includes software developed for the FreeBSD project
+ *	This product includes software developed for the FreeBSD project
+#  including 4.4-Lite, BSDi, NetBSD, and FreeBSD.
+		Problem noted by Bruce Evans via Peter Wemm (FreeBSD
+	4.4-BSD-derived systems, including FreeBSD, NetBSD, and BSD/OS didn't
+		FreeBSD 1.1.5.1 uname -r returns a string containing
+		FreeBSD 2.0 from Mike Hickey of Federal Data Corporation.
+		FreeBSD from Ollivier Robert.
+		src/Makefile.FreeBSD
+#   ifndef NKPDE			/* FreeBSD 2.0 */
+**  FreeBSD / NetBSD / OpenBSD (all architectures, all versions)
+**  4.3BSD clone, closer to 4.4BSD	for FreeBSD 1.x and NetBSD 0.9x
+**  4.4BSD-Lite based			for FreeBSD 2.x and NetBSD 1.x
+#if defined(__FreeBSD__) || defined(__NetBSD__) || defined(__OpenBSD__)
+# if defined(__FreeBSD__)
+#  if __FreeBSD__ == 2
+#   if __FreeBSD_version >= 199512	/* 2.2-current right now */
+	has been seen on FreeBSD 2.0.5 RELEASE.
+BSDI (BSD/386) 1.0, NetBSD 0.9, FreeBSD 1.0
+	The M4 shipped in FreeBSD and NetBSD 0.9 don't handle the config
+	FreeBSD 1.0 RELEASE has uname(2) now. Use -DUSEUNAME in order to
+	use it (look into Makefile.FreeBSD). NetBSD-current may have
+FreeBSD	2.1-sta	OK	96.04.14  Jaye Mathisen <mrcpu@cdsnet.net>
+FreeBSD	2.1-sta	OK	96.04.14  Jaye Mathisen <mrcpu@cdsnet.net>
+FreeBSD 2.1.7	1/0	    -1/EINVAL*		    -1/EINVAL
+**	  FreeBSD 2.1	OK
+		/* check for local vs remote messages (from FreeBSD PR#bin/7055) */
+  FreeBSD) thanks to Jeffrey C Honig (jch@bsdi.com)
+<p>On FreeBSD 2.2 and later systems the TIOCDCDTIMESTAMP ioctl is used
+FreeBSD 2.2 the measured delay between activation of the PPS signal and
+on FreeBSD systems if available. It is integrated into the
+PC        FreeBSD        gcc  LOCAL_CLOCK         see "build problems"
+ * FreeBSD 2.0 and above
+# field is accessable by any user. FreeBSD, NetBSD and OpenBSD have
