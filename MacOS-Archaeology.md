@@ -60,6 +60,86 @@ The `fsck_msdos` utility is derived from NetBSD 1.4-1.4.1's `base` package:
 ```
 tyson@LAPTOP-DLKF0EOO:~/MacOS/NetBSD141/Base/base$ ls sbin/*msdos*
 sbin/fsck_msdos  sbin/mount_msdos  sbin/newfs_msdos
+
+tyson@LAPTOP-DLKF0EOO:~/MacOS/NetBSD141/Base/base/sbin$ strings fsck_msdos | grep BSD
+$NetBSD: crt0.c,v 1.31 1999/01/22 11:29:16 mycroft Exp $
+$NetBSD: main.c,v 1.11 1997/10/17 11:20:03 ws Exp $
+$NetBSD: check.c,v 1.9 1998/08/25 19:18:15 ross Exp $
+$NetBSD: boot.c,v 1.6 1998/10/06 14:31:58 ws Exp $
+$NetBSD: fat.c,v 1.9 1998/01/22 18:48:44 ws Exp $
+$NetBSD: dir.c,v 1.14 1998/08/25 19:18:15 ross Exp $
+$NetBSD: fsutil.c,v 1.7 1998/07/30 17:41:03 thorpej Exp $
+$NetBSD: getopt.c,v 1.13 1999/01/09 20:31:07 kleink Exp $
+$NetBSD: atexit.c,v 1.10 1998/10/18 14:36:30 kleink Exp $
+$NetBSD: vprintf.c,v 1.7 1997/07/13 20:15:36 christos Exp $
+$NetBSD: fstab.c,v 1.19 1999/02/23 17:00:53 mrg Exp $
+$NetBSD: warn.c,v 1.3 1997/07/17 21:33:28 thorpej Exp $
+$NetBSD: strsep.c,v 1.8 1998/10/13 20:32:09 kleink Exp $
+$NetBSD: rindex.S,v 1.9 1995/04/28 22:58:07 jtc Exp $
+$NetBSD: vsnprintf.c,v 1.9 1998/10/13 14:19:21 kleink Exp $
+$NetBSD: rewind.c,v 1.8 1998/11/18 21:13:46 kleink Exp $
+$NetBSD: fseek.c,v 1.16 1998/11/15 17:19:53 christos Exp $
+$NetBSD: clrerr.c,v 1.6 1998/01/19 07:38:41 jtc Exp $
+$NetBSD: vwarn.c,v 1.3 1997/07/17 21:33:25 thorpej Exp $
+$NetBSD: strcpy.S,v 1.8 1995/04/28 22:58:12 jtc Exp $
+$NetBSD: strpbrk.c,v 1.8 1998/11/15 17:21:49 christos Exp $
+$NetBSD: atoi.c,v 1.8 1998/01/30 23:37:48 perry Exp $
+$NetBSD: fgets.c,v 1.10 1998/11/15 17:15:18 christos Exp $
+$NetBSD: strtol.c,v 1.13 1998/11/15 17:13:52 christos Exp $
+$NetBSD: warnx.c,v 1.3 1997/07/17 21:33:30 thorpej Exp $
+$NetBSD: vwarnx.c,v 1.3 1997/07/17 21:33:27 thorpej Exp $
+$NetBSD: err.c,v 1.15 1997/07/17 21:33:21 thorpej Exp $
+$NetBSD: printf.c,v 1.6 1997/07/13 20:15:18 christos Exp $
+$NetBSD: fopen.c,v 1.6 1998/02/03 18:41:11 perry Exp $
+$NetBSD: verr.c,v 1.3 1997/07/17 21:33:23 thorpej Exp $
+$NetBSD: strerror.c,v 1.11 1998/11/15 17:21:49 christos Exp $
+$NetBSD: strdup.c,v 1.9 1998/10/13 20:27:55 kleink Exp $
+$NetBSD: exit.c,v 1.8 1998/10/18 14:36:30 kleink Exp $
+$NetBSD: __strerror.c,v 1.14 1998/11/15 17:21:49 christos Exp $
+$NetBSD: __errlist14.c,v 1.2 1999/03/22 19:03:39 kleink Exp $
+$NetBSD: mmap.c,v 1.10 1998/11/15 17:23:00 christos Exp $
+$NetBSD: strncpy.c,v 1.9 1998/03/26 23:53:37 cgd Exp $
+$NetBSD: index.S,v 1.8 1995/04/28 22:58:01 jtc Exp $
+$NetBSD: strcmp.S,v 1.11 1995/04/28 22:58:10 jtc Exp $
+$NetBSD: flags.c,v 1.9 1999/03/19 12:55:52 christos Exp $
+$NetBSD: fclose.c,v 1.10 1998/10/18 23:48:18 dbj Exp $
+$NetBSD: rget.c,v 1.7 1998/02/03 18:41:20 perry Exp $
+$NetBSD: refill.c,v 1.9 1998/02/03 18:41:19 perry Exp $
+$NetBSD: getenv.c,v 1.12 1998/11/15 17:13:51 christos Exp $
+$NetBSD: snprintf.c,v 1.8 1998/10/13 14:19:21 kleink Exp $
+$NetBSD: strncmp.S,v 1.11 1995/04/28 22:58:14 jtc Exp $
+$NetBSD: fprintf.c,v 1.6 1997/07/13 20:15:00 christos Exp $
+$NetBSD: memset.S,v 1.8 1995/04/28 22:58:05 jtc Exp $
+$NetBSD: vfprintf.c,v 1.30 1998/11/15 17:19:05 christos Exp $
+$NetBSD: fvwrite.c,v 1.11 1998/11/15 17:19:53 christos Exp $
+$NetBSD: umoddi3.c,v 1.3 1997/07/13 20:01:58 christos Exp $
+$NetBSD: udivdi3.c,v 1.3 1997/07/13 20:01:56 christos Exp $
+$NetBSD: qdivrem.c,v 1.6 1998/02/03 18:31:40 perry Exp $
+$NetBSD: isinf.c,v 1.5 1998/11/14 19:31:01 christos Exp $
+$NetBSD: memchr.S,v 1.8 1995/04/28 22:58:03 jtc Exp $
+$NetBSD: strtod.c,v 1.32 1999/02/06 16:01:22 kleink Exp $
+$NetBSD: multibyte.c,v 1.6 1997/07/13 20:16:48 christos Exp $
+$NetBSD: wsetup.c,v 1.7 1998/02/03 18:41:25 perry Exp $
+$NetBSD: makebuf.c,v 1.10 1998/11/15 17:16:27 christos Exp $
+$NetBSD: findfp.c,v 1.12 1998/11/15 17:19:53 christos Exp $
+$NetBSD: fflush.c,v 1.11 1998/02/03 18:41:07 perry Exp $
+$NetBSD: localeconv.c,v 1.9 1998/11/13 15:49:03 christos Exp $
+$NetBSD: infinity.c,v 1.4 1998/11/14 19:31:01 christos Exp $
+$NetBSD: sysconf.c,v 1.9 1998/08/03 14:41:21 kleink Exp $
+$NetBSD: isatty.c,v 1.7 1998/10/13 15:05:02 kleink Exp $
+$NetBSD: ctype_.c,v 1.14 1997/07/13 19:45:45 christos Exp $
+$NetBSD: tcgetattr.c,v 1.4 1997/07/21 14:09:16 jtc Exp $
+$NetBSD: bcopy.S,v 1.6 1996/11/12 00:50:06 jtc Exp $
+$NetBSD: malloc.c,v 1.16 1999/01/29 08:11:36 kleink Exp $
+$NetBSD: stdio.c,v 1.9 1998/11/15 17:19:53 christos Exp $
+$NetBSD: fwalk.c,v 1.7 1998/02/03 18:41:16 perry Exp $
+$NetBSD: getpagesize.c,v 1.7 1997/07/21 14:07:11 jtc Exp $
+$NetBSD: lseek.c,v 1.6 1998/10/14 11:25:19 kleink Exp $
+$NetBSD: sbrk.S,v 1.10 1999/02/08 18:56:48 christos Exp $
+$NetBSD: sysctl.c,v 1.8 1998/11/18 20:51:51 kleink Exp $
+$NetBSD: cerror.S,v 1.10 1999/02/07 17:22:25 christos Exp $
+$NetBSD: bcopy.S,v 1.6 1996/11/12 00:50:06 jtc Exp $
+
 ```
 
 
