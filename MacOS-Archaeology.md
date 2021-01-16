@@ -62,6 +62,8 @@ Version [556.41.1](https://opensource.apple.com/source/hfs/hfs-556.41.1/) of the
 
 The core B-Tree implementation is part of `HFS Plus 1.0`, which was originally developed, around 1992-1999, for Mac OS 8.1, and the file history of `BTree.c` explicitly mentions harmonisation of the implementation with Mac OS 8.6. The implementation inside `hfs_chash.c` is marked as `derived from @(#)ufs_ihash.c	8.7 (Berkeley) 5/17/95` (most likely to correspond to [4.4BSD-Lite Release 2](https://archive.org/details/cdrom-4.4-bsdlite-2.0)). Some code from FreeBSD 3.1 is also used.
 
+Version [116](https://opensource.apple.com/source/hfs/hfs-116/) of the HFS component is supplied, with Mac OS X Build 6C115. The repository only contains the `hfs_util` component, and build system. The Rhapsody DR2 icons are present, in this version.
+
 ### Application Bundles (`.app`)
 These were introduced into MacOS, via NeXTSTEP, although an implementation was previewed, in Mac OS 9, where it saw limited use, by certain applications.
 
@@ -134,7 +136,7 @@ Rhapsody DR2 was also derived from OSF/1 Revision 1.3, according to [Gunkies](ht
 ## `bootstrap_cmds`
 Version [35](https://opensource.apple.com/source/bootstrap_cmds/bootstrap_cmds-35/] is included with Mac OS X 10.2. It seems to be derived from CMU Mach 2.5, and contains an OSF copyright string. This version contains support for 32-bit x86, and PowerPC systems.
 
-Version [35]
+Version [121](https://opensource.apple.com/source/bootstrap_cmds/bootstrap_cmds-121/] is included with MacOS 11.01. It seems to be derived from CMU Mach 2.5, and contains an OSF copyright string.
 
 ## Update Capsule Contents
 
