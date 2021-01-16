@@ -54,7 +54,14 @@ The [Document Type Definition 1.0](http://www.apple.com/DTDs/PropertyList-1.0.dt
 The new, proprietary file system, that was introduced to MacOS 10.13, and iOS 10.3, to replace HFS+, as the default file system. 
 
 ### Microsoft File Allocation Table (FAT) Family
-The [`msdosfs-435.40.5`](https://opensource.apple.com/source/msdosfs/msdosfs-435.40.5/) package is included with MacOS 11.0.1, as an implementation of the FAT file system family (excluding ExFAT). Portions of the test suite are written in Swift, and Python, instead of C++, or Objective-C, as is customary, for some Apple projects. The `fsck_msdos` utility is derived from NetBSD 1.4-1.4.1.
+The [`msdosfs-435.40.5`](https://opensource.apple.com/source/msdosfs/msdosfs-435.40.5/) package is included with MacOS 11.0.1, as an implementation of the FAT file system family (excluding ExFAT). Portions of the test suite are written in Swift, and Python, instead of C++, or Objective-C, as is customary, for some Apple projects. 
+
+The `fsck_msdos` utility is derived from NetBSD 1.4-1.4.1's `base` package:
+```
+tyson@LAPTOP-DLKF0EOO:~/MacOS/NetBSD141/Base/base$ ls sbin/*msdos*
+sbin/fsck_msdos  sbin/mount_msdos  sbin/newfs_msdos
+```
+
 
 ### Microsoft New Technology File System (NTFS)
 The [`ntfs-105.40.1`](https://opensource.apple.com/source/ntfs/ntfs-105.40.1/) package is included with MacOS 11.0.1, as a bespoke implementation of NTFS, developed by an engineer at Tuxera, for Apple. It does not contain source code from Microsoft, but is dual-licensed, under the BSD License, and the GPLv2.
@@ -1446,6 +1453,40 @@ $NetBSD:
 # $NetBSD: zforce,v 1.2 2003/12/28 12:43:43 wiz Exp $
 NetBSD
 ```
+
+We can obtain archives, containing binary, and source components, from NetBSD 1.4.1, and unpack them, without necessarily having to install a full copy of the operating system, to examine strings, and copyright headers.
+
+The kernel image, for 32-bit x86 systems is in a format, unsupported by MacOS:
+```
+tyson@LAPTOP-DLKF0EOO:~/MacOS/NetBSD141$ file netbsd
+netbsd: a.out NetBSD/i386 demand paged executable not stripped
+```
+
+We can search for the embedded strings, in other projects, and components:
+```
+NetBSD
+$NetBSD: ip_auth.c,v 1.11 1999/02/02 19:57:31 cjs Exp $
+$NetBSD: ip_fil.c,v 1.34 1999/02/02 19:57:31 cjs Exp $
+$NetBSD: fil.c,v 1.27 1999/02/02 19:57:30 cjs Exp $
+$NetBSD: ip_nat.c,v 1.25 1999/03/05 07:27:09 mycroft Exp $
+$NetBSD: ip_frag.c,v 1.14 1999/02/02 19:57:32 cjs Exp $
+$NetBSD: ip_proxy.c,v 1.17 1999/02/02 19:57:32 cjs Exp $
+$NetBSD: ip_state.c,v 1.17 1999/02/02 19:57:32 cjs Exp $
+WARNING: old BSD partition ID!
+$NetBSD: wscons_glue.c,v 1.5 1999/01/18 20:03:59 drochner Exp $
+$NetBSD: wsdisplay.c,v 1.22 1999/03/23 15:56:56 drochner Exp $
+$NetBSD: wsemulconf.c,v 1.3 1998/06/15 17:10:37 drochner Exp $
+$NetBSD: wsemul_dumb.c,v 1.6 1999/01/17 15:44:57 drochner Exp $
+$NetBSD: wsevent.c,v 1.3 1999/01/10 00:28:21 augustss Exp $
+$NetBSD: wskbd.c,v 1.20 1999/03/27 11:22:23 drochner Exp $
+$NetBSD: wsmouse.c,v 1.6 1999/01/10 18:22:14 augustss Exp $
+FreeBSD
+    The NetBSD Foundation, Inc.  All rights reserved.
+NetBSD
+@(#)NetBSD 1.4.1 (GENERIC) #1: Tue Aug 10 00:03:09 MEST 1999
+NetBSD 1.4.1 (GENERIC) #1: Tue Aug 10 00:03:09 MEST 1999
+```
+
 ### Solaris/IllumOS
 MacOS build 20B29 ships with [DTrace 370.40.1](https://opensource.apple.com/source/dtrace/dtrace-370.40.1/) (although the version cannot be ascertained, from merely examining the strings of the installation images, due to compression), and Apple conveniently provide a `FileOrigins` Tab-Separated Values (TSV) file, which nicely separates the mix of files, from FreeBSD, and Solaris (by way of IllumOS), in this release. 
 
