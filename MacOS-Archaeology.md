@@ -19,6 +19,8 @@ Whilst the main focus is on high-level "excavation", of published binary release
 
 * [MacOS 10.15.6](https://opensource.apple.com/release/macos-10156.html) Open Source archives, corresponding to [build G19G73](https://github.com/vmlemon/understand/wiki/Darwin-Releases#macos-10156---g19G73).
 	
+* [Mac OS X 10.5](https://opensource.apple.com/release/mac-os-x-105.html) Open Source archives, corresponding to [build 9A581](https://github.com/vmlemon/understand/wiki/Darwin-Releases#mac-os-x-105---9a581).
+	
 * [Mac OS X 10.2](https://opensource.apple.com/release/mac-os-x-102.html) Open Source archives, corresponding to [build 6C115](https://github.com/vmlemon/understand/wiki/Darwin-Releases#mac-os-x-102---6c115).
 
 ## Data Structures
