@@ -2025,7 +2025,7 @@ static char *rcsid = "$OpenBSD: strlcpy.c,v 1.4 1999/05/01 18:56:41 millert Exp 
 ## Contributions from Other OSes
 
 ### A/UX 3.0.0
-Whilst Mac OS X (and NeXTSTEP/OPENSTEP/Rhapsody) are incompatible codebases, some code from A/UX was added, to the AppleTalk protocol stack implementation, in early releases. Additionally, some file system, and networking components (including BIND) from 4.3BSD, 4.2BSD, and 4.1BSD are shipped with this release of A/UX, as is a modified version of Mac OS 7.0.1.
+Whilst Mac OS X (and NeXTSTEP/OPENSTEP/Rhapsody) are incompatible codebases, some code from A/UX was added, to the AppleTalk protocol stack implementation, in early releases. Additionally, some file system, and networking components (including BIND) from 4.3BSD, 4.2BSD, and 4.1BSD are shipped with this release of A/UX, as is a modified version of Mac OS 7.0.1. It also contains technology from USG UNIX 6.0/UNIX System V Release 3.2.
 
 ### FreeBSD
 
