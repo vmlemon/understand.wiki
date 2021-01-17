@@ -1,3 +1,5 @@
+_This page is a living document, and portions may be incomplete, or incorrect. Contributions are welcomed._
+
 ## Introduction
 In 2020, Apple released the first Mac-branded systems, based on a proprietary ARM SoC (M1), and iBoot-based firmware, instead of OpenFirmware, or UEFI. Whilst [others](https://asahilinux.org/) are working on porting Linux, to these systems, it could be interesting to see how far the modern MacOS has came, from its roots in the Classic Mac OS, and BSD UNIX (NeXTSTEP, FreeBSD, NetBSD), and how much code, and technology from its predecessors remains, despite marketing proclamations about "all-new" products. 
 
