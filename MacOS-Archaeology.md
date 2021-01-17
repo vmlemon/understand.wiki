@@ -5,6 +5,9 @@ In 2020, Apple released the first Mac-branded systems, based on a proprietary AR
 
 Stripping away the branding, we consider the [Trigger's Broom Paradox](https://en.wikipedia.org/wiki/Ship_of_Theseus), through reverse-engineering, and public source code analysis, and answer the question of "_Is it still a Mac? Is it still Mac OS?_"
 
+## Family Tree
+![A tree of ancestor, and descendent operating systems, related to MacOS](https://raw.githubusercontent.com/wiki/vmlemon/understand/MacOS%20Family%20Tree.png)
+
 ### Materials
 * MacOS 11 installation packages, in IPSW capsule (ZIP) format, are available from [IPSW.me](https://ipsw.me/Macmini9,1) (`UniversalMac_11.1_20C69_Restore.ipsw`, and `UniversalMac_11.0.1_20B29_Restore.ipsw` are available, as of writing, and images are identical, for all current M1-based systems)
 * Apple Rhapsody installation ISOs, are available from [WinWorldPC](https://winworldpc.com/product/mac-os-x/rhapsody)
