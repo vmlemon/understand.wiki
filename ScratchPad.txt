@@ -2,3 +2,5 @@
 
  find . -name "*" -exec grep 2006 {} \;
 on-src-20060828
+
+find . -name "*.rar" -exec unar {} \; 
