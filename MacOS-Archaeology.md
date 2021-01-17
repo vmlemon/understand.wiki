@@ -243,7 +243,7 @@ Version [121](https://opensource.apple.com/source/bootstrap_cmds/bootstrap_cmds-
 Version [79](https://opensource.apple.com/source/AppleTalk/AppleTalk-79/) is included with Mac OS X 10.2. The MakeFiles preambles bear NeXT Software, Inc. copyright headers, and part of the AppleTalk Transaction Protocol (ATP) implementation is derived from A/UX 3.0. This feature does not exist, in MacOS 11.0.1. 
 
 ## LibC
-Version [262](https://opensource.apple.com/source/Libc/Libc-262/) is included with Mac OS X 10.2. Some files have OSF, and NeXT copyright headers, and some are derived from a mixture of 4.4BSD, NetBSD, OpenBSD, and FreeBSD code:
+Version [262](https://opensource.apple.com/source/Libc/Libc-262/) is included with Mac OS X 10.2. Some files have OSF, Sun Microsystems, and NeXT copyright headers, and some are derived from a mixture of 4.4BSD, NetBSD, OpenBSD, and FreeBSD code:
 ```
 .\" $FreeBSD: src/lib/libc/compat-43/creat.2,v 1.6.2.3 2001/12/14 18:33:49 ru Exp $
 .\" $FreeBSD: src/lib/libc/compat-43/gethostid.3,v 1.5.2.5 2001/12/14 18:33:49 ru Exp $
