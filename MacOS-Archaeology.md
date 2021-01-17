@@ -19,6 +19,10 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 * [Solaris 10 11/06 ISOs](https://archive.org/details/sunsolaris10operatingsystem1106x86sparc), for x86, and SPARC are available, for analysis, from Archive.org
 * An [A/UX 3.0](https://winworldpc.com/download/01c59309-6a3f-c388-11c3-a5c290c2a8ef) ISO is available, from WinWorldPC
 * An [AIX for Apple Network Servers v4.1.4.1](https://macintoshgarden.org/apps/aix-apple-network-servers-v4141]) ISO is available, from WinWorldPC
+* DEC [OSF/1 Release 1.0](https://vetusware.com/download/OSF1%20Source%20Code%201.0/?id=13476) source code is available, from VetusWare
+* [SunOS 4.1.3](https://winworldpc.com/product/sunos/4x) source code is available, from WinWorldPC
+* [FreeBSD 1.0](http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/i386/ISO-IMAGES/FreeBSD-1.0-RELEASE/cd1.iso) ISO is available
+* [OSF Mach 3](https://www.funet.fi/index/mach/osfmach3/) source, and binaries are available - this seems to correspond to ` OSF Research Institute MK6.1 (unencumbered)`
 
 ### Darwin Releases
 Whilst the main focus is on high-level "excavation", of published binary release packages, Apple occasionally release parts of the MacOS codebase, under the Darwin initiative, as Open Source packages. 
@@ -242,6 +246,8 @@ Rhapsody DR2 was also derived from OSF/1 Revision 1.3, according to [Gunkies](ht
 
 NeXTSTEP 0.9 is based on an early, proprietary version of CMU Mach (version string is "`NeXT Mach/4.3 0.9: Mon May  1 22:51:48 PDT 1989; /sources/projects/mk-0.9.49i0.83/RELEASE (kodak)`"), and 4.3BSD. It is not directly-based on XNU, although XNU is a descendent. 
 
+OSF/1 contains some support for Mach-O binaries, and contributions from BSD4.3, DEC Ultrix, and UNIX SVR4. The NFS implementation, and SunRPC are seemingly from [SunOS](https://winworldpc.com/product/sunos/4x) 2.0-4.1. 
+ 
 ## `bootstrap_cmds`
 Version [35](https://opensource.apple.com/source/bootstrap_cmds/bootstrap_cmds-35/) is included with Mac OS X 10.2. It seems to be derived from CMU Mach 2.5, and contains an OSF copyright string. This version contains support for 32-bit x86, and PowerPC systems.
 
@@ -2229,3 +2235,6 @@ For build 9A581, new contributions from Apple are listed as being from `/dev/nul
 Versions of ZFS have also been shipped, briefly, as part of Mac OS X 10.5-10.6, although the corresponding packages have mostly been removed from Apple's Website, except for [`zfs-59`](https://opensource.apple.com/source/zfs/zfs-59/). However, they have been mirrored, at the old [MacZFS project](https://code.google.com/archive/p/maczfs), along with a repository that contains history from the initial release of OpenSolaris, munged with Apple's changes. 
 
 Portions of this ZFS code are derived from 4.3BSD, by way of Solaris.
+
+### MkLinux
+Based on https://www.funet.fi/index/mach/osfmach3/, http://ftp.mklinux.org/pub/mklinux-pre-R1/ppc/linuxppc-install/BootX%201.2/Sources/src/common/boot.c, BootX is same, in OSX?, https://macintoshgarden.org/apps/mklinux, https://archive.org/details/ioslogo 

@@ -4,4 +4,7 @@
 on-src-20060828
 
 find . -name "*.rar" -exec unar {} \; 
+Linux version 2.0.38-osfmach3
+https://www.funet.fi/index/mach/osfmach3/
 
+4.0NFSSRC 
