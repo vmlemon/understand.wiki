@@ -11,6 +11,8 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 * The `dmg2img` utility can be used, to convert the ZLib-compressed `AppleDiagnostics.dmg` disk image, into a raw, uncompressed disk image - a [modified version](https://github.com/Lekensteyn/dmg2img) is necessary, to convert the LZFSE/LZVN-compressed `038-90474-033.dmg` images
 * The `unar` utility supports unpacking many Macintosh-specific compression, and archival formats, including XAR (used for `EmbeddedOSFirmware.pkg`)
 * [NetBSD 1.4.1](http://archive.netbsd.org/pub/NetBSD-archive/NetBSD-1.4.1/) release archives are available, for analysis, as components of MacOS were imported, from NetBSD releases, of around this time 
+* [Solaris 10 11/06 ISOs](https://archive.org/details/sunsolaris10operatingsystem1106x86sparc), for x86, and SPARC are available, for analysis, from Archive.org
+* An [A/UX 3.0](https://winworldpc.com/download/01c59309-6a3f-c388-11c3-a5c290c2a8ef) ISO is available, from WinWorldPC
 
 ### Darwin Releases
 Whilst the main focus is on high-level "excavation", of published binary release packages, Apple occasionally release parts of the MacOS codebase, under the Darwin initiative, as Open Source packages. 
