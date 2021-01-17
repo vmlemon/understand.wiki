@@ -2064,7 +2064,7 @@ apple.msg.pl_PL
 apple.msg.zh_CN
 ```
 
-The `apple.remoteutils` package, in particular, contains header files from Mac OS 7.0-7.0.1. It also contains [OSF DCE Version 1.1](http://www.opengroup.org/dce/mall/free_dce.htm).
+The `apple.remoteutils` package, in particular, contains header files from Mac OS 7.0-7.0.1. It also contains [OSF DCE Version 1.1](http://www.opengroup.org/dce/mall/free_dce.htm), that was likely derived from [OSF/1 Release 1.0](https://vetusware.com/download/OSF1%20Source%20Code%201.0/?id=13476)-1.2. 
 
 ## Contributions from Other OSes
 
