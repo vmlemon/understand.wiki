@@ -18,6 +18,7 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 * [NetBSD 1.4.1](http://archive.netbsd.org/pub/NetBSD-archive/NetBSD-1.4.1/) release archives are available, for analysis, as components of MacOS were imported, from NetBSD releases, of around this time 
 * [Solaris 10 11/06 ISOs](https://archive.org/details/sunsolaris10operatingsystem1106x86sparc), for x86, and SPARC are available, for analysis, from Archive.org
 * An [A/UX 3.0](https://winworldpc.com/download/01c59309-6a3f-c388-11c3-a5c290c2a8ef) ISO is available, from WinWorldPC
+* An [AIX for Apple Network Servers v4.1.4.1](https://macintoshgarden.org/apps/aix-apple-network-servers-v4141]) ISO is available, from WinWorldPC
 
 ### Darwin Releases
 Whilst the main focus is on high-level "excavation", of published binary release packages, Apple occasionally release parts of the MacOS codebase, under the Darwin initiative, as Open Source packages. 
@@ -2026,6 +2027,44 @@ static char *rcsid = "$OpenBSD: strlcpy.c,v 1.4 1999/05/01 18:56:41 millert Exp 
     585 files, 14182379215 bytes uncompressed, 13610064352 bytes compressed:  4.0%
 ```
 </details>
+
+## Mac OS Technology in Other Products
+### AIX for Apple Network Servers v4.1.4.1
+Apple briefly delivered a range of server systems, derived from PowerPC Macintosh hardware, with firmware designed to boot a modified version of Apple's AIX operating system, containing additional packages derived from Mac OS 7.0-7.1:
+
+```
+apple.appletalk
+apple.msg.Ca_ES
+apple.msg.Es_ES
+apple.msg.Ja_JP
+apple.msg.Sv_SE
+apple.msg.cs_CZ
+apple.msg.es_ES
+apple.msg.it_IT
+apple.msg.nl_BE
+apple.msg.ru_RU
+apple.msg.zh_TW
+apple.bos
+apple.msg.De_DE
+apple.msg.Fr_FR
+apple.msg.Nl_BE
+apple.msg.ZH_CN
+apple.msg.de_DE
+apple.msg.fr_FR
+apple.msg.ja_JP  apple.msg.no_NO  apple.msg.sv_SE  apple.remoteutils
+apple.bos.rte
+apple.msg.En_US
+apple.msg.It_IT
+apple.msg.No_NO
+apple.msg.ca_ES
+apple.msg.en_US
+apple.msg.hu_HU
+apple.msg.ko_KR
+apple.msg.pl_PL
+apple.msg.zh_CN
+```
+
+The `apple.remoteutils` package, in particular, contains header files from Mac OS 7.0-7.0.1.
 
 ## Contributions from Other OSes
 
