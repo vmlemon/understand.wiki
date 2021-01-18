@@ -10,13 +10,13 @@ https://www.funet.fi/index/mach/osfmach3/
 http://oss.sgi.com/projects/xfs/
 
 
-2.5.36 IRIX XFS 6.5?
+2.5.36 IRIX XFS ?
 IRIX 5.3-XFS
 
  * add the latest version of IRIX that will generate logs with that item
- *      union (ilf_u) field.  This was released with IRIX 5.3-XFS.
- *      structure.  This was released with IRIX 6.0.1-XFS and IRIX 6.1.
- *      released with IRIX 6.2.
+ *      union (ilf_u) field.  This was released with -XFS.
+ *      structure.  This was released with IRIX 6.0.1-XFS and .
+ *      released with .
 /* Initial version shipped with IRIX 5.3-XFS */
 
 4.0NFSSRC 
