@@ -23,6 +23,7 @@ Stripping away the branding, we consider the [Trigger's Broom Paradox](https://e
 * [SunOS 4.1.3](https://winworldpc.com/product/sunos/4x) source code is available, from WinWorldPC
 * [FreeBSD 1.0](http://ftp-archive.freebsd.org/pub/FreeBSD-Archive/old-releases/i386/ISO-IMAGES/FreeBSD-1.0-RELEASE/cd1.iso) ISO is available
 * [OSF Mach 3](https://www.funet.fi/index/mach/osfmach3/) source, and binaries are available - this seems to correspond to ` OSF Research Institute MK6.1 (unencumbered)`
+* [Tru64 UNIX](https://winworldpc.com/product/tru64/50) is a cousin, of MacOS, also based on OSF Mach
 
 ### Darwin Releases
 Whilst the main focus is on high-level "excavation", of published binary release packages, Apple occasionally release parts of the MacOS codebase, under the Darwin initiative, as Open Source packages. 
