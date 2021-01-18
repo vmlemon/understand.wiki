@@ -8,11 +8,13 @@ Linux version 2.0.38-osfmach3
 https://www.funet.fi/index/mach/osfmach3/
 
 http://oss.sgi.com/projects/xfs/
-
-
+FreeBSD 7
+https://github.com/freebsd/freebsd-src/commit/f0a75d274af375d15b97b830966b99a02b7db911
+-8.1
+https://github.com/freebsd/freebsd-src/tree/release/7.0.0_cvs/sys/gnu/fs/xfs
 2.5.36 IRIX XFS ?
 IRIX 5.3-XFS
-
+https://github.com/freebsd/freebsd-src/commit/93d9c69ff4fe2edfb9a52bcb52732ae39a504eeb
  * add the latest version of IRIX that will generate logs with that item
  *      union (ilf_u) field.  This was released with -XFS.
  *      structure.  This was released with IRIX 6.0.1-XFS and .
