@@ -205,6 +205,10 @@ The `HIView`, and `HIObject` classes have been present, since Mac OS 10.2, and r
 * `/System/Library/Frameworks/Carbon.framework/Versions/A/Carbon`
 * `/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/HIToolbox`
 
+Mac OS 9.2.2 - HD:SRC:MacOSX.proj:CarbonLib.admin:CarbonLib.src:CarbonLib:Source:Printing:PMDictionary.cp
+`CarbonLib` 1.0.4-1.3.1, 
+https://github.com/phracker/MacOSX-SDKs/blob/master/MacOSX10.5.sdk/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/Headers/Threads.h
+
 ### Open Scripting Architecture (OSA)/AppleEvents/AppleScript
 OSA was always aligned closely with Carbon, and various MacOS components (e.g. Finder) still expose AppleEvent dictionaries, for automation, and scripting. Parts of this are implemented, in `OpenScripting.framework`.
 
@@ -2074,6 +2078,68 @@ apple.msg.zh_CN
 The `apple.remoteutils` package, in particular, contains header files from Mac OS 7.0-7.0.1. It also contains [OSF DCE Version 1.1](http://www.opengroup.org/dce/mall/free_dce.htm), that was likely derived from [OSF/1 Release 1.0](https://vetusware.com/download/OSF1%20Source%20Code%201.0/?id=13476)-1.2. 
 
 ## Contributions from Other OSes
+
+### 4.3BSD - Mac OS 9.2.2
+The ISO contains the string:
+
+`
+             4.3BSD-Tahoe or later system, this may be academic since the nor-
+     bug in the distributed version of 4.3 BSD). Note that you have to guess
+     4.[23] BSD network code (and its derivatives):  4.x (x &lt;= 3) sends an un-
+`
+Which can only be found, elsewhere, in https://www.freebsd.org/cgi/man.cgi?query=traceroute&apropos=0&sektion=0&manpath=4.4BSD%20Lite2&arch=default&format=html
+
+This seems to be part of a network configuration, or testing utility, that includes a port of `traceroute`:
+
+```
+tyson@LAPTOP-DLKF0EOO:~/MacOS/Apple Mac OS 9.2.2$ strings Apple\ MacOS\ 9.2.2.iso  | grep traceroute
+traceroute_man_page.html
+traceroute_man_page.html
+Y|YtYl,YTtraceroute
+traceroute
+/WhatRoute - A Macintosh variant of 'traceroute'
+                being processed. For example - if a traceroute command is taking
+                traceroute - find the path to a remote host
+                traceroute host
+                traceroute is used to determine the path taken through a network
+iWhatRoute is (amongst other things) a freeware version of the  UN*X traceroute command.
+WhatRoute owes its existence to the work by Van Jacobsen, Steve Deering and others who invented the UNIX traceroute command.
+Valid commands are"Usage: traceroute [ -n ] host_name
+         <P>Sound the bell when a traceroute finishes
+         <P>Uses ICMP for traceroute if diabled
+   <TITLE>traceroute man page</TITLE>
+     traceroute - print the route packets take to network host
+     traceroute [-m max_ttl] [-n] [-p port] [-q nqueries] [-r] [-s src_addr]
+     [yak 71]% traceroute nis.nsf.net.
+     traceroute to nis.nsf.net (35.1.1.48), 30 hops max, 56 byte packet
+     [yak 72]% traceroute allspice.lcs.mit.edu.
+     traceroute to allspice.lcs.mit.edu (18.26.0.115), 30 hops max
+     probes result in some kind of unreachable, traceroute will give up and
+     traceroute during normal operations or from automated scripts.
+Deering and others who invented the UNIX traceroute command.</P>
+machine you should read the man page that accompanies 'traceroute'.
+log into your Macintosh from a remote machine and execute traceroute,
+<B>traceroute://a.b.c/</B></P>
+<P>In the traceroute algorithm (as implemented by WhatRoute) a UDP
+ICMP traceroute probes - maybe useful for getting out through a
+Settable UDP Port for traceroute probes<BR>
+The geographical database has moved to different server and uses a different protocol than was used by earlier versions of WhatRoute. If you have difficulty in seeing a plot of your traceroute results, check that you have the Geography Server set to netgeo.caida.org in the 'Tree & Map' Options panel.
+There is currently a problem in performing traceroutes and pings via an AirPort hub. This seems to be a problem with the AirPort and Apple have been advised.
+```
+
+A version of TCPDump also seems to be included:
+
+```
+tyson@LAPTOP-DLKF0EOO:~/MacOS/Apple Mac OS 9.2.2$ strings Apple\ MacOS\ 9.2.2.iso  | grep tcpdump
+.set_tcpdump_options
+The Monitor function is port of the UNIX tcpdump command. As required by their license, please note the following
+WhatRoute </B>includes a port of the UNIX tcpdump command to monitor
+LAN monitor - port of the Unix tcpdump command<BR>
+<P>These are the settings used by the UNIX tcpdump command and are
+For further details on this command, please refer to the tcpdump man
+```
+
+The NetScape LDAP library, included with this version of Mac OS 9 also comes with some NPL Open Source headers, to meet the requirements of the licence. It appears to be based on http://www.umich.edu/~dirsvcs/ldap/ldap.html, and/or https://www.openldap.org/, which is still provided, as part of Mac OS X.
 
 ### A/UX 3.0.0
 Whilst Mac OS X (and NeXTSTEP/OPENSTEP/Rhapsody) are incompatible codebases, some code from A/UX was added, to the AppleTalk protocol stack implementation, in early releases. Additionally, some file system, and networking components (including BIND) from 4.3BSD, 4.2BSD, and 4.1BSD are shipped with this release of A/UX, as is a modified version of Mac OS 7.0.1. It also contains technology from USG UNIX 6.0/UNIX System V Release 3.2.
