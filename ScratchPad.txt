@@ -2,7 +2,8 @@
 
  find . -name "*" -exec grep 2006 {} \;
 on-src-20060828
-
+UnixWare 2.0
+find . -name "*" -exec unar -r {} \; 
 find . -name "*.rar" -exec unar {} \; 
 Linux version 2.0.38-osfmach3
 https://www.funet.fi/index/mach/osfmach3/
