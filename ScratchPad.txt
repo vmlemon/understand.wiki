@@ -3,6 +3,8 @@
  find . -name "*" -exec grep 2006 {} \;
 on-src-20060828
 UnixWare 2.0
+
+https://uupdump.ml/selectlang.php?id=f25a2976-28dc-48bf-b641-d2cad0b6b0b1 
 find . -name "*" -exec unar -r {} \; 
 find . -name "*.rar" -exec unar {} \; 
 Linux version 2.0.38-osfmach3
@@ -23,3 +25,6 @@ https://github.com/freebsd/freebsd-src/commit/93d9c69ff4fe2edfb9a52bcb52732ae39a
 /* Initial version shipped with IRIX 5.3-XFS */
 
 4.0NFSSRC 
+
+System V STREAMS TCP - Release 3.0
+EPOC - SystemV - 4.3BSD
