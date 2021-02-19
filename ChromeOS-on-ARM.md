@@ -1,3 +1,155 @@
+## 64-bit Executables
+* Although ARM64 ELF binaries can be run in Crostini, execution will fail, with a misleading error, if copied into the main ChromeOS file system, under `/usr/local/bin`, or `/usr/local/sbin`:
+
+```
+chronos@localhost ~/Downloads $ sudo /usr/local/bin/i2cdetect 
+sudo: unable to execute /usr/local/bin/i2cdetect: No such file or directory
+chronos@localhost ~/Downloads $ sudo strace /usr/local/bin/i2cdetect 
+execve("/usr/local/bin/i2cdetect", ["/usr/local/bin/i2cdetect"], 0xff8322c0 /* 16 vars */) = -1 ENOENT (No such file or directory)
+strace: exec: No such file or directory
++++ exited with 1 +++
+```
+* ChromeBrew will only build 32-bit executables, and the `objdump` utility will not recognise 64-bit ones:
+```
+chronos@localhost ~/Downloads $ file  /usr/local/bin/c++-10.2.1 
+/usr/local/bin/c++-10.2.1: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, for GNU/Linux 3.2.0, stripped
+
+chronos@localhost ~/Downloads $ objdump -x  /usr/local/bin/c++-10.2.1 
+
+/usr/local/bin/c++-10.2.1:     file format elf32-littlearm
+/usr/local/bin/c++-10.2.1
+architecture: armv7, flags 0x00000112:
+EXEC_P, HAS_SYMS, D_PAGED
+start address 0x00015e68
+
+Program Header:
+0x70000001 off    0x000cdc10 vaddr 0x000ddc10 paddr 0x000ddc10 align 2**2
+         filesz 0x000011a8 memsz 0x000011a8 flags r--
+    PHDR off    0x00000034 vaddr 0x00010034 paddr 0x00010034 align 2**2
+         filesz 0x00000140 memsz 0x00000140 flags r--
+  INTERP off    0x00000174 vaddr 0x00010174 paddr 0x00010174 align 2**0
+         filesz 0x00000019 memsz 0x00000019 flags r--
+    LOAD off    0x00000000 vaddr 0x00010000 paddr 0x00010000 align 2**16
+         filesz 0x000cedbc memsz 0x000cedbc flags r-x
+    LOAD off    0x000cf438 vaddr 0x000ef438 paddr 0x000ef438 align 2**16
+         filesz 0x00001718 memsz 0x00004298 flags rw-
+ DYNAMIC off    0x000cff00 vaddr 0x000eff00 paddr 0x000eff00 align 2**2
+         filesz 0x00000100 memsz 0x00000100 flags rw-
+    NOTE off    0x00000190 vaddr 0x00010190 paddr 0x00010190 align 2**2
+         filesz 0x00000020 memsz 0x00000020 flags r--
+     TLS off    0x000cf438 vaddr 0x000ef438 paddr 0x000ef438 align 2**2
+         filesz 0x00000000 memsz 0x0000000c flags r--
+   STACK off    0x00000000 vaddr 0x00000000 paddr 0x00000000 align 2**4
+         filesz 0x00000000 memsz 0x00000000 flags rw-
+   RELRO off    0x000cf438 vaddr 0x000ef438 paddr 0x000ef438 align 2**0
+         filesz 0x00000bc8 memsz 0x00000bc8 flags r--
+
+Dynamic Section:
+  NEEDED               libm.so.6
+  NEEDED               libc.so.6
+  NEEDED               ld-linux-armhf.so.3
+  INIT                 0x00011ca8
+  FINI                 0x000705fc
+  INIT_ARRAY           0x000ef438
+  INIT_ARRAYSZ         0x0000000c
+  FINI_ARRAY           0x000ef444
+  FINI_ARRAYSZ         0x00000004
+  HASH                 0x000101b0
+  GNU_HASH             0x000105dc
+  STRTAB               0x00011238
+  SYMTAB               0x000109d8
+  STRSZ                0x000004d2
+  SYMENT               0x00000010
+  DEBUG                0x00000000
+  PLTGOT               0x000f0000
+  PLTRELSZ             0x000003e0
+  PLTREL               0x00000011
+  JMPREL               0x000118c8
+  REL                  0x00011878
+  RELSZ                0x00000050
+  RELENT               0x00000008
+  VERNEED              0x00011818
+  VERNEEDNUM           0x00000002
+  VERSYM               0x0001170a
+
+Version References:
+  required from ld-linux-armhf.so.3:
+    0x0d696914 0x00 05 GLIBC_2.4
+  required from libc.so.6:
+    0x0d696919 0x00 04 GLIBC_2.9
+    0x06969191 0x00 03 GLIBC_2.11
+    0x0d696914 0x00 02 GLIBC_2.4
+private flags = 0x5000400: [Version5 EABI] [hard-float ABI]
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .interp       00000019  00010174  00010174  00000174  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  1 .note.ABI-tag 00000020  00010190  00010190  00000190  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  2 .hash         0000042c  000101b0  000101b0  000001b0  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  3 .gnu.hash     000003fc  000105dc  000105dc  000005dc  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  4 .dynsym       00000860  000109d8  000109d8  000009d8  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  5 .dynstr       000004d2  00011238  00011238  00001238  2**0
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  6 .gnu.version  0000010c  0001170a  0001170a  0000170a  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  7 .gnu.version_r 00000060  00011818  00011818  00001818  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  8 .rel.dyn      00000050  00011878  00011878  00001878  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  9 .rel.plt      000003e0  000118c8  000118c8  000018c8  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 10 .init         0000000c  00011ca8  00011ca8  00001ca8  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 11 .plt          000005e4  00011cb4  00011cb4  00001cb4  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 12 .text         0005e364  00012298  00012298  00002298  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 13 .fini         00000008  000705fc  000705fc  000605fc  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+ 14 .rodata       0006cf10  00070608  00070608  00060608  2**3
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 15 .ARM.extab    000006f8  000dd518  000dd518  000cd518  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 16 .ARM.exidx    000011a8  000ddc10  000ddc10  000cdc10  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 17 .eh_frame     00000004  000dedb8  000dedb8  000cedb8  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, DATA
+ 18 .tbss         0000000c  000ef438  000ef438  000cf438  2**2
+                  ALLOC, THREAD_LOCAL
+ 19 .init_array   0000000c  000ef438  000ef438  000cf438  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 20 .fini_array   00000004  000ef444  000ef444  000cf444  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 21 .data.rel.ro  00000ab8  000ef448  000ef448  000cf448  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 22 .dynamic      00000100  000eff00  000eff00  000cff00  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 23 .got          0000031c  000f0000  000f0000  000d0000  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 24 .data         00000834  000f031c  000f031c  000d031c  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+ 25 .bss          00002b80  000f0b50  000f0b50  000d0b50  2**3
+                  ALLOC
+ 26 .comment      0000002c  00000000  00000000  000d0b50  2**0
+                  CONTENTS, READONLY
+ 27 .ARM.attributes 00000035  00000000  00000000  000d0b7c  2**0
+                  CONTENTS, READONLY
+SYMBOL TABLE:
+no symbols
+
+
+chronos@localhost ~/Downloads $ file /usr/local/bin/i2cdetect 
+/usr/local/bin/i2cdetect: ELF 64-bit LSB pie executable, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, for GNU/Linux 3.7.0, BuildID[sha1]=671c7085ee8b748af840591576f3dc960400a6be, stripped
+
+chronos@localhost ~/Downloads $ objdump -x /usr/local/bin/i2cdetect 
+objdump: /usr/local/bin/i2cdetect: file format not recognized
+```
+
 ## Astah Professional installation
 * Astah Professional requires that the Java Development Kit be installed, and will complain about certain versions being unsupported. Versions for ARM64 are available, from the [AdoptOpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk8&jvmVariant=hotspot) project, that are compatible with Crostini.
 * Download the [`OpenJDK8U-jdk_aarch64_linux_hotspot_jdk8u282-b08.tar.gz`](https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u282-b08/OpenJDK8U-jdk_aarch64_linux_hotspot_jdk8u282-b08.tar.gz) TARBall, and extract it to `/opt`
