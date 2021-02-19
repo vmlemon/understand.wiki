@@ -1,6 +1,31 @@
+## Introduction
 The Lenovo ChromeBook Duet is based on the MediaTek [Helio P60T](https://www.mediatek.com/products/smartphones/mediatek-helio-p60) ARM SoC (contains 8 usable cores, and an ARM Mali-family GPU, but not a cellular baseband, unlike its P60 sibling), and the "Kukui" board reference platform, which is shared by several other ChromeBooks from Lenovo. It has received several ChromeOS [updates](https://cros-updates-serving.appspot.com/), since its initial release.
 
 The Duet is sold in several model variants (64GB, or 128GB non-replaceable eMMC, and regional SKUs, for different keyboard layouts), but always with 4GB of non-replaceable RAM, and a stylus is not included, although support for USI styluses is claimed, and generic capacitive styluses with rubberised tips are usable. Wacom PEnabled styluses will not function with the Duet, even as a generic replacement for a finger.
+
+## USB-C
+The Duet supports USB Power Delivery, and will report device connection events, in `dmesg`:
+```
+[127390.882856] PDLOG 2021/02/19 23:00:05.413 P0 SNK (not charging) Charger ??? 5000mV max 5000mV / 500mA
+[127390.883179] PDLOG 2021/02/19 23:00:05.567 P0 SNK (not charging) Charger ??? 5000mV max 5000mV / 500mA
+[127390.883635] PDLOG 2021/02/19 23:00:06.230 P0 SNK Charger ??? 975mV max 5000mV / 500mA
+[127390.884090] PDLOG 2021/02/19 23:00:06.562 P0 SNK Charger ??? 4750mV max 5000mV / 2165mA
+```
+For example, with the supplied Lenovo 5C-42 AC adaptor, and a Samsung EP-TA200 AC adaptor:
+```
+[127882.402198] PDLOG 2021/02/19 23:08:15.371 P0 SNK (not charging) Charger ??? 5000mV max 5000mV / 500mA
+[127882.403747] PDLOG 2021/02/19 23:08:15.988 P0 SNK (not charging) Charger ??? 5000mV max 5000mV / 500mA
+[127882.404061] PDLOG 2021/02/19 23:08:16.649 P0 SNK Charger ??? 975mV max 5000mV / 500mA
+[127882.404695] PDLOG 2021/02/19 23:08:16.979 P0 SNK Charger ??? 4650mV max 5000mV / 2165mA
+[127882.405100] PDLOG 2021/02/19 23:08:37.207 P0 Disconnected
+[128420.381080] mt6358-sound mt6358-sound: mt6358_codec_dai_hw_params(), substream->stream 1, rate 48000, number 0
+[128420.382161] mt6358-sound mt6358-sound: mt6358_dmic_enable()
+[128435.361239] PDLOG 2021/02/19 23:17:59.117 P0 SNK (not charging) Charger ??? 5000mV max 5000mV / 500mA
+[128435.361713] PDLOG 2021/02/19 23:17:59.265 P0 SNK (not charging) Charger ??? 5000mV max 5000mV / 500mA
+[128435.362174] PDLOG 2021/02/19 23:17:59.926 P0 SNK Charger ??? 950mV max 5000mV / 500mA
+[128435.362907] PDLOG 2021/02/19 23:18:00.259 P0 SNK Charger ??? 4775mV max 5000mV / 2165mA
+```
+USB Power Delivery devices are not listed in the output of `lsusb`.
 
 ## `lshw` output (Developer Mode Shell)
 ```
