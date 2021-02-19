@@ -150,6 +150,8 @@ chronos@localhost ~/Downloads $ objdump -x /usr/local/bin/i2cdetect
 objdump: /usr/local/bin/i2cdetect: file format not recognized
 ```
 
+The `ì2cdetect` binary was obtained from the Crostini Debian environment repositories, and is not supplied by ChromeOS, or ChromeBrew.
+
 ## Astah Professional installation
 * Astah Professional requires that the Java Development Kit be installed, and will complain about certain versions being unsupported. Versions for ARM64 are available, from the [AdoptOpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk8&jvmVariant=hotspot) project, that are compatible with Crostini.
 * Download the [`OpenJDK8U-jdk_aarch64_linux_hotspot_jdk8u282-b08.tar.gz`](https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u282-b08/OpenJDK8U-jdk_aarch64_linux_hotspot_jdk8u282-b08.tar.gz) TARBall, and extract it to `/opt`
