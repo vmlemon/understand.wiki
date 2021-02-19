@@ -1,0 +1,6 @@
+## Astah Professional installation
+* Astah Professional requires that the Java Development Kit be installed, and will complain about certain versions being unsupported. Versions for ARM64 are available, from the [AdoptOpenJDK](https://adoptopenjdk.net/releases.html?variant=openjdk8&jvmVariant=hotspot) project, that are compatible with Crostini.
+* Download the [`OpenJDK8U-jdk_aarch64_linux_hotspot_jdk8u282-b08.tar.gz`](https://github.com/AdoptOpenJDK/openjdk8-binaries/releases/download/jdk8u282-b08/OpenJDK8U-jdk_aarch64_linux_hotspot_jdk8u282-b08.tar.gz) TARBall, and extract it to `/opt`
+* Use the Debian packages, from https://astah.net/downloads/, to install Astah products, with `dpkg -i`
+
+* It is now possible to run `/opt/jdk8u282-b08/bin/java -Xms16m -Xmx384m -Djava.library.path=/usr/lib/astah_professional/lib/rlm -splash:/usr/lib/astah_professional/astah_splash_professional.png -jar /usr/lib/astah_professional/astah-pro.jar`, to launch Astah. Larger models will require the stack/heap allocation adjusting, to enable PNG exporting to work reliably.
