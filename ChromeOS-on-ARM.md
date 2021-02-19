@@ -4,6 +4,7 @@
 * Use the Debian packages, from https://astah.net/downloads/, to install Astah products, with `dpkg -i`
 
 * It is now possible to run `/opt/jdk8u282-b08/bin/java -Xms16m -Xmx384m -Djava.library.path=/usr/lib/astah_professional/lib/rlm -splash:/usr/lib/astah_professional/astah_splash_professional.png -jar /usr/lib/astah_professional/astah-pro.jar`, to launch Astah. Larger models will require the stack/heap allocation adjusting, to enable PNG exporting to work reliably.
+* On high-DPI devices, like the Lenovo ChromeBook Duet, workarounds may be necessary to tune the scaling of Astah windows, to make working more comfortable
 
 ## BorgBackup (Native)
 * ChromeOS has a complex mesh of virtualised, and native file systems, and provides differing levels of access to user, and operating system data, depending on whether you are working in Crouton, Crostini, the Android runtime environment, or on the bare Developer Mode shell (CROSH)
