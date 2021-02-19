@@ -1,5 +1,7 @@
 The Lenovo ChromeBook Duet is based on the MediaTek [Helio P60T](https://www.mediatek.com/products/smartphones/mediatek-helio-p60) ARM SoC (contains 8 usable cores, and an ARM Mali-family GPU, but not a cellular baseband, unlike its P60 sibling) the "Kukui" board reference platform, which is shared by several other ChromeBooks from Lenovo. It has received several ChromeOS [updates](https://cros-updates-serving.appspot.com/), since its initial release.
 
+The Duet is sold in several model variants (64GB, or 128GB non-replaceable eMMC, and regional SKUs, for different keyboard layouts), but always with 4GB of non-replaceable RAM, and a stylus is not included, although support for USI styluses is claimed, and generic capacitive styluses with rubberised tips are usable. Wacom PEnabled styluses will not function with the Duet, even as a generic replacement for a finger.
+
 ## `lshw` output (Developer Mode Shell)
 ```
 localhost / # lshw 
@@ -819,7 +821,7 @@ Device Status:     0x0001
   Self Powered
 ```
 
-```dmesg``` output (Inside Crostini, after several hours of use)
+## ```dmesg``` output (Inside Crostini, after several hours of use)
 ```
 tysonkey@penguin:~$ dmesg
 [    0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd092]
@@ -1806,7 +1808,7 @@ tysonkey@penguin:~$ dmesg
 [145067.739782] maitred: Received OnHostNetworkChanged request
 ```
 
-```dmesg``` output (Native Developer Mode Shell, after several hours)
+## ```dmesg``` output (Native Developer Mode Shell, after several hours)
 ```
 # dmesg
 [105845.885542] ath: Country alpha2 being used: DE
@@ -3776,7 +3778,7 @@ tysonkey@penguin:~$ dmesg
 [124564.581542] entering low_mem (avail RAM = 206808 kB, avail swap 782212 kB, avail file 0 kB, anon mem: 1514064 kB)
 # 
 ```
-```lshw``` output (Inside Crostini)
+## ```lshw``` output (Inside Crostini)
 ```
 tysonkey@penguin:~$ sudo lshw 
 penguin                     
@@ -4035,7 +4037,7 @@ penguin
        capabilities: ethernet physical
        configuration: autonegotiation=off broadcast=yes driver=veth driverversion=1.0 duplex=full ip=100.115.92.194 link=yes multicast=yes port=twisted pair speed=10Gbit/s
 ```
-```glxinfo``` output (Inside Crostini)
+## ```glxinfo``` output (Inside Crostini)
 ```
 tysonkey@penguin:~$ glxinfo 
 name of display: :0
