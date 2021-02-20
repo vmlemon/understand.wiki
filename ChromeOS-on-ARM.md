@@ -160,6 +160,51 @@ The `ì2cdetect` binary was obtained from the Crostini Debian environment reposi
 * It is now possible to run `/opt/jdk8u282-b08/bin/java -Xms16m -Xmx384m -Djava.library.path=/usr/lib/astah_professional/lib/rlm -splash:/usr/lib/astah_professional/astah_splash_professional.png -jar /usr/lib/astah_professional/astah-pro.jar`, to launch Astah. Larger models will require the stack/heap allocation adjusting, to enable PNG exporting to work reliably.
 * On high-DPI devices, like the Lenovo ChromeBook Duet, workarounds may be necessary to tune the scaling of Astah windows, to make working more comfortable
 
+### Astah Hi-DPI, with Java 9
+Officially, Astah is incompatible with Java 9, but it is possible to force it to run, with 200% scaling, using the following command:
+```
+tysonkey@penguin:/opt$ /opt/jdk-9+181/bin/java -Xms16m -Xmx384m -Djava.library.path=/usr/lib/astah_professional/lib/rlm -splash:/usr/lib/astah_professional/astah_splash_professional.png  -Dsun.java2d.uiScale=200% -jar /usr/lib/astah_professional/astah-pro.jar -nojvchk```
+
+Astah will launch, and display the following error, on standard output, as well as an error dialogue, that should be confirmed:
+
+```
+  WARNING!: This Java version is not supported in Astah. Supported Java version is 1.8.0_272 or later.
+Note that Astah can not be used with version 9 or later.
+Current Java version: 9
+WARNING: An illegal reflective access operation has occurred
+WARNING: Illegal reflective access by org.apache.felix.framework.util.SecureAction$Actions (file:/usr/lib/astah_professional/lib/org.apache.felix.framework.jar) to method java.net.URLClassLoader.addURL(java.net.URL)
+WARNING: Please consider reporting this to the maintainers of org.apache.felix.framework.util.SecureAction$Actions
+WARNING: Use --illegal-access=warn to enable warnings of further illegal reflective access operations
+WARNING: All illegal access operations will be denied in a future release
+ERROR: Unable to resolve 0 (java.lang.IllegalArgumentException: name can't be empty)
+java.lang.IllegalArgumentException: name can't be empty
+        at java.base/java.security.BasicPermission.init(BasicPermission.java:93)
+        at java.base/java.security.BasicPermission.<init>(BasicPermission.java:130)
+        at org.osgi.framework.CapabilityPermission.<init>(CapabilityPermission.java:205)
+        at org.osgi.framework.CapabilityPermission.<init>(CapabilityPermission.java:158)
+        at org.apache.felix.framework.BundleWiringImpl.<init>(BundleWiringImpl.java:366)
+        at org.apache.felix.framework.StatefulResolver.markResolvedRevisions(StatefulResolver.java:650)
+        at org.apache.felix.framework.StatefulResolver.resolve(StatefulResolver.java:189)
+        at org.apache.felix.framework.Felix.init(Felix.java:673)
+        at com.change_vision.astah.extension.plugin.PluginManager.e(X:141)
+        at com.change_vision.astah.extension.plugin.PluginManager.start(X:81)
+        at JP.co.esm.caddies.jomt.d.run(X:649)
+        at java.base/java.lang.Thread.run(Thread.java:844)
+Exception in thread "starting plugin" java.lang.IllegalStateException: org.osgi.framework.BundleException: Unresolved constraint in System Bundle:null
+        at com.change_vision.astah.extension.plugin.PluginManager.e(X:143)
+        at com.change_vision.astah.extension.plugin.PluginManager.start(X:81)
+        at JP.co.esm.caddies.jomt.d.run(X:649)
+        at java.base/java.lang.Thread.run(Thread.java:844)
+Caused by: org.osgi.framework.BundleException: Unresolved constraint in System Bundle:null
+        at org.apache.felix.framework.Felix.init(Felix.java:680)
+        at com.change_vision.astah.extension.plugin.PluginManager.e(X:141)
+        ... 3 more
+```
+
+This is not officially supported by ChangeVision, and may break certain functionality. Java 9 for ARM64 is available from [https://adoptopenjdk.net/releases.html?variant=openjdk9&jvmVariant=hotspot](AdoptOpenJDK), in the [https://github.com/AdoptOpenJDK/openjdk9-binaries/releases/download/jdk-9%2B181/OpenJDK9U-jdk_aarch6
+4_linux_hotspot_9_181.tar.gz](`OpenJDK9U-jdk_aarch6
+4_linux_hotspot_9_181.tar.gz`) package - install it in the same way, as Java 8.
+
 ## BorgBackup (Native)
 * ChromeOS has a complex mesh of virtualised, and native file systems, and provides differing levels of access to user, and operating system data, depending on whether you are working in Crouton, Crostini, the Android runtime environment, or on the bare Developer Mode shell (CROSH)
 * Whilst it is possible to use TAR-over-SSH to back up the raw NAND blocks, or the root filesystem to a Borg instance, without installing Borg on ChromeOS, from within a root CROSH environment, this will not work with services like BorgBase, that do not provide a freely-usable shell environment
