@@ -162,8 +162,7 @@ The `ì2cdetect` binary was obtained from the Crostini Debian environment reposi
 
 ### Astah Hi-DPI, with Java 9
 Officially, Astah is incompatible with Java 9, but it is possible to force it to run, with 200% scaling, using the following command:
-```
-tysonkey@penguin:/opt$ /opt/jdk-9+181/bin/java -Xms16m -Xmx384m -Djava.library.path=/usr/lib/astah_professional/lib/rlm -splash:/usr/lib/astah_professional/astah_splash_professional.png  -Dsun.java2d.uiScale=200% -jar /usr/lib/astah_professional/astah-pro.jar -nojvchk```
+`/opt/jdk-9+181/bin/java -Xms16m -Xmx384m -Djava.library.path=/usr/lib/astah_professional/lib/rlm -splash:/usr/lib/astah_professional/astah_splash_professional.png  -Dsun.java2d.uiScale=200% -jar /usr/lib/astah_professional/astah-pro.jar -nojvchk`
 
 Astah will launch, and display the following error, on standard output, as well as an error dialogue, that should be confirmed:
 
