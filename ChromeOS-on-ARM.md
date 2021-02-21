@@ -210,3 +210,86 @@ This is not officially supported by ChangeVision, and may break certain function
 * [CromeBrew](https://github.com/skycocker/chromebrew) can be used, to install a low-level set of tools, including Python 3, PIP, the OpenSSL headers, and and the `libacl` development package, as prerequisites for BorgBackup
 * After installing these, using the `crew` command, `pip3.9 install borgbackup` can be used, to install Borg
 * To be able to access all files within the file system, the `borg` utility should be run using `sudo`
+
+## x86-64 Emulation, and WINE/CrossOver
+
+QEMU can run on ChromeOS, under Crostini, or Crouton, however, `binfmt_misc` support seems to be non-functional, so trying to use QEMU's user-mode binary translation transparently will not be possible:
+```
+tysonkey@penguin:~$ ls -l /proc/sys/fs/binfmt_misc
+total 0
+
+tysonkey@penguin:~$ sudo update-binfmts --enable
+mount: /proc/sys/fs/binfmt_misc: permission denied.
+update-binfmts: warning: Couldn't mount the binfmt_misc filesystem on /proc/sys/fs/binfmt_misc.
+
+Trying to install CrossOver will not succeed, even with MultiArch support for AMD64 enabled, using the technique described in the [QEMU User Emulation](https://wiki.debian.org/QemuUserEmulation) page, on the Debian Wiki:
+```
+ crossover:amd64 : Depends: lib32z1:amd64 but it is not going to be installed
+                   Depends: perl:amd64 but it is not going to be installed
+                   Depends: python3:amd64 but it is not going to be installed
+                   Depends: python3-gi:amd64 but it is not going to be installed
+                   Depends: python3-dbus:amd64 but it is not going to be installed
+                   Depends: gir1.2-gtk-3.0:amd64 but it is not going to be installed
+                   Depends: gir1.2-gdkpixbuf-2.0:amd64 but it is not going to be installed
+                   Depends: gir1.2-pango-1.0:amd64 but it is not going to be installed
+                   Depends: gir1.2-glib-2.0:amd64 but it is not going to be installed
+                   Depends: gir1.2-vte-2.91:amd64 but it is not going to be installed
+```
+It is possible to install these components, manually, but this will break package management, until the CrossOver package is removed:
+```
+tysonkey@penguin:~$ sudo dpkg -i crossover_20.0.4-1.deb 
+Selecting previously unselected package crossover:amd64.
+(Reading database ... 134910 files and directories currently installed.)
+Preparing to unpack crossover_20.0.4-1.deb ...
+Unpacking crossover:amd64 (20.0.4-1) ...
+dpkg: dependency problems prevent configuration of crossover:amd64:
+ crossover:amd64 depends on perl.
+ crossover:amd64 depends on python3.
+ crossover:amd64 depends on python3-gi.
+ crossover:amd64 depends on python3-dbus.
+
+dpkg: error processing package crossover:amd64 (--install):
+ dependency problems - leaving unconfigured
+Errors were encountered while processing:
+ crossover:amd64
+```
+Running the ```cxsetup``` shell script, directly will work, although it will bail, with being unable to locate certain 
+dependencies:
+
+```
+tysonkey@penguin:~$ /opt/cxoffice/bin/cxsetup 
+Could not install some Unix packages
+Some errors may prevent CrossOver Linux from working correctly.
+
+The following issues can be fixed:
+* https://www.codeweavers.com/support/wiki/Diag/python-vte-2-91 (32-bit)
+  apt-get install gir1.2-vte-2.91
+
+* https://www.codeweavers.com/support/wiki/Diag/python3-dbus (32-bit)
+  apt-get install python3-dbus
+
+xkbcommon: ERROR: Key "<CAPS>" added to modifier map for multiple modifiers; Using Mod3, ignoring Lock
+```
+
+Trying to invoke it through QEMU will fail, as it does not support running BASH scripts:
+```
+tysonkey@penguin:~$ qemu-x86_64 /opt/cxoffice/bin/cxsetup 
+Error while loading /opt/cxoffice/bin/cxsetup: Exec format error
+tysonkey@penguin:~$ file /opt/cxoffice/bin/cxsetup 
+/opt/cxoffice/bin/cxsetup: symbolic link to crossover
+tysonkey@penguin:~$ qemu-x86_64 /opt/cxoffice/bin/crossover 
+Error while loading /opt/cxoffice/bin/crossover: Exec format error
+tysonkey@penguin:~$ file /opt/cxoffice/bin/crossover 
+/opt/cxoffice/bin/crossover: POSIX shell script, ASCII text executable
+```
+Installing the x86-64 versions of the prerequisites will cause the ARM64 version of Python to be removed, along with everything else that depends upon it, so attempting this is not recommended!
+
+Creating Bottles will also fail:
+```
+tysonkey@penguin:~$ /opt/cxoffice/bin/cxbottle --bottle DemoBottle --create 
+Use of uninitialized value $value in string ne at /opt/cxoffice/lib/perl/CXRWConfig.pm line 190.
+Use of uninitialized value in concatenation (.) or string at /opt/cxoffice/lib/perl/CXRWConfig.pm line 152.
+/opt/cxoffice/bin/wineloader: 1: /opt/cxoffice/bin/wineloader: Syntax error: word unexpected (expecting ")")
+setup:error: 'rundll32 win98Install crossover.inf' failed
+cxbottle:error: unable to create the 'DemoBottle' bottle in '/home/tysonkey/.cxoffice/DemoBottle'
+```
