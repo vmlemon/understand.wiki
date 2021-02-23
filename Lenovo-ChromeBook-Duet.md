@@ -4,6 +4,8 @@ The Lenovo ChromeBook Duet is based on the MediaTek [Helio P60T](https://www.med
 The Duet is sold in several model variants (64GB, or 128GB non-replaceable eMMC, and regional SKUs, for different keyboard layouts), but always with 4GB of non-replaceable RAM, and a stylus is not included, although support for USI styluses is claimed, and generic capacitive styluses with rubberised tips are usable. Wacom PEnabled styluses will not function with the Duet, even as a generic replacement for a finger.
 
 ## USB-C
+The Duet is compatible with USB Human Interface Devices (keyboard, and mice), USB Mass Storage devices, USB-C hubs, that feature DisplayPort Alternate Mode, and some RealTek Ethernet chipsets, via USB CDC Ethernet emulation. It does not support passive analogue audio dongles, like the TeraTec Connect C50, either directly, or through a USB-C hub.
+
 The Duet supports USB Power Delivery, and will report device connection events, in `dmesg`:
 ```
 [127390.882856] PDLOG 2021/02/19 23:00:05.413 P0 SNK (not charging) Charger ??? 5000mV max 5000mV / 500mA
