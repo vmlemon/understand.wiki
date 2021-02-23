@@ -6,7 +6,7 @@ The Duet is sold in several model variants (64GB, or 128GB non-replaceable eMMC,
 ## USB-C
 The Duet is compatible with USB Human Interface Devices (keyboard, and mice), USB Mass Storage devices, USB-C hubs, that feature DisplayPort Alternate Mode, and some RealTek Ethernet chipsets, via USB CDC Ethernet emulation. It does not support passive analogue audio dongles, like the TeraTec Connect C50, either directly, or through a USB-C hub.
 
-PlayStation 3 clone controllers can be used, with the [HTML5 API Tester](https://gamepad-tester.com/) page, via USB, but Crostini will not allow passing them through, to virtualised Linux applications, and Bluetooth pairing is non-functional. 
+PlayStation 3 clone controllers can be used, with the [HTML5 API Tester](https://gamepad-tester.com/) page, via USB, but Crostini will not allow passing them through, to virtualised Linux applications, and Bluetooth pairing is non-functional. PPSSPP, under Android will identify these controllers, and allow using them for gameplay, and menu navigation, although input mapping seems to be unreliable (the on-screen joypad emulator widgets will change state, but only some presses will be passed through to the game engine).
 
 The Duet supports USB Power Delivery, and will report device connection events, in `dmesg`:
 ```
