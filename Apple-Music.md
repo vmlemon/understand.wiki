@@ -137,11 +137,11 @@ P286930725_A712330693_audio_en_gr2768_m.mp4
 </pre>
 
 ### Technical Parameters (Bitrates/Bit Depths/Sample Rates)
-* Lossless (```Lossless Audio```)
+* Lossless (```Lossless Audio```) - ALAC
 1. 24-bit, 44.1kHz (common)
 2. 16-bit, 44.1kHz (most common, equivalent to Compact Disc Digital Audio quality)
 
-* Hi-Res Lossless (```High Resolution Lossless Audio```)
+* Hi-Res Lossless (```High Resolution Lossless Audio```) - ALAC
 1. 24-bit, 96kHz (uncommon)
 
 * AAC Audio
