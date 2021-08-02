@@ -149,7 +149,7 @@ P286930725_A712330693_audio_en_gr2768_m.mp4
 1. ```Purchased AAC audio file``` - typically 256 kbps, 44.100 kHz, Low Complexity Profile (AAC-LC); serialised with the purchasing customer's name, as it appears on their payment card, as well as the initial purchase date, in iTunes-proprietary MPEG-4 atoms
 2. ```Apple Music AAC audio file``` - typically 256 kbps, 44.100 kHz, Low Complexity Profile (AAC-LC); will be encapsulated with FairPlay v2 DRM, when downloaded
 
-* ```Dolby Atmos``` (Enhanced AC-3 sidecar, with Dolby Digital surround sound/special audio objects)
+* ```Dolby Atmos``` (Enhanced AC-3 sidecar, with Dolby Digital surround sound/spatial audio objects)
 1. ALAC 16-bit, 44.1kHz (common, equivalent to Compact Disc Digital Audio quality)
 
 Seems to be provided as a sidecar stream, in a package:
