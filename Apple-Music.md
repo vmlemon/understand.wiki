@@ -141,7 +141,7 @@ P286930725_A712330693_audio_en_gr2768_m.mp4
 1. 24-bit, 44.1kHz (common)
 2. 16-bit, 44.1kHz (most common, equivalent to Compact Disc Digital Audio quality)
 
-* Hi-Res Lossless
+* Hi-Res Lossless (```High Resolution Lossless Audio```)
 1. 24-bit, 96kHz (uncommon)
 
 * AAC Audio
@@ -263,4 +263,4 @@ P286930725_A712330693_audio_en_gr2768.m3u8
 </pre>
 ## Cloud Status Flag
 * ```Purchased``` - this can be applied to ```Lossless Audio```, ```Purchased AAC audio file```, and ```AAC Audio``` objects, persisted to disk, on the user's machine
-* ```Apple Music``` - this can be applied to ```Lossless Audio```, and ```AAC Audio``` objects in the ```Cloud```, as well as persisted to disk, on the user's machine
+* ```Apple Music``` - this can be applied to ```Lossless Audio```, ```High Resolution Lossless Audio```, and ```AAC Audio``` objects in the ```Cloud```, as well as persisted to disk, on the user's machine
