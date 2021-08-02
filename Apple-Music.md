@@ -261,3 +261,6 @@ P286930725_A712330693_audio_en_gr2768.m3u8
 #EXT-X-SESSION-KEY:METHOD=SAMPLE-AES,URI="skd://itunes.apple.com/P286930725/c6",KEYFORMAT="com.apple.streamingkeydelivery",KEYFORMATVERSIONS="1"
 #P286930725 A712330693 audio songEnhanced
 </pre>
+## Cloud Status Flag
+* ```Purchased``` - this can be applied to ```Lossless Audio```, ```Purchased AAC audio file```, and ```AAC Audio``` objects, persisted to disk, on the user's machine
+* ```Apple Music``` - this can be applied to ```Lossless Audio```, and ```AAC Audio``` objects in the ```Cloud```, as well as persisted to disk, on the user's machine
