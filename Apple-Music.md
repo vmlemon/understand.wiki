@@ -68,7 +68,7 @@ com.apple.quarantine: 0082;00000000;com.apple.Music;
 
 
 ### Bitrates
-* Lossless
+* Lossless (```Lossless Audio```)
 1. 24-bit, 44.1kHz (common)
 2. 16-bit, 44.1kHz (most common, equivalent to Compact Disc Digital Audio quality)
 
