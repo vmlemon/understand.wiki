@@ -52,7 +52,8 @@ Music/Music/Media.localized/Apple\ Music/Hideaki\ Tokunaga/Baton/09\ Okitegami.m
 
 ### Bitrates
 * Lossless
-> 24-bit, 44.1kHz (common)
-> 16-bit, 44.1kHz (most common, equivalent to Compact Disc Digital Audio quality)
+1. 24-bit, 44.1kHz (common)
+2. 16-bit, 44.1kHz (most common, equivalent to Compact Disc Digital Audio quality)
+
 * Hi-Res Lossless
-> 24-bit, 96kHz (uncommon)
+1. 24-bit, 96kHz (uncommon)
