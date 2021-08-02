@@ -50,6 +50,23 @@ Music/Music/Media.localized/Apple\ Music/Hideaki\ Tokunaga/Baton/09\ Okitegami.m
 3 directories, 36 files
 </pre>
 
+The MacOS Finder reports these packages as of type "```HLS Media```", and can render album art, as a custom icon. It is unknown how this is populated, since the generic icon that appears in ```Get Info``` is that of an Apple TV-specific document, and no resource fork data is associated:
+<pre>
+tyson@Tysons-MacBook-Air ~ % xattr -l /Users/tyson/Music/Music/Media.localized/Apple\ Music/Anoraak\,\ LUXXURY\ \&\ Lauren\ Turk/Fire\ Inside\ -\ EP/01\ Fire\ Inside.movpkg 
+com.apple.FinderInfo:
+00000000  00 00 00 00 00 00 00 00 20 10 00 00 00 00 00 00  |........ .......|
+00000010  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  |................|
+00000020
+com.apple.metadata:com_apple_backup_excludeItem:
+00000000  62 70 6C 69 73 74 30 30 5F 10 11 63 6F 6D 2E 61  |bplist00_..com.a|
+00000010  70 70 6C 65 2E 62 61 63 6B 75 70 64 08 00 00 00  |pple.backupd....|
+00000020  00 00 00 01 01 00 00 00 00 00 00 00 01 00 00 00  |................|
+00000030  00 00 00 00 00 00 00 00 00 00 00 00 1C           |.............|
+0000003d
+com.apple.quarantine: 0082;00000000;com.apple.Music;
+</pre> 
+
+
 ### Bitrates
 * Lossless
 1. 24-bit, 44.1kHz (common)
