@@ -138,8 +138,9 @@ P286930725_A712330693_audio_en_gr2768_m.mp4
 
 ### Technical Parameters (Bitrates/Bit Depths/Sample Rates)
 * Lossless (```Lossless Audio```) - ALAC
-1. 24-bit, 44.1kHz (common)
-2. 16-bit, 44.1kHz (most common, equivalent to Compact Disc Digital Audio quality)
+1. 16-bit, 44.1kHz (most common, equivalent to Compact Disc Digital Audio quality)
+2. 16-bit, 48kHz (uncommon, seen on Björk's _Vespertine_ album, so far )
+3. 24-bit, 44.1kHz (common)
 
 * Hi-Res Lossless (```High Resolution Lossless Audio```) - ALAC
 1. 24-bit, 96kHz (uncommon)
