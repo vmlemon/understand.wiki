@@ -1,4 +1,8 @@
 # Introduction
+## Client Versions
+* 1.1.6.32 - bundled with MacOS 11.5, introduces Dolby Atmos, and ```MOVPKG```-encapsulated ALAC, for "Lossless" streaming/offline-listening
+* 1.1.5 - bundled with MacOS 11.3.1
+
 # File Formats
 ## ALAC (```MOVPKG``` Container)
 Seems to be a derivative of HLS, adapted for on-disk storage of downloaded music contents. 
