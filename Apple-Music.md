@@ -144,6 +144,7 @@ P286930725_A712330693_audio_en_gr2768_m.mp4
 
 * Hi-Res Lossless (```High Resolution Lossless Audio```) - ALAC
 1. 24-bit, 96kHz (uncommon)
+2. 24-bit, 192kHz (very uncommon, seen on Joni Mitchell's _Blue_ album (1971 issue), so far)
 
 * AAC Audio
 1. ```Purchased AAC audio file``` - typically 256 kbps, 44.100 kHz, Low Complexity Profile (AAC-LC); serialised with the purchasing customer's name, as it appears on their payment card, as well as the initial purchase date, in iTunes-proprietary MPEG-4 atoms
